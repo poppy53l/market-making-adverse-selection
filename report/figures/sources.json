@@ -1,0 +1,24 @@
+{
+  "input_sha256": {
+    "all-cells.json": "07bfe5580d9efbb9905687da20838c88d5dbf41a434c06e97135590e7b06ee1b",
+    "analytical-grids.json": "41c9a565616f33050b7f78a932c2c70af19957216c390623040691825d856b20",
+    "analytical-surfaces.json": "03f065710f46a756f51976f08a80c0ad3f8117d496b3753fb0d5801624d1e5d6",
+    "baseline-profitability.json": "947bc7ff2caa12dd08f40abfb4a7a9b21ecfd6bb1a3760e0f6e9e97b7608f1e0",
+    "break-even-behavior.json": "8799017179c26824d5b6fdd7eb9e878f3d394b6721e7a12205b2e71693a5eb77",
+    "break-even-bootstrap.json": "afc60532ddc63a35128bcd31ffdb137889dfc56968c47a564c5a72c03f0e37af",
+    "controlled-attribution.json": "d67391f99fad994da578d99d14238f8f248443df5ec347cb0decf5f50d2f1540",
+    "execution-selection.json": "c675c7ff67942bd7b03efb6fa3a88c1ecd7db60976b7c01cf168782983568192",
+    "inventory-distributions.json": "8c5c6b1d741d5963d074342ab59f94d4345ef875c2c02f4196f29e979924de5d",
+    "inventory-risk.json": "2dcca0a6349bc1d626cd345feccfb5ec2073d9bc5e3456f58fdfc724f501e211",
+    "matched-inventory-risk.json": "5d46f36942d136266538adb41721a96333abacef2f214f5ce94d2fc345361823",
+    "runtime-memory.json": "579d90c87586ce07ad0a0dcec6dd96d806c64545445fc99617950b262d387c0d",
+    "selection-changes.json": "a108cb946f0175486c4fb6847eaeaa1b3b89a6d13c92f9ae63a77143b9d0dc3c",
+    "sensitivity-analysis.json": "e642ff47ae2657810fe1571b425c14013c3e7e7e480aec138df3bb6b60bcac73",
+    "sensitivity-simulations.json": "2d0a9aa2ddc1e89a17de5054c6f7089104a55c1e8a71a5ec30ca6c5258985d1e",
+    "spread-optimization.json": "5b9c5ea0176c96228f6e3304e3ed2be753a1408a31501bcbc7d02eda0939f494",
+    "statistical-precision.json": "fcc6e364fa8f66c693960fbc88d957e1e2a820131bd850244ce320fe0cb8119c",
+    "surface-validation.json": "e54ae2303f01b5fafff7b8ccbf572e40eeb08866a95c9383e48ea776643b4032",
+    "wealth-cdf.json": "603037d8bb1ff1d12ec00695f1df7ca0553e86451c1268963a72968148bdd486"
+  },
+  "note": "Saved results only; no simulation rerun."
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Market Making Under Adverse Selection: Disentangling Execution Volume, Information Asymmetry and Inventory Risk",
+  "created": "2026-12-26T21:56:14.710486+00:00",
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "pytest": "9.2.0"
+  },
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "logical_cpus": 18,
+  "physical_cpus": 14,
+  "system_memory_bytes": 34013044736,
+  "git_commit": null,
+  "git_status": "unavailable; verified Phase6 checksum provenance",
+  "columns": [
+    "replication_id",
+    "markout_units",
+    "wealth_units",
+    "inventory",
+    "fills",
+    "informed_fills",
+    "informed_arrivals",
+    "drawdown_units",
+    "time_rms_inventory",
+    "max_inventory",
+    "cost_units"
+  ],
+  "parent_protocol": "30de0240832daf35f30f37c74912c3fa3520dbac1197b1301894bc3374a5d690",
+  "execution_snapshot": "b09ba8e79ae63664947dafa0604fde8d4def29f2ac7e3d7bd05711f99b3280ce"
+}

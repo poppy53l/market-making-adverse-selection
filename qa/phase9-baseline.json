@@ -1,0 +1,22 @@
+{
+  "archives": [
+    {
+      "bytes": 23618370,
+      "entries": 769,
+      "file": "market-making-adverse-selection-v1.0.0.zip",
+      "integrity": "passed",
+      "sha256": "a8cea8c4cf027339fd0b221e00db095d74379c1aad6bbf32e8289c59306d574d"
+    },
+    {
+      "bytes": 2835231,
+      "entries": 97,
+      "file": "phase9-review-package.zip",
+      "integrity": "passed",
+      "sha256": "6d516939dda4c4def6006c05fea77720f7b7243525fdeeb5e87d90e87d618586"
+    }
+  ],
+  "numerical_audit": "Approved by author; author reports independent identical re-execution",
+  "numerical_audit_repeated": false,
+  "research_files_byte_identical": 707,
+  "scientific_changes": false
+}

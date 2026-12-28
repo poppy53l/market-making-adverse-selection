@@ -1,0 +1,2518 @@
+{
+  "kind": "planning_only_not_final_evidence",
+  "configuration_checksum": "49784bf0ec5204dd933623653fe96c8d4a44c33969d3cffde2cf6e9e6798e786",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "elapsed_seconds": 0.4978829000610858,
+  "columns": [
+    "markout_per_arrival",
+    "wealth",
+    "inventory",
+    "fills",
+    "informed_fills",
+    "max_drawdown",
+    "time_rms_inventory"
+  ],
+  "workload": {
+    "arm_replications": 72,
+    "independent_tape_replications": 24,
+    "arm_arrivals": 2160,
+    "cells": 24,
+    "summary_storage_bytes_uncompressed": 6912
+  },
+  "peak_traced_single_path_bytes": 14558,
+  "memory_scope": "Python/NumPy traced allocations; not process RSS",
+  "projection_caveat": "linear extrapolation from pilot; 3x runtime allowance, not a guarantee",
+  "projections": {
+    "quick": {
+      "arm_replications": 120000,
+      "independent_tape_replications": 6000,
+      "arm_arrivals": 12000000,
+      "cells": 60,
+      "summary_storage_bytes_uncompressed": 11520000,
+      "seconds_linear_projection": 2766.0161114504767,
+      "seconds_conservative_3x": 8298.04833435143
+    },
+    "full": {
+      "arm_replications": 388000,
+      "independent_tape_replications": 75000,
+      "arm_arrivals": 142480000,
+      "cells": 113,
+      "summary_storage_bytes_uncompressed": 37248000,
+      "seconds_linear_projection": 32841.831296622,
+      "seconds_conservative_3x": 98525.49388986599
+    },
+    "evaluation": {
+      "arm_replications": 240000,
+      "independent_tape_replications": 12000,
+      "arm_arrivals": 24000000,
+      "cells": 60,
+      "summary_storage_bytes_uncompressed": 23040000,
+      "seconds_linear_projection": 5532.0322229009535,
+      "seconds_conservative_3x": 16596.09666870286
+    }
+  },
+  "example": {
+    "A": {
+      "fill": "1",
+      "beta": "0.3",
+      "uplift": "0.0",
+      "per_arrival": "0.0150",
+      "per_execution": "0.015",
+      "second_moment": "0.0093250",
+      "variance": "0.009100000",
+      "informed_fill": "0.3",
+      "uninformed_fill": "0.7"
+    },
+    "B": {
+      "fill": "0.557515608820009625116866639113022607212067791722237484155486",
+      "beta": "0.3",
+      "uplift": "0.0",
+      "per_arrival": "0.00836273413230014437675299958669533910818101687583356226233227",
+      "per_execution": "0.015",
+      "second_moment": "0.00519883305224658975421478140972893581225253215780986453974990",
+      "variance": "0.00512889773007905190554269096912796135480321162799083173845705",
+      "informed_fill": "0.167254682646002887535059991733906782163620337516671245246646",
+      "uninformed_fill": "0.390260926174006737581806647379115825048447454205566238908840"
+    },
+    "C": {
+      "fill": "0.557515608820009625116866639113022607212067791722237484155486",
+      "beta": "0.538101526224448893287084225115637853129125209126416744885678",
+      "uplift": "0.238101526224448893287084225115637853129125209126416744885678",
+      "per_arrival": "-0.0049117976030995668697410012399139826754569493724993132130031",
+      "per_execution": "-0.0088101526224448893287084225115637853129125209126416744885678",
+      "second_moment": "0.00400412519606061574203032133533409685172511519545990574696972",
+      "variance": "0.00397999944036680109179704729553048777415381346473865174255383",
+      "informed_fill": "0.3",
+      "uninformed_fill": "0.257515608820009625116866639113022607212067791722237484155486"
+    },
+    "volume": "-0.00663726586769985562324700041330466089181898312416643773766771",
+    "selection": "-0.0132745317353997112464940008266093217836379662483328754753354",
+    "total": "-0.0199117976030995668697410012399139826754569493724993132130031",
+    "inventory_increment_law": [
+      "0.278757804410004812558433319556511303606033895861118742077743",
+      "0.442484391179990374883133360886977392787932208277762515844514",
+      "0.278757804410004812558433319556511303606033895861118742077743"
+    ],
+    "wealth_variance_difference_per_step": "-0.00114889828971225081374564367359747358064939816325217999590322"
+  },
+  "cells": [
+    {
+      "id": "I-0000",
+      "seconds": 0.26510189985856414,
+      "theory": {
+        "fill": "1",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "0.0150",
+        "per_execution": "0.015",
+        "second_moment": "0.0093250",
+        "variance": "0.009100000",
+        "informed_fill": "0.3",
+        "uninformed_fill": "0.7"
+      },
+      "risk_theory": {
+        "volume_mean": "30",
+        "volume_variance": "0",
+        "informed_volume_mean": "9.0",
+        "uninformed_volume_mean": "21.0",
+        "inventory_mean": "0",
+        "inventory_variance": "30",
+        "markout_mean": "0.4500",
+        "markout_variance": "0.273000000",
+        "wealth_mean": "0.4500",
+        "wealth_variance": "4.623000000"
+      },
+      "mean_markout": {
+        "estimate": 0.009444444444444446,
+        "se": 0.011758894715842627,
+        "half_width": 0.023047010141049897,
+        "interval": [
+          -0.013602565696605451,
+          0.03249145458549434
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.41333333333333344,
+        "se": 0.13777777777777783,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          0.1432938510189259,
+          0.683372815647741
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 25.333333333333336,
+        "se": 8.444444444444445,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          8.78252635277288,
+          41.884140313893795
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 90,
+        "informed_executions": 28,
+        "zero_fill_replications": 0,
+        "expected_executions": 90.0,
+        "beta": 0.3111111111111111,
+        "h": 0.009444444444444446,
+        "beta_interval": [
+          0.22485854647009124,
+          0.41282824540976554
+        ],
+        "h_interval": [
+          -0.01918684944533806,
+          0.03807573833422695
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0001",
+      "seconds": 0.015213399892672896,
+      "theory": {
+        "fill": "0.557515608820009625116866639113022607212067791722237484155486",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "0.00836273413230014437675299958669533910818101687583356226233227",
+        "per_execution": "0.015",
+        "second_moment": "0.00519883305224658975421478140972893581225253215780986453974990",
+        "variance": "0.00512889773007905190554269096912796135480321162799083173845705",
+        "informed_fill": "0.167254682646002887535059991733906782163620337516671245246646",
+        "uninformed_fill": "0.390260926174006737581806647379115825048447454205566238908840"
+      },
+      "risk_theory": {
+        "volume_mean": "16.7254682646002887535059991733906782163620337516671245246646",
+        "volume_variance": "7.40075864226190893056060709326075055645262977579608435228390",
+        "informed_volume_mean": "5.01764047938008662605179975201720346490861012550013735739938",
+        "uninformed_volume_mean": "11.7078277852202021274541994213734747514534236261669871672652",
+        "inventory_mean": "0",
+        "inventory_variance": "16.7254682646002887535059991733906782163620337516671245246646",
+        "markout_mean": "0.250882023969004331302589987600860173245430506275006867869968",
+        "markout_variance": "0.153866931902371557166280729073838840644096348839724952153712",
+        "wealth_mean": "0.250882023969004331302589987600860173245430506275006867869968",
+        "wealth_variance": "2.57905983026941342642465060921548718201659124283145800823007"
+      },
+      "mean_markout": {
+        "estimate": 0.004166666666666667,
+        "se": 0.010160289438863516,
+        "half_width": 0.019913801372675163,
+        "interval": [
+          -0.015747134706008498,
+          0.02408046803934183
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 1.217725,
+        "se": 0.4059083333333332,
+        "relative_se": 0.33333333333333326,
+        "interval": [
+          0.4221592856419878,
+          2.0132907143580123
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 30.333333333333336,
+        "se": 10.111111111111116,
+        "relative_se": 0.3333333333333335,
+        "interval": [
+          10.51591971187278,
+          50.15074695479389
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 55,
+        "informed_executions": 20,
+        "zero_fill_replications": 0,
+        "expected_executions": 50.17640479380086,
+        "beta": 0.36363636363636365,
+        "h": 0.006818181818181818,
+        "beta_interval": [
+          0.2493053153030725,
+          0.4957723850015874
+        ],
+        "h_interval": [
+          -0.029807092386756034,
+          0.04344345602311967
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0002",
+      "seconds": 0.009818800026550889,
+      "theory": {
+        "fill": "0.557515608820009625116866639113022607212067791722237484155486",
+        "beta": "0.538101526224448893287084225115637853129125209126416744885678",
+        "uplift": "0.238101526224448893287084225115637853129125209126416744885678",
+        "per_arrival": "-0.0049117976030995668697410012399139826754569493724993132130031",
+        "per_execution": "-0.0088101526224448893287084225115637853129125209126416744885678",
+        "second_moment": "0.00400412519606061574203032133533409685172511519545990574696972",
+        "variance": "0.00397999944036680109179704729553048777415381346473865174255383",
+        "informed_fill": "0.3",
+        "uninformed_fill": "0.257515608820009625116866639113022607212067791722237484155486"
+      },
+      "risk_theory": {
+        "volume_mean": "16.7254682646002887535059991733906782163620337516671245246646",
+        "volume_variance": "7.40075864226190893056060709326075055645262977579608435228390",
+        "informed_volume_mean": "9.0",
+        "uninformed_volume_mean": "7.72546826460028875350599917339067821636203375166712452466458",
+        "inventory_mean": "0",
+        "inventory_variance": "16.7254682646002887535059991733906782163620337516671245246646",
+        "markout_mean": "-0.147353928092987006092230037197419480263708481174979396390093",
+        "markout_variance": "0.119399983211004032753911418865914633224614403942159552276615",
+        "wealth_mean": "-0.147353928092987006092230037197419480263708481174979396390093",
+        "wealth_variance": "2.54459288157804590201228129900756297459710929793389260835298"
+      },
+      "mean_markout": {
+        "estimate": -0.011777777777777778,
+        "se": 0.008195715532302214,
+        "half_width": 0.016063307270847853,
+        "interval": [
+          -0.027841085048625633,
+          0.004285529493070076
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 3.8865250000000002,
+        "se": 1.2955083333333335,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          1.3473753249951552,
+          6.425674675004846
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 30.333333333333336,
+        "se": 10.111111111111112,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          10.515919711872787,
+          50.15074695479389
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 52,
+        "informed_executions": 28,
+        "zero_fill_replications": 0,
+        "expected_executions": 50.17640479380086,
+        "beta": 0.5384615384615384,
+        "h": -0.020384615384615386,
+        "beta_interval": [
+          0.4050361132695787,
+          0.6665952531824317
+        ],
+        "h_interval": [
+          -0.055,
+          0.01728234347913975
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0003",
+      "seconds": 0.009773500030860305,
+      "theory": {
+        "fill": "1",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "0.0650",
+        "per_execution": "0.065",
+        "second_moment": "0.0133250",
+        "variance": "0.009100000",
+        "informed_fill": "0.3",
+        "uninformed_fill": "0.7"
+      },
+      "risk_theory": {
+        "volume_mean": "30",
+        "volume_variance": "0",
+        "informed_volume_mean": "9.0",
+        "uninformed_volume_mean": "21.0",
+        "inventory_mean": "0",
+        "inventory_variance": "30",
+        "markout_mean": "1.9500",
+        "markout_variance": "0.273000000",
+        "wealth_mean": "1.9500",
+        "wealth_variance": "4.623000000"
+      },
+      "mean_markout": {
+        "estimate": 0.06833333333333334,
+        "se": 0.010183501544346314,
+        "half_width": 0.019959296263426792,
+        "interval": [
+          0.04837403706990655,
+          0.08829262959676014
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 3.1600000000000006,
+        "se": 1.0533333333333335,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          1.0955046029511433,
+          5.224495397048858
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 49.33333333333333,
+        "se": 16.444444444444446,
+        "relative_se": 0.3333333333333334,
+        "interval": [
+          17.102814476452437,
+          81.56385219021422
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 90,
+        "informed_executions": 25,
+        "zero_fill_replications": 0,
+        "expected_executions": 90.0,
+        "beta": 0.2777777777777778,
+        "h": 0.06833333333333334,
+        "beta_interval": [
+          0.19579689194686647,
+          0.3779522749706121
+        ],
+        "h_interval": [
+          0.039702039443550836,
+          0.09696462722311586
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0004",
+      "seconds": 0.010020999936386943,
+      "theory": {
+        "fill": "0.0947346982656288843257996464807390823853420821367031170277113",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "0.00615775538726587748117697702124804035504723533888570260680123",
+        "per_execution": "0.065",
+        "second_moment": "0.00126233985438950488364128028935584827278468324447156903439426",
+        "variance": "0.00122442190298010294688821055581492059109547228661898618432250",
+        "informed_fill": "0.0284204094796886652977398939442217247156026246410109351083134",
+        "uninformed_fill": "0.0663142887859402190280597525365173576697394574956921819193979"
+      },
+      "risk_theory": {
+        "volume_mean": "2.84204094796886652977398939442217247156026246410109351083134",
+        "volume_variance": "2.57280105630447407945633448170552621104515507106500226771822",
+        "informed_volume_mean": "0.852612284390659958932196818326651741468078739230328053249402",
+        "uninformed_volume_mean": "1.98942866357820657084179257609552073009218372487076545758194",
+        "inventory_mean": "0",
+        "inventory_variance": "2.84204094796886652977398939442217247156026246410109351083134",
+        "markout_mean": "0.184732661617976324435309310637441210651417060166571078204037",
+        "markout_variance": "0.0367326570894030884066463166744476177328641685985695855296750",
+        "wealth_mean": "0.184732661617976324435309310637441210651417060166571078204037",
+        "wealth_variance": "0.448828594544888735223874778865662626109102225893228144600219"
+      },
+      "mean_markout": {
+        "estimate": 0.006166666666666667,
+        "se": 0.0037056013657005096,
+        "half_width": 0.007262845217835435,
+        "interval": [
+          -0.0010961785511687683,
+          0.013429511884502102
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.7285750000000001,
+        "se": 0.24285833333333337,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          0.2525814133212434,
+          1.2045685866787568
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 1.0,
+        "se": 0.33333333333333337,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          0.3466786718199819,
+          1.653321328180018
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 9,
+        "informed_executions": 3,
+        "zero_fill_replications": 0,
+        "expected_executions": 8.5261228439066,
+        "beta": 0.3333333333333333,
+        "h": 0.061666666666666675,
+        "beta_interval": [
+          0.1205838183869109,
+          0.6457978644196036
+        ],
+        "h_interval": [
+          -0.0050000000000000044,
+          0.1522067677160413
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0005",
+      "seconds": 0.0076066001784056425,
+      "theory": {
+        "fill": "0.0947346982656288843257996464807390823853420821367031170277113",
+        "beta": "0E+60",
+        "uplift": "-0.3",
+        "per_arrival": "0.00899979633523474401095096641567021282660749780298679611763257",
+        "per_execution": "0.095",
+        "second_moment": "0.00180232763450358952429833827429606104238113311265077680145221",
+        "variance": "0.00172133130042788479549444375472046995900950497191241935248234",
+        "informed_fill": "0.0",
+        "uninformed_fill": "0.0947346982656288843257996464807390823853420821367031170277113"
+      },
+      "risk_theory": {
+        "volume_mean": "2.84204094796886652977398939442217247156026246410109351083134",
+        "volume_variance": "2.57280105630447407945633448170552621104515507106500226771822",
+        "informed_volume_mean": "0.0",
+        "uninformed_volume_mean": "2.84204094796886652977398939442217247156026246410109351083134",
+        "inventory_mean": "0",
+        "inventory_variance": "2.84204094796886652977398939442217247156026246410109351083134",
+        "markout_mean": "0.269993890057042320328528992470106384798224934089603883528977",
+        "markout_variance": "0.0516399390128365438648333126416140987702851491573725805744702",
+        "wealth_mean": "0.269993890057042320328528992470106384798224934089603883528977",
+        "wealth_variance": "0.463735876468322190682061774832829107146523206452031139645014"
+      },
+      "mean_markout": {
+        "estimate": 0.008444444444444444,
+        "se": 0.0020283484737254097,
+        "half_width": 0.00397548995659859,
+        "interval": [
+          0.004468954487845854,
+          0.012419934401043033
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.2576083333333334,
+        "se": 0.08586944444444446,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          0.0893073148497592,
+          0.4259093518169076
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 3.0,
+        "se": 1.0,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          1.040036015459946,
+          4.959963984540054
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 8,
+        "informed_executions": 0,
+        "zero_fill_replications": 0,
+        "expected_executions": 8.5261228439066,
+        "beta": 0.0,
+        "h": 0.095,
+        "beta_interval": [
+          0.0,
+          0.32440756488388023
+        ],
+        "h_interval": [
+          -0.001032279131992081,
+          0.19103227913199208
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0006",
+      "seconds": 0.008607600117102265,
+      "theory": {
+        "fill": "1",
+        "beta": "0.7",
+        "uplift": "0.0",
+        "per_arrival": "-0.0250",
+        "per_execution": "-0.025",
+        "second_moment": "0.0057250",
+        "variance": "0.005100000",
+        "informed_fill": "0.7",
+        "uninformed_fill": "0.3"
+      },
+      "risk_theory": {
+        "volume_mean": "30",
+        "volume_variance": "0",
+        "informed_volume_mean": "21.0",
+        "uninformed_volume_mean": "9.0",
+        "inventory_mean": "0",
+        "inventory_variance": "30",
+        "markout_mean": "-0.7500",
+        "markout_variance": "0.153000000",
+        "wealth_mean": "-0.7500",
+        "wealth_variance": "4.503000000"
+      },
+      "mean_markout": {
+        "estimate": -0.019444444444444445,
+        "se": 0.005879447357921313,
+        "half_width": 0.011523505070524947,
+        "interval": [
+          -0.03096794951496939,
+          -0.007920939373919498
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 2.253333333333334,
+        "se": 0.7511111111111112,
+        "relative_se": 0.33333333333333326,
+        "interval": [
+          0.781182607167693,
+          3.7254840594989744
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 16.0,
+        "se": 5.333333333333334,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          5.5468587491197106,
+          26.45314125088029
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 90,
+        "informed_executions": 59,
+        "zero_fill_replications": 0,
+        "expected_executions": 90.0,
+        "beta": 0.6555555555555556,
+        "h": -0.019444444444444445,
+        "beta_interval": [
+          0.5528347234071513,
+          0.7455408597506137
+        ],
+        "h_interval": [
+          -0.04807573833422695,
+          0.009186849445338062
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0007",
+      "seconds": 0.01234919996932149,
+      "theory": {
+        "fill": "0.810363832351432696478657131048438260233743339309530350352351",
+        "beta": "0.7",
+        "uplift": "0.0",
+        "per_arrival": "-0.0202590958087858174119664282762109565058435834827382587588088",
+        "per_execution": "-0.025",
+        "second_moment": "0.00463933294021195218734031207525230903983818061754706125576720",
+        "variance": "0.00422890197722238911400244961399272331444197592119380855587631",
+        "informed_fill": "0.567254682646002887535059991733906782163620337516671245246646",
+        "uninformed_fill": "0.243109149705429808943597139314531478070123001792859105105705"
+      },
+      "risk_theory": {
+        "volume_mean": "24.3109149705429808943597139314531478070123001792859105105705",
+        "volume_variance": "4.61022874704395337414231579099303298799447475432978091580775",
+        "informed_volume_mean": "17.0176404793800866260517997520172034649086101255001373573994",
+        "uninformed_volume_mean": "7.29327449116289426830791417943594434210369005378577315317115",
+        "inventory_mean": "0",
+        "inventory_variance": "24.3109149705429808943597139314531478070123001792859105105705",
+        "markout_mean": "-0.607772874263574522358992848286328695175307504482147762764264",
+        "markout_variance": "0.126867059316671673420073488419781699433259277635814256676289",
+        "wealth_mean": "-0.607772874263574522358992848286328695175307504482147762764264",
+        "wealth_variance": "3.65194973004540390310223200848048813145004280363227128070901"
+      },
+      "mean_markout": {
+        "estimate": -0.01611111111111111,
+        "se": 0.0046371420530056115,
+        "half_width": 0.009088631415087122,
+        "interval": [
+          -0.025199742526198235,
+          -0.007022479696023988
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.8190583333333333,
+        "se": 0.27301944444444454,
+        "relative_se": 0.3333333333333334,
+        "interval": [
+          0.2839500551430879,
+          1.3541666115235786
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 2.333333333333333,
+        "se": 0.7777777777777781,
+        "relative_se": 0.33333333333333354,
+        "interval": [
+          0.8089169009132904,
+          3.8577497657533755
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 70,
+        "informed_executions": 43,
+        "zero_fill_replications": 0,
+        "expected_executions": 72.93274491162894,
+        "beta": 0.6142857142857143,
+        "h": -0.020714285714285716,
+        "beta_interval": [
+          0.4971573558930424,
+          0.7195230869846111
+        ],
+        "h_interval": [
+          -0.05317912143415757,
+          0.011750550005586138
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0008",
+      "seconds": 0.010255700210109353,
+      "theory": {
+        "fill": "0.810363832351432696478657131048438260233743339309530350352351",
+        "beta": "0.863809528577811809508228347588106000131457627409798994233104",
+        "uplift": "0.163809528577811809508228347588106000131457627409798994233104",
+        "per_arrival": "-0.0335336275441855286584604291028202782894815497310711342341442",
+        "per_execution": "-0.0413809528577811809508228347588106000131457627409798994233104",
+        "second_moment": "0.00344462508402597817515585200085747007931076365519710246298702",
+        "variance": "0.00232012090775381980535671755198157336849964347666260492256035",
+        "informed_fill": "0.7",
+        "uninformed_fill": "0.110363832351432696478657131048438260233743339309530350352351"
+      },
+      "risk_theory": {
+        "volume_mean": "24.3109149705429808943597139314531478070123001792859105105705",
+        "volume_variance": "4.61022874704395337414231579099303298799447475432978091580775",
+        "informed_volume_mean": "21.0",
+        "uninformed_volume_mean": "3.31091497054298089435971393145314780701230017928591051057053",
+        "inventory_mean": "0",
+        "inventory_variance": "24.3109149705429808943597139314531478070123001792859105105705",
+        "markout_mean": "-1.00600882632556585975381287308460834868444649193213402702433",
+        "markout_variance": "0.0696036272326145941607015265594472010549893042998781476768105",
+        "wealth_mean": "-1.00600882632556585975381287308460834868444649193213402702433",
+        "wealth_variance": "3.59468629796134682384286004662015363307177283029633517170953"
+      },
+      "mean_markout": {
+        "estimate": -0.030277777777777782,
+        "se": 0.0029507270499754437,
+        "half_width": 0.005783318746159989,
+        "interval": [
+          -0.03606109652393777,
+          -0.024494459031617795
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 2.2645083333333336,
+        "se": 0.7548361111111114,
+        "relative_se": 0.3333333333333334,
+        "interval": [
+          0.7850567413252807,
+          3.7439599253413864
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 9.0,
+        "se": 3.0000000000000004,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          3.120108046379837,
+          14.879891953620163
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 75,
+        "informed_executions": 59,
+        "zero_fill_replications": 0,
+        "expected_executions": 72.93274491162894,
+        "beta": 0.7866666666666666,
+        "h": -0.036333333333333336,
+        "beta_interval": [
+          0.6812003421070318,
+          0.8641979882028261
+        ],
+        "h_interval": [
+          -0.055,
+          -0.0049693223053459135
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0009",
+      "seconds": 0.010259100003167987,
+      "theory": {
+        "fill": "1",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "-0.0150",
+        "per_execution": "-0.015",
+        "second_moment": "0.0093250",
+        "variance": "0.009100000",
+        "informed_fill": "0.3",
+        "uninformed_fill": "0.7"
+      },
+      "risk_theory": {
+        "volume_mean": "30",
+        "volume_variance": "0",
+        "informed_volume_mean": "9.0",
+        "uninformed_volume_mean": "21.0",
+        "inventory_mean": "0",
+        "inventory_variance": "30",
+        "markout_mean": "-0.4500",
+        "markout_variance": "0.273000000",
+        "wealth_mean": "-0.4500",
+        "wealth_variance": "4.623000000"
+      },
+      "mean_markout": {
+        "estimate": -0.009444444444444445,
+        "se": 0.00888888888888889,
+        "half_width": 0.01742190208480048,
+        "interval": [
+          -0.026866346529244925,
+          0.007977457640356034
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.36,
+        "se": 0.12000000000000001,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          0.1248043218551935,
+          0.5951956781448065
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 21.333333333333336,
+        "se": 7.111111111111111,
+        "relative_se": 0.33333333333333326,
+        "interval": [
+          7.3958116654929515,
+          35.27085500117372
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 90,
+        "informed_executions": 28,
+        "zero_fill_replications": 0,
+        "expected_executions": 90.0,
+        "beta": 0.3111111111111111,
+        "h": -0.009444444444444446,
+        "beta_interval": [
+          0.22485854647009124,
+          0.41282824540976554
+        ],
+        "h_interval": [
+          -0.03807573833422695,
+          0.01918684944533806
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0010",
+      "seconds": 0.012455999851226807,
+      "theory": {
+        "fill": "0.342423576406950576162955364894692655584462180061452359864388",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "-0.00513635364610425864244433047342038983376693270092178539796578",
+        "per_execution": "-0.015",
+        "second_moment": "0.00319309984999481412271955877764300901332510982907304325573542",
+        "variance": "0.00316671772121696561088705601342012122775057610823984249570373",
+        "informed_fill": "0.102727072922085172848886609468407796675338654018435707959316",
+        "uninformed_fill": "0.239696503484865403314068755426284858909123526043016651905072"
+      },
+      "risk_theory": {
+        "volume_mean": "10.2727072922085172848886609468407796675338654018435707959316",
+        "volume_variance": "6.75509012182871570722162571712240825759603595741680279170622",
+        "informed_volume_mean": "3.08181218766255518546659828405223390026015962055307123877948",
+        "uninformed_volume_mean": "7.19089510454596209942206266278854576727370578129049955715216",
+        "inventory_mean": "0",
+        "inventory_variance": "10.2727072922085172848886609468407796675338654018435707959316",
+        "markout_mean": "-0.154090609383127759273329914202611695013007981027653561938973",
+        "markout_variance": "0.0950015316365089683266116804026036368325172832471952748711119",
+        "wealth_mean": "-0.154090609383127759273329914202611695013007981027653561938973",
+        "wealth_variance": "1.58454408900674397463546751769451668862492776651451304028119"
+      },
+      "mean_markout": {
+        "estimate": -0.002,
+        "se": 0.006,
+        "half_width": 0.011759783907240322,
+        "interval": [
+          -0.013759783907240322,
+          0.009759783907240322
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.059200000000000016,
+        "se": 0.019733333333333335,
+        "relative_se": 0.33333333333333326,
+        "interval": [
+          0.020523377371742944,
+          0.09787662262825708
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 5.333333333333334,
+        "se": 1.7777777777777777,
+        "relative_se": 0.33333333333333326,
+        "interval": [
+          1.8489529163732379,
+          8.81771375029343
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 28,
+        "informed_executions": 7,
+        "zero_fill_replications": 0,
+        "expected_executions": 30.818121876625554,
+        "beta": 0.25,
+        "h": -0.0064285714285714285,
+        "beta_interval": [
+          0.12676494919293316,
+          0.4335567031899896
+        ],
+        "h_interval": [
+          -0.05775998379756502,
+          0.04490284094042216
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0011",
+      "seconds": 0.010333999991416931,
+      "theory": {
+        "fill": "0.342423576406950576162955364894692655584462180061452359864388",
+        "beta": "0.587272687005934520938178257406357526707483845512996416223224",
+        "uplift": "0.287272687005934520938178257406357526707483845512996416223224",
+        "per_arrival": "-0.0149732477349649203798886572810143923243424950554025805987015",
+        "per_execution": "-0.0437272687005934520938178257406357526707483845512996416223224",
+        "second_moment": "0.00289799302732899427059622897341518893860784295843861939971335",
+        "variance": "0.00267379487959636215205598138846516176574156169852697521574086",
+        "informed_fill": "0.201096013810691790223329877544347821581094277563243659966673",
+        "uninformed_fill": "0.141327562596258785939625487350344834003367902498208699897715"
+      },
+      "risk_theory": {
+        "volume_mean": "10.2727072922085172848886609468407796675338654018435707959316",
+        "volume_variance": "6.75509012182871570722162571712240825759603595741680279170622",
+        "informed_volume_mean": "6.03288041432075370669989632633043464743282832689730979900019",
+        "uninformed_volume_mean": "4.23982687788776357818876462051034502010103707494626099693145",
+        "inventory_mean": "0",
+        "inventory_variance": "10.2727072922085172848886609468407796675338654018435707959316",
+        "markout_mean": "-0.449197432048947611396659718430431769730274851662077417961045",
+        "markout_variance": "0.0802138463878908645616794416539548529722468509558092564722258",
+        "wealth_mean": "-0.449197432048947611396659718430431769730274851662077417961045",
+        "wealth_variance": "1.56975640375812587087053527894586790476465733422312702188231"
+      },
+      "mean_markout": {
+        "estimate": -0.012111111111111112,
+        "se": 0.005800968416385426,
+        "half_width": 0.011369689171569785,
+        "interval": [
+          -0.023480800282680896,
+          -0.0007414219395413275
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.006025000000000003,
+        "se": 0.002008333333333334,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          0.0020887389977153926,
+          0.009961261002284613
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 6.333333333333334,
+        "se": 2.111111111111111,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          2.19563158819322,
+          10.471035078473449
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 34,
+        "informed_executions": 18,
+        "zero_fill_replications": 0,
+        "expected_executions": 30.818121876625554,
+        "beta": 0.5294117647058824,
+        "h": -0.03205882352941176,
+        "beta_interval": [
+          0.3673671298006892,
+          0.6854849552491152
+        ],
+        "h_interval": [
+          -0.07864132121529435,
+          0.01452367415647083
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0012",
+      "seconds": 0.008915599901229143,
+      "theory": {
+        "fill": "1",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "0.0150",
+        "per_execution": "0.015",
+        "second_moment": "0.0093250",
+        "variance": "0.009100000",
+        "informed_fill": "0.3",
+        "uninformed_fill": "0.7"
+      },
+      "risk_theory": {
+        "volume_mean": "30",
+        "volume_variance": "0",
+        "informed_volume_mean": "9.0",
+        "uninformed_volume_mean": "21.0",
+        "inventory_mean": "0",
+        "inventory_variance": "30",
+        "markout_mean": "0.4500",
+        "markout_variance": "0.273000000",
+        "wealth_mean": "0.4500",
+        "wealth_variance": "4.623000000"
+      },
+      "mean_markout": {
+        "estimate": 0.009444444444444445,
+        "se": 0.008012336167697755,
+        "half_width": 0.015703890320715275,
+        "interval": [
+          -0.006259445876270831,
+          0.02514833476515972
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 4.013333333333334,
+        "se": 1.3377777777777782,
+        "relative_se": 0.3333333333333334,
+        "interval": [
+          1.3913370695708607,
+          6.635329597095806
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 12.0,
+        "se": 4.0,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          4.160144061839784,
+          19.839855938160216
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 90,
+        "informed_executions": 22,
+        "zero_fill_replications": 0,
+        "expected_executions": 90.0,
+        "beta": 0.24444444444444444,
+        "h": 0.009444444444444445,
+        "beta_interval": [
+          0.16732783066209148,
+          0.3424837112930089
+        ],
+        "h_interval": [
+          -0.019186849445338064,
+          0.03807573833422695
+        ],
+        "beta_status": "low_precision",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0013",
+      "seconds": 0.012022800045087934,
+      "theory": {
+        "fill": "0.272451729330368808010669363808041140201577669378764448825774",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "0.00408677593995553212016004045712061710302366504068146673238662",
+        "per_execution": "0.015",
+        "second_moment": "0.00254061237600568913469949181750998363237971176695697848530035",
+        "variance": "0.00252391063842228971162235535553847189199019169242503723827547",
+        "informed_fill": "0.0817355187991106424032008091424123420604733008136293346477322",
+        "uninformed_fill": "0.190716210531258165607468554665628798141104368565135114178042"
+      },
+      "risk_theory": {
+        "volume_mean": "8.17355187991106424032008091424123420604733008136293346477322",
+        "volume_variance": "5.94665353545780783003521931803966882077798681043743386145695",
+        "informed_volume_mean": "2.45206556397331927209602427427237026181419902440888003943197",
+        "uninformed_volume_mean": "5.72148631593774496822405663996886394423313105695405342534126",
+        "inventory_mean": "0",
+        "inventory_variance": "8.17355187991106424032008091424123420604733008136293346477322",
+        "markout_mean": "0.122603278198665963604801213713618513090709951220444001971599",
+        "markout_variance": "0.0757173191526686913486706606661541567597057507727511171482641",
+        "wealth_mean": "0.122603278198665963604801213713618513090709951220444001971599",
+        "wealth_variance": "1.26088234173977300619508239323113311663656861257037646954038"
+      },
+      "mean_markout": {
+        "estimate": 0.00027777777777777724,
+        "se": 0.0069697317375798035,
+        "half_width": 0.013660423187562182,
+        "interval": [
+          -0.013382645409784405,
+          0.01393820096533996
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 3.9496583333333333,
+        "se": 1.3165527777777777,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          1.369262305142724,
+          6.530054361523943
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 4.333333333333334,
+        "se": 1.4444444444444449,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          1.5022742445532549,
+          7.164392422113413
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 25,
+        "informed_executions": 6,
+        "zero_fill_replications": 0,
+        "expected_executions": 24.520655639733192,
+        "beta": 0.24,
+        "h": 0.0010000000000000009,
+        "beta_interval": [
+          0.11496313693401444,
+          0.4342968335542908
+        ],
+        "h_interval": [
+          -0.05332406062962478,
+          0.055324060629624784
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0014",
+      "seconds": 0.008278399938717484,
+      "theory": {
+        "fill": "0.272451729330368808010669363808041140201577669378764448825774",
+        "beta": "0.0548211624388259279687981830573490775561637251386264218488677",
+        "uplift": "-0.245178837561174072031201816942650922443836274861373578151132",
+        "per_arrival": "0.0107667157688306780710998489018599980101200073563917037301310",
+        "per_execution": "0.0395178837561174072031201816942650922443836274861373578151132",
+        "second_moment": "0.00314180696060445227028407457753652791401838257537089981509734",
+        "variance": "0.00302588479215766509108689941493057469818298012909679941093345",
+        "informed_fill": "0.0149361205103591828938027246950185329895098776565269646702883",
+        "uninformed_fill": "0.257515608820009625116866639113022607212067791722237484155486"
+      },
+      "risk_theory": {
+        "volume_mean": "8.17355187991106424032008091424123420604733008136293346477322",
+        "volume_variance": "5.94665353545780783003521931803966882077798681043743386145695",
+        "informed_volume_mean": "0.448083615310775486814081740850555989685296329695808940108649",
+        "uninformed_volume_mean": "7.72546826460028875350599917339067821636203375166712452466458",
+        "inventory_mean": "0",
+        "inventory_variance": "8.17355187991106424032008091424123420604733008136293346477322",
+        "markout_mean": "0.323001473064920342132995467055799940303600220691751111903930",
+        "markout_variance": "0.0907765437647299527326069824479172409454894038729039823280035",
+        "wealth_mean": "0.323001473064920342132995467055799940303600220691751111903930",
+        "wealth_variance": "1.27594156635183426757901871501289620082235226567052933472012"
+      },
+      "mean_markout": {
+        "estimate": 0.01016666666666667,
+        "se": 0.006329677307321031,
+        "half_width": 0.012405939556109686,
+        "interval": [
+          -0.0022392728894430163,
+          0.022572606222776355
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 5.765175,
+        "se": 1.9217250000000006,
+        "relative_se": 0.3333333333333334,
+        "interval": [
+          1.9986632118097636,
+          9.531686788190237
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 7.0,
+        "se": 2.3333333333333335,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          2.4267507027398736,
+          11.573249297260126
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 27,
+        "informed_executions": 1,
+        "zero_fill_replications": 0,
+        "expected_executions": 24.520655639733192,
+        "beta": 0.037037037037037035,
+        "h": 0.03388888888888889,
+        "beta_interval": [
+          0.006568145980785103,
+          0.18283465933575843
+        ],
+        "h_interval": [
+          -0.018384462824423478,
+          0.08616224060220126
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0015",
+      "seconds": 0.008624699898064137,
+      "theory": {
+        "fill": "1",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "0.0150",
+        "per_execution": "0.015",
+        "second_moment": "0.0093250",
+        "variance": "0.009100000",
+        "informed_fill": "0.3",
+        "uninformed_fill": "0.7"
+      },
+      "risk_theory": {
+        "volume_mean": "30",
+        "volume_variance": "0",
+        "informed_volume_mean": "9.0",
+        "uninformed_volume_mean": "21.0",
+        "inventory_mean": "0",
+        "inventory_variance": "30",
+        "markout_mean": "0.4500",
+        "markout_variance": "0.273000000",
+        "wealth_mean": "0.4500",
+        "wealth_variance": "4.623000000"
+      },
+      "mean_markout": {
+        "estimate": 0.011666666666666667,
+        "se": 0.0,
+        "half_width": 0.0,
+        "interval": [
+          0.011666666666666667,
+          0.011666666666666667
+        ],
+        "family": 1,
+        "status": "empirically_degenerate"
+      },
+      "wealth_variance": {
+        "estimate": 1.7200000000000002,
+        "se": 0.5733333333333334,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          0.5962873155303692,
+          2.843712684469631
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 1.3333333333333335,
+        "se": 0.44444444444444453,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          0.46223822909330925,
+          2.2044284375733576
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 90,
+        "informed_executions": 25,
+        "zero_fill_replications": 0,
+        "expected_executions": 90.0,
+        "beta": 0.2777777777777778,
+        "h": 0.011666666666666667,
+        "beta_interval": [
+          0.19579689194686647,
+          0.3779522749706121
+        ],
+        "h_interval": [
+          -0.01696462722311584,
+          0.04029796055644917
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0016",
+      "seconds": 0.01340389996767044,
+      "theory": {
+        "fill": "0.367879441171442321595523770161460867445811131031767834507837",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "0.00551819161757163482393285655242191301168716696547651751761760",
+        "per_execution": "0.015",
+        "second_moment": "0.00343047578892369964887825915675562258893218879687123505678558",
+        "variance": "0.00340002535019546179320210927038681359816547169904158048345525",
+        "informed_fill": "0.110363832351432696478657131048438260233743339309530350352351",
+        "uninformed_fill": "0.257515608820009625116866639113022607212067791722237484155486"
+      },
+      "risk_theory": {
+        "volume_mean": "11.0363832351432696478657131048438260233743339309530350352351",
+        "volume_variance": "6.97632473804488889104572825566929392114538755366575859119033",
+        "informed_volume_mean": "3.31091497054298089435971393145314780701230017928591051057053",
+        "uninformed_volume_mean": "7.72546826460028875350599917339067821636203375166712452466458",
+        "inventory_mean": "0",
+        "inventory_variance": "11.0363832351432696478657131048438260233743339309530350352351",
+        "markout_mean": "0.165545748527149044717985696572657390350615008964295525528528",
+        "markout_variance": "0.102000760505863853796063278111604407944964150971247414503658",
+        "wealth_mean": "0.165545748527149044717985696572657390350615008964295525528528",
+        "wealth_variance": "1.70227632960163795273659167831395918133424257095943749461275"
+      },
+      "mean_markout": {
+        "estimate": 0.005888888888888889,
+        "se": 0.006055555555555557,
+        "half_width": 0.011868670795270328,
+        "interval": [
+          -0.0059797819063814395,
+          0.017757559684159218
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.3450083333333333,
+        "se": 0.11500277777777777,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          0.1196070307668256,
+          0.570409635899841
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 0.3333333333333333,
+        "se": 0.11111111111111117,
+        "relative_se": 0.33333333333333354,
+        "interval": [
+          0.11555955727332717,
+          0.5511071093933395
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 34,
+        "informed_executions": 10,
+        "zero_fill_replications": 0,
+        "expected_executions": 33.10914970542981,
+        "beta": 0.29411764705882354,
+        "h": 0.015588235294117648,
+        "beta_interval": [
+          0.1683463067042242,
+          0.4616890979471443
+        ],
+        "h_interval": [
+          -0.03099426239176494,
+          0.06217073298000023
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0017",
+      "seconds": 0.008293299935758114,
+      "theory": {
+        "fill": "0.367879441171442321595523770161460867445811131031767834507837",
+        "beta": "0.3",
+        "uplift": "0.0",
+        "per_arrival": "0.00551819161757163482393285655242191301168716696547651751761760",
+        "per_execution": "0.015",
+        "second_moment": "0.00343047578892369964887825915675562258893218879687123505678558",
+        "variance": "0.00340002535019546179320210927038681359816547169904158048345525",
+        "informed_fill": "0.110363832351432696478657131048438260233743339309530350352351",
+        "uninformed_fill": "0.257515608820009625116866639113022607212067791722237484155486"
+      },
+      "risk_theory": {
+        "volume_mean": "11.0363832351432696478657131048438260233743339309530350352351",
+        "volume_variance": "6.97632473804488889104572825566929392114538755366575859119033",
+        "informed_volume_mean": "3.31091497054298089435971393145314780701230017928591051057053",
+        "uninformed_volume_mean": "7.72546826460028875350599917339067821636203375166712452466458",
+        "inventory_mean": "0",
+        "inventory_variance": "11.0363832351432696478657131048438260233743339309530350352351",
+        "markout_mean": "0.165545748527149044717985696572657390350615008964295525528528",
+        "markout_variance": "0.102000760505863853796063278111604407944964150971247414503658",
+        "wealth_mean": "0.165545748527149044717985696572657390350615008964295525528528",
+        "wealth_variance": "1.70227632960163795273659167831395918133424257095943749461275"
+      },
+      "mean_markout": {
+        "estimate": 0.005888888888888889,
+        "se": 0.006055555555555557,
+        "half_width": 0.011868670795270328,
+        "interval": [
+          -0.0059797819063814395,
+          0.017757559684159218
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.3450083333333333,
+        "se": 0.11500277777777777,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          0.1196070307668256,
+          0.570409635899841
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 0.3333333333333333,
+        "se": 0.11111111111111117,
+        "relative_se": 0.33333333333333354,
+        "interval": [
+          0.11555955727332717,
+          0.5511071093933395
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 34,
+        "informed_executions": 10,
+        "zero_fill_replications": 0,
+        "expected_executions": 33.10914970542981,
+        "beta": 0.29411764705882354,
+        "h": 0.015588235294117648,
+        "beta_interval": [
+          0.1683463067042242,
+          0.4616890979471443
+        ],
+        "h_interval": [
+          -0.03099426239176494,
+          0.06217073298000023
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0018",
+      "seconds": 0.008612300036475062,
+      "theory": {
+        "fill": "1",
+        "beta": "0.0",
+        "uplift": "0.0",
+        "per_arrival": "0.0950",
+        "per_execution": "0.095",
+        "second_moment": "0.0190250",
+        "variance": "0.010000000",
+        "informed_fill": "0.0",
+        "uninformed_fill": "1.0"
+      },
+      "risk_theory": {
+        "volume_mean": "30",
+        "volume_variance": "0",
+        "informed_volume_mean": "0.0",
+        "uninformed_volume_mean": "30.0",
+        "inventory_mean": "0",
+        "inventory_variance": "30",
+        "markout_mean": "2.8500",
+        "markout_variance": "0.300000000",
+        "wealth_mean": "2.8500",
+        "wealth_variance": "4.650000000"
+      },
+      "mean_markout": {
+        "estimate": 0.10833333333333334,
+        "se": 0.003849001794597506,
+        "half_width": 0.007543904893841145,
+        "interval": [
+          0.10078942843949219,
+          0.11587723822717448
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 5.693333333333334,
+        "se": 1.8977777777777785,
+        "relative_se": 0.3333333333333334,
+        "interval": [
+          1.9737572382284303,
+          9.412909428438239
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 17.333333333333336,
+        "se": 5.7777777777777795,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          6.0090969782130195,
+          28.657569688453652
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 90,
+        "informed_executions": 0,
+        "zero_fill_replications": 0,
+        "expected_executions": 90.0,
+        "beta": 0.0,
+        "h": 0.10833333333333334,
+        "beta_interval": [
+          0.0,
+          0.04093562556432678
+        ],
+        "h_interval": [
+          0.07970203944355084,
+          0.13696462722311584
+        ],
+        "beta_status": "low_precision",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0019",
+      "seconds": 0.012662600027397275,
+      "theory": {
+        "fill": "0.135335283236612691893999494972484403407631545909575881468159",
+        "beta": "0.0",
+        "uplift": "0.0",
+        "per_arrival": "0.0128568519074782057299299520223860183237249968614097087394751",
+        "per_execution": "0.095",
+        "second_moment": "0.00257475376357655646328334039185151577483019016092968114493172",
+        "variance": "0.00240945512260573048613253524986051356386768375125956390213608",
+        "informed_fill": "0E-61",
+        "uninformed_fill": "0.135335283236612691893999494972484403407631545909575881468159"
+      },
+      "risk_theory": {
+        "volume_mean": "4.06005849709838075681998484917453210222894637728727644404477",
+        "volume_variance": "3.51058933043635534800844421097729483587158435068300860095677",
+        "informed_volume_mean": "0E-61",
+        "uninformed_volume_mean": "4.06005849709838075681998484917453210222894637728727644404477",
+        "inventory_mean": "0",
+        "inventory_variance": "4.06005849709838075681998484917453210222894637728727644404477",
+        "markout_mean": "0.385705557224346171897898560671580549711749905842291262184253",
+        "markout_variance": "0.0722836536781719145839760574958154069160305125377869170640824",
+        "wealth_mean": "0.385705557224346171897898560671580549711749905842291262184253",
+        "wealth_variance": "0.660992135757437124322873860626122561739227737244442001450572"
+      },
+      "mean_markout": {
+        "estimate": 0.019055555555555558,
+        "se": 0.0037531879453454532,
+        "half_width": 0.007356113200086971,
+        "interval": [
+          0.011699442355468586,
+          0.02641166875564253
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.5947,
+        "se": 0.19823333333333332,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          0.20616980613134334,
+          0.9832301938686567
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "relative_se": null,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "status": "empirically_degenerate"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 17,
+        "informed_executions": 0,
+        "zero_fill_replications": 0,
+        "expected_executions": 12.180175491295143,
+        "beta": 0.0,
+        "h": 0.10088235294117648,
+        "beta_interval": [
+          0.0,
+          0.1843181350088518
+        ],
+        "h_interval": [
+          0.035004752944588005,
+          0.16675995293776497
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0020",
+      "seconds": 0.008127099834382534,
+      "theory": {
+        "fill": "0.135335283236612691893999494972484403407631545909575881468159",
+        "beta": "0E+59",
+        "uplift": "0.0",
+        "per_arrival": "0.0128568519074782057299299520223860183237249968614097087394751",
+        "per_execution": "0.095",
+        "second_moment": "0.00257475376357655646328334039185151577483019016092968114493172",
+        "variance": "0.00240945512260573048613253524986051356386768375125956390213608",
+        "informed_fill": "0.0",
+        "uninformed_fill": "0.135335283236612691893999494972484403407631545909575881468159"
+      },
+      "risk_theory": {
+        "volume_mean": "4.06005849709838075681998484917453210222894637728727644404477",
+        "volume_variance": "3.51058933043635534800844421097729483587158435068300860095677",
+        "informed_volume_mean": "0.0",
+        "uninformed_volume_mean": "4.06005849709838075681998484917453210222894637728727644404477",
+        "inventory_mean": "0",
+        "inventory_variance": "4.06005849709838075681998484917453210222894637728727644404477",
+        "markout_mean": "0.385705557224346171897898560671580549711749905842291262184253",
+        "markout_variance": "0.0722836536781719145839760574958154069160305125377869170640824",
+        "wealth_mean": "0.385705557224346171897898560671580549711749905842291262184253",
+        "wealth_variance": "0.660992135757437124322873860626122561739227737244442001450572"
+      },
+      "mean_markout": {
+        "estimate": 0.019055555555555558,
+        "se": 0.0037531879453454532,
+        "half_width": 0.007356113200086971,
+        "interval": [
+          0.011699442355468586,
+          0.02641166875564253
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation"
+      },
+      "wealth_variance": {
+        "estimate": 0.5947,
+        "se": 0.19823333333333332,
+        "relative_se": 0.3333333333333333,
+        "interval": [
+          0.20616980613134334,
+          0.9832301938686567
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "relative_se": null,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "status": "empirically_degenerate"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 17,
+        "informed_executions": 0,
+        "zero_fill_replications": 0,
+        "expected_executions": 12.180175491295143,
+        "beta": 0.0,
+        "h": 0.10088235294117648,
+        "beta_interval": [
+          0.0,
+          0.1843181350088518
+        ],
+        "h_interval": [
+          0.035004752944588005,
+          0.16675995293776497
+        ],
+        "beta_status": "inconclusive",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0021",
+      "seconds": 0.009740900015458465,
+      "theory": {
+        "fill": "1",
+        "beta": "1.0",
+        "uplift": "0.0",
+        "per_arrival": "-0.0050",
+        "per_execution": "-0.005",
+        "second_moment": "0.0000250",
+        "variance": "0E-9",
+        "informed_fill": "1.0",
+        "uninformed_fill": "0.0"
+      },
+      "risk_theory": {
+        "volume_mean": "30",
+        "volume_variance": "0",
+        "informed_volume_mean": "30.0",
+        "uninformed_volume_mean": "0.0",
+        "inventory_mean": "0",
+        "inventory_variance": "30",
+        "markout_mean": "-0.1500",
+        "markout_variance": "0E-9",
+        "wealth_mean": "-0.1500",
+        "wealth_variance": "4.350000000"
+      },
+      "mean_markout": {
+        "estimate": -0.005,
+        "se": 0.0,
+        "half_width": 0.0,
+        "interval": [
+          -0.005,
+          -0.005
+        ],
+        "family": 1,
+        "status": "empirically_degenerate"
+      },
+      "wealth_variance": {
+        "estimate": 0.17333333333333337,
+        "se": 0.057777777777777733,
+        "relative_se": 0.33333333333333304,
+        "interval": [
+          0.06009096978213033,
+          0.28657569688453643
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "inventory_variance": {
+        "estimate": 4.0,
+        "se": 1.3333333333333335,
+        "relative_se": 0.33333333333333337,
+        "interval": [
+          1.3867146872799276,
+          6.613285312720072
+        ],
+        "status": "fourth_moment_asymptotic"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 90,
+        "informed_executions": 90,
+        "zero_fill_replications": 0,
+        "expected_executions": 90.0,
+        "beta": 1.0,
+        "h": -0.004999999999999999,
+        "beta_interval": [
+          0.9590643744356734,
+          1.0
+        ],
+        "h_interval": [
+          -0.0050000000000000044,
+          0.02363129388978251
+        ],
+        "beta_status": "low_precision",
+        "h_status": "inconclusive"
+      }
+    },
+    {
+      "id": "I-0022",
+      "seconds": 0.007250899914652109,
+      "theory": {
+        "fill": "0E-61",
+        "beta": null,
+        "uplift": null,
+        "per_arrival": "0E-65",
+        "per_execution": null,
+        "second_moment": "0E-68",
+        "variance": "0E-126",
+        "informed_fill": "0E-62",
+        "uninformed_fill": "0E-62"
+      },
+      "risk_theory": {
+        "volume_mean": "0E-61",
+        "volume_variance": "0E-120",
+        "informed_volume_mean": "0E-62",
+        "uninformed_volume_mean": "0E-62",
+        "inventory_mean": "0",
+        "inventory_variance": "0E-61",
+        "markout_mean": "0E-65",
+        "markout_variance": "0E-126",
+        "wealth_mean": "0E-65",
+        "wealth_variance": "0E-126"
+      },
+      "mean_markout": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "half_width": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "family": 1,
+        "status": "empirically_degenerate"
+      },
+      "wealth_variance": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "relative_se": null,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "status": "empirically_degenerate"
+      },
+      "inventory_variance": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "relative_se": null,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "status": "empirically_degenerate"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 0,
+        "informed_executions": 0,
+        "zero_fill_replications": 3,
+        "expected_executions": 0.0,
+        "beta": null,
+        "h": null,
+        "beta_interval": null,
+        "h_interval": null,
+        "beta_status": "undefined",
+        "h_status": "undefined"
+      }
+    },
+    {
+      "id": "I-0023",
+      "seconds": 0.008301799884065986,
+      "theory": {
+        "fill": "0E-61",
+        "beta": null,
+        "uplift": null,
+        "per_arrival": "0E-64",
+        "per_execution": null,
+        "second_moment": "0E-67",
+        "variance": "0E-123",
+        "informed_fill": "0.0",
+        "uninformed_fill": "0E-61"
+      },
+      "risk_theory": {
+        "volume_mean": "0E-61",
+        "volume_variance": "0E-120",
+        "informed_volume_mean": "0.0",
+        "uninformed_volume_mean": "0E-61",
+        "inventory_mean": "0",
+        "inventory_variance": "0E-61",
+        "markout_mean": "0E-64",
+        "markout_variance": "0E-123",
+        "wealth_mean": "0E-64",
+        "wealth_variance": "0E-123"
+      },
+      "mean_markout": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "half_width": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "family": 1,
+        "status": "empirically_degenerate"
+      },
+      "wealth_variance": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "relative_se": null,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "status": "empirically_degenerate"
+      },
+      "inventory_variance": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "relative_se": null,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "status": "empirically_degenerate"
+      },
+      "conditional": {
+        "arrivals": 90,
+        "executions": 0,
+        "informed_executions": 0,
+        "zero_fill_replications": 3,
+        "expected_executions": 0.0,
+        "beta": null,
+        "h": null,
+        "beta_interval": null,
+        "h_interval": null,
+        "beta_status": "undefined",
+        "h_status": "undefined"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "cell": "I-0002",
+      "effect": "volume",
+      "paired_markout": {
+        "estimate": -0.005277777777777778,
+        "se": 0.0022818391975458724,
+        "half_width": 0.0044723226457016865,
+        "interval": [
+          -0.009750100423479464,
+          -0.0008054551320760914
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.02155993201017292
+      },
+      "wealth_variance_difference": {
+        "estimate": 0.8043916666666665,
+        "se": 0.2772768946450682,
+        "interval": [
+          0.2609389394172258,
+          1.347844393916107
+        ]
+      }
+    },
+    {
+      "cell": "I-0002",
+      "effect": "selection",
+      "paired_markout": {
+        "estimate": -0.015944444444444445,
+        "se": 0.005594585124569058,
+        "half_width": 0.010965185352598883,
+        "interval": [
+          -0.026909629797043328,
+          -0.004979259091845562
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.18368049266437236
+      },
+      "wealth_variance_difference": {
+        "estimate": 2.6688,
+        "se": 1.516118702545527,
+        "interval": [
+          -0.302738053276828,
+          5.640338053276828
+        ]
+      }
+    },
+    {
+      "cell": "I-0002",
+      "effect": "total",
+      "paired_markout": {
+        "estimate": -0.021222222222222226,
+        "se": 0.007873027873774778,
+        "half_width": 0.01543085108187852,
+        "interval": [
+          -0.036653073304100746,
+          -0.005791371140343705
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.3017141655273951
+      },
+      "wealth_variance_difference": {
+        "estimate": 3.4731916666666667,
+        "se": 1.3928621885542056,
+        "interval": [
+          0.7432319416727857,
+          6.203151391660548
+        ]
+      }
+    },
+    {
+      "cell": "I-0005",
+      "effect": "volume",
+      "paired_markout": {
+        "estimate": -0.06216666666666667,
+        "se": 0.011402972322064886,
+        "half_width": 0.02234941506795424,
+        "interval": [
+          -0.08451608173462091,
+          -0.039817251598712425
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 1.1072301505952846
+      },
+      "wealth_variance_difference": {
+        "estimate": -2.4314250000000004,
+        "se": 0.8963217757172923,
+        "interval": [
+          -4.188183398964881,
+          -0.6746666010351194
+        ]
+      }
+    },
+    {
+      "cell": "I-0005",
+      "effect": "selection",
+      "paired_markout": {
+        "estimate": 0.0022777777777777783,
+        "se": 0.0021991861569877207,
+        "half_width": 0.004310325662994981,
+        "interval": [
+          -0.002032547885217203,
+          0.00658810344077276
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.27101349014181936
+      },
+      "wealth_variance_difference": {
+        "estimate": -0.4709666666666667,
+        "se": 0.18355412502385118,
+        "interval": [
+          -0.8307261409271773,
+          -0.11120719240615606
+        ]
+      }
+    },
+    {
+      "cell": "I-0005",
+      "effect": "total",
+      "paired_markout": {
+        "estimate": -0.05988888888888889,
+        "se": 0.009662994193836792,
+        "half_width": 0.01893912060273976,
+        "interval": [
+          -0.07882800949162865,
+          -0.04094976828614913
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.8660292560043513
+      },
+      "wealth_variance_difference": {
+        "estimate": -2.9023916666666674,
+        "se": 0.9679785764427643,
+        "interval": [
+          -4.799594814300837,
+          -1.0051885190324978
+        ]
+      }
+    },
+    {
+      "cell": "I-0008",
+      "effect": "volume",
+      "paired_markout": {
+        "estimate": 0.003333333333333332,
+        "se": 0.0014561491580090168,
+        "half_width": 0.0028539999058159967,
+        "interval": [
+          0.0004793334275173351,
+          0.0061873332391493285
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.03781581989321293
+      },
+      "wealth_variance_difference": {
+        "estimate": -1.4342750000000004,
+        "se": 0.5965564866264645,
+        "interval": [
+          -2.6035042285316212,
+          -0.2650457714683796
+        ]
+      }
+    },
+    {
+      "cell": "I-0008",
+      "effect": "selection",
+      "paired_markout": {
+        "estimate": -0.014166666666666668,
+        "se": 0.003320809807528547,
+        "half_width": 0.00650866762226334,
+        "interval": [
+          -0.02067533428893001,
+          -0.007657999044403328
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.36503882304863117
+      },
+      "wealth_variance_difference": {
+        "estimate": 1.4454500000000001,
+        "se": 0.5527171948864521,
+        "interval": [
+          0.36214420438654793,
+          2.5287557956134523
+        ]
+      }
+    },
+    {
+      "cell": "I-0008",
+      "effect": "total",
+      "paired_markout": {
+        "estimate": -0.010833333333333335,
+        "se": 0.003952261424851648,
+        "half_width": 0.007746290050196186,
+        "interval": [
+          -0.01857962338352952,
+          -0.0030870432831371494
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.36095856215676514
+      },
+      "wealth_variance_difference": {
+        "estimate": 0.011174999999999713,
+        "se": 0.15342794688145747,
+        "interval": [
+          -0.28953825010958145,
+          0.3118882501095809
+        ]
+      }
+    },
+    {
+      "cell": "I-0011",
+      "effect": "volume",
+      "paired_markout": {
+        "estimate": 0.0074444444444444445,
+        "se": 0.007853598687587686,
+        "half_width": 0.015392770576702897,
+        "interval": [
+          -0.007948326132258453,
+          0.022837215021147342
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.5362816659510519
+      },
+      "wealth_variance_difference": {
+        "estimate": -0.30079999999999996,
+        "se": 0.11456615750056577,
+        "interval": [
+          -0.5253455425482523,
+          -0.07625445745174766
+        ]
+      }
+    },
+    {
+      "cell": "I-0011",
+      "effect": "selection",
+      "paired_markout": {
+        "estimate": -0.010111111111111112,
+        "se": 0.0011479987955428789,
+        "half_width": 0.0022500362935594033,
+        "interval": [
+          -0.012361147404670515,
+          -0.00786107481755171
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.01892143395223113
+      },
+      "wealth_variance_difference": {
+        "estimate": -0.053175000000000014,
+        "se": 0.018346360901642954,
+        "interval": [
+          -0.089133206614594,
+          -0.017216793385406035
+        ]
+      }
+    },
+    {
+      "cell": "I-0011",
+      "effect": "total",
+      "paired_markout": {
+        "estimate": -0.0026666666666666674,
+        "se": 0.006708894041439264,
+        "half_width": 0.013149190697316324,
+        "interval": [
+          -0.015815857363982992,
+          0.010482524030649656
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.3995014108429444
+      },
+      "wealth_variance_difference": {
+        "estimate": -0.353975,
+        "se": 0.12081818324564303,
+        "interval": [
+          -0.5907742878390209,
+          -0.11717571216097908
+        ]
+      }
+    },
+    {
+      "cell": "I-0014",
+      "effect": "volume",
+      "paired_markout": {
+        "estimate": -0.009166666666666668,
+        "se": 0.004899924413627139,
+        "half_width": 0.009603675377677734,
+        "interval": [
+          -0.018770342044344402,
+          0.00043700871101106514
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.21289580995648483
+      },
+      "wealth_variance_difference": {
+        "estimate": -0.06367500000000037,
+        "se": 1.650780876017468,
+        "interval": [
+          -3.299146063361718,
+          3.1717960633617173
+        ]
+      }
+    },
+    {
+      "cell": "I-0014",
+      "effect": "selection",
+      "paired_markout": {
+        "estimate": 0.00988888888888889,
+        "se": 0.0019539450438965525,
+        "half_width": 0.003829661913807777,
+        "interval": [
+          0.006059226975081112,
+          0.013718550802696667
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.04307103064066851
+      },
+      "wealth_variance_difference": {
+        "estimate": 1.815516666666667,
+        "se": 0.6386560971480533,
+        "interval": [
+          0.5637737177495685,
+          3.0672596155837653
+        ]
+      }
+    },
+    {
+      "cell": "I-0014",
+      "effect": "total",
+      "paired_markout": {
+        "estimate": 0.0007222222222222223,
+        "se": 0.003133353033823017,
+        "half_width": 0.006141259097142426,
+        "interval": [
+          -0.0054190368749202035,
+          0.006863481319364648
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.09416535922560018
+      },
+      "wealth_variance_difference": {
+        "estimate": 1.7518416666666665,
+        "se": 1.9200006141512165,
+        "interval": [
+          -2.0112903873645025,
+          5.514973720697835
+        ]
+      }
+    },
+    {
+      "cell": "I-0017",
+      "effect": "volume",
+      "paired_markout": {
+        "estimate": -0.0057777777777777775,
+        "se": 0.006055555555555557,
+        "half_width": 0.011868670795270328,
+        "interval": [
+          -0.017646448573048104,
+          0.006090893017492551
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 1.0
+      },
+      "wealth_variance_difference": {
+        "estimate": -1.3749916666666668,
+        "se": 0.6541160631583589,
+        "interval": [
+          -2.657035592166178,
+          -0.09294774116715598
+        ]
+      }
+    },
+    {
+      "cell": "I-0017",
+      "effect": "selection",
+      "paired_markout": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "half_width": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "family": 1,
+        "status": "empirically_degenerate",
+        "CRN_variance_ratio": 0.0
+      },
+      "wealth_variance_difference": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cell": "I-0017",
+      "effect": "total",
+      "paired_markout": {
+        "estimate": -0.0057777777777777775,
+        "se": 0.006055555555555557,
+        "half_width": 0.011868670795270328,
+        "interval": [
+          -0.017646448573048104,
+          0.006090893017492551
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 1.0
+      },
+      "wealth_variance_difference": {
+        "estimate": -1.3749916666666668,
+        "se": 0.6541160631583589,
+        "interval": [
+          -2.657035592166178,
+          -0.09294774116715598
+        ]
+      }
+    },
+    {
+      "cell": "I-0020",
+      "effect": "volume",
+      "paired_markout": {
+        "estimate": -0.08927777777777779,
+        "se": 0.007601981548043259,
+        "half_width": 0.014899610045302832,
+        "interval": [
+          -0.10417738782308061,
+          -0.07437816773247496
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 1.999572832123026
+      },
+      "wealth_variance_difference": {
+        "estimate": -5.098633333333334,
+        "se": 1.80429620631521,
+        "interval": [
+          -8.634988915153397,
+          -1.5622777515132715
+        ]
+      }
+    },
+    {
+      "cell": "I-0020",
+      "effect": "selection",
+      "paired_markout": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "half_width": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "family": 1,
+        "status": "empirically_degenerate",
+        "CRN_variance_ratio": 0.0
+      },
+      "wealth_variance_difference": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cell": "I-0020",
+      "effect": "total",
+      "paired_markout": {
+        "estimate": -0.08927777777777779,
+        "se": 0.007601981548043259,
+        "half_width": 0.014899610045302832,
+        "interval": [
+          -0.10417738782308061,
+          -0.07437816773247496
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 1.999572832123026
+      },
+      "wealth_variance_difference": {
+        "estimate": -5.098633333333334,
+        "se": 1.80429620631521,
+        "interval": [
+          -8.634988915153397,
+          -1.5622777515132715
+        ]
+      }
+    },
+    {
+      "cell": "I-0023",
+      "effect": "volume",
+      "paired_markout": {
+        "estimate": 0.005,
+        "se": 0.0,
+        "half_width": 0.0,
+        "interval": [
+          0.005,
+          0.005
+        ],
+        "family": 1,
+        "status": "empirically_degenerate",
+        "CRN_variance_ratio": null
+      },
+      "wealth_variance_difference": {
+        "estimate": -0.17333333333333337,
+        "se": 0.057777777777777733,
+        "interval": [
+          -0.28657569688453643,
+          -0.06009096978213033
+        ]
+      }
+    },
+    {
+      "cell": "I-0023",
+      "effect": "selection",
+      "paired_markout": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "half_width": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "family": 1,
+        "status": "empirically_degenerate",
+        "CRN_variance_ratio": null
+      },
+      "wealth_variance_difference": {
+        "estimate": 0.0,
+        "se": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cell": "I-0023",
+      "effect": "total",
+      "paired_markout": {
+        "estimate": 0.005,
+        "se": 0.0,
+        "half_width": 0.0,
+        "interval": [
+          0.005,
+          0.005
+        ],
+        "family": 1,
+        "status": "empirically_degenerate",
+        "CRN_variance_ratio": null
+      },
+      "wealth_variance_difference": {
+        "estimate": -0.17333333333333337,
+        "se": 0.057777777777777733,
+        "interval": [
+          -0.28657569688453643,
+          -0.06009096978213033
+        ]
+      }
+    }
+  ],
+  "replication_archive": "results\\metadata\\phase6-integration-replications.npz",
+  "archive_bytes": 6895
+}

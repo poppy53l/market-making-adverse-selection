@@ -1,0 +1,11 @@
+curve,bootstrap_seed,draws,topology_counts,bracket_counts,observed,unique_branch_fraction,root_percentile_interval,bracket_endpoint_percentile_envelope,zero_volume_grid_points,interpolation
+E1-group1-sNone,661002,2000,"{""continuous_bracket"": 2000}","{""[0.45, 0.5]"": 1114, ""[0.4, 0.45]"": 886}","[{""kind"": ""continuous_bracket"", ""bracket"": [0.45, 0.5], ""root"": 0.4502429149797571}]",1.0,"[0.44643317715773434, 0.45396412723496393]","[0.4, 0.5]",[],affine alpha only
+E4-group70-sNone,664071,2000,"{""continuous_bracket"": 2000}","{""[0.03, 0.04]"": 2000}","[{""kind"": ""continuous_bracket"", ""bracket"": [0.03, 0.04], ""root"": null}]",1.0,,"[0.03, 0.04]",[],none; spread brackets
+E4-group71-sNone,664072,2000,"{""continuous_bracket"": 2000}","{""[0.06, 0.07]"": 2000}","[{""kind"": ""continuous_bracket"", ""bracket"": [0.06, 0.07], ""root"": null}]",1.0,,"[0.06, 0.07]",[],none; spread brackets
+E4-group72-sNone,664073,2000,"{""continuous_bracket"": 2000}","{""[0.1, 0.11]"": 2000}","[{""kind"": ""continuous_bracket"", ""bracket"": [0.1, 0.11], ""root"": null}]",1.0,,"[0.1, 0.11]",[],none; spread brackets
+E5-group30-s.03,665031,2000,"{""continuous_bracket"": 2000}","{""[0.1, 0.5]"": 2000}","[{""kind"": ""continuous_bracket"", ""bracket"": [0.1, 0.5], ""root"": 0.15189394341713486}]",1.0,"[0.14817145294629414, 0.15547426498903555]","[0.1, 0.5]",[],affine alpha only
+E5-group30-s.10,765031,2000,"{""no_root"": 2000}",{},[],0.0,,,[],affine alpha only
+E5-group30-s.18,865031,2000,"{""no_root"": 2000}",{},[],0.0,,,[],affine alpha only
+E5-group31-s.03,665032,2000,"{""no_root"": 2000}",{},[],0.0,,,[],affine alpha only
+E5-group31-s.10,765032,2000,"{""no_root"": 2000}",{},[],0.0,,,[],affine alpha only
+E5-group31-s.18,865032,2000,"{""no_root"": 2000}",{},[],0.0,,,[],affine alpha only

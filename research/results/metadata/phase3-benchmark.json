@@ -1,0 +1,886 @@
+{
+  "timestamp_utc": "2026-12-20T22:06:15.110632+00:00",
+  "python": "3.12.10",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "hardware_supplied": "Intel Core Ultra 5 125H; 14 cores, 18 logical processors (Win32_Processor)",
+  "logical_cpu_count": 18,
+  "workload": "deterministic ten-operation blocks v1; no random seed required",
+  "repetitions": 3,
+  "automatic_invariants": false,
+  "memory_note": "separate tracemalloc run; excludes prebuilt requests, not process RSS",
+  "git_commit": null,
+  "git_note": "local project not yet initialized as a Git repository",
+  "measurements": [
+    {
+      "operations": 1000,
+      "offered_levels_per_side": 10,
+      "generation_seconds": 0.0035422000801190734,
+      "runtime_seconds": [
+        0.015698300092481077,
+        0.015160800074227154,
+        0.01791840000078082
+      ],
+      "median_seconds": 0.015698300092481077,
+      "minimum_seconds": 0.015160800074227154,
+      "maximum_seconds": 0.01791840000078082,
+      "operations_per_second": 63701.16471903631,
+      "traced_current_bytes": 138832,
+      "traced_peak_bytes": 139965,
+      "final_active_orders": 86,
+      "final_active_levels": 5,
+      "retained_order_records": 900
+    },
+    {
+      "operations": 10000,
+      "offered_levels_per_side": 10,
+      "generation_seconds": 0.03808179998304695,
+      "runtime_seconds": [
+        0.17463630007114261,
+        0.17515410005580634,
+        0.17127539997454733
+      ],
+      "median_seconds": 0.17463630007114261,
+      "minimum_seconds": 0.17127539997454733,
+      "maximum_seconds": 0.17515410005580634,
+      "operations_per_second": 57261.86363273982,
+      "traced_current_bytes": 1359016,
+      "traced_peak_bytes": 1360150,
+      "final_active_orders": 857,
+      "final_active_levels": 5,
+      "retained_order_records": 9000
+    },
+    {
+      "operations": 100000,
+      "offered_levels_per_side": 10,
+      "generation_seconds": 0.41277709999121726,
+      "runtime_seconds": [
+        1.7918834000593051,
+        1.735831500031054,
+        1.7713020999217406
+      ],
+      "median_seconds": 1.7713020999217406,
+      "minimum_seconds": 1.735831500031054,
+      "maximum_seconds": 1.7918834000593051,
+      "operations_per_second": 56455.64356549805,
+      "traced_current_bytes": 15296408,
+      "traced_peak_bytes": 16897048,
+      "final_active_orders": 8572,
+      "final_active_levels": 5,
+      "retained_order_records": 90000
+    },
+    {
+      "operations": 1000,
+      "offered_levels_per_side": 1000,
+      "generation_seconds": 0.016867600032128394,
+      "runtime_seconds": [
+        0.017942399950698018,
+        0.01199510006699711,
+        0.01697459991555661
+      ],
+      "median_seconds": 0.01697459991555661,
+      "minimum_seconds": 0.01199510006699711,
+      "maximum_seconds": 0.017942399950698018,
+      "operations_per_second": 58911.55049159869,
+      "traced_current_bytes": 146864,
+      "traced_peak_bytes": 147997,
+      "final_active_orders": 86,
+      "final_active_levels": 43,
+      "retained_order_records": 900
+    },
+    {
+      "operations": 10000,
+      "offered_levels_per_side": 1000,
+      "generation_seconds": 0.021036999998614192,
+      "runtime_seconds": [
+        0.13477000000420958,
+        0.15717559994664043,
+        0.17311610002070665
+      ],
+      "median_seconds": 0.15717559994664043,
+      "minimum_seconds": 0.13477000000420958,
+      "maximum_seconds": 0.17311610002070665,
+      "operations_per_second": 63623.10691605377,
+      "traced_current_bytes": 1483440,
+      "traced_peak_bytes": 1484574,
+      "final_active_orders": 857,
+      "final_active_levels": 429,
+      "retained_order_records": 9000
+    },
+    {
+      "operations": 100000,
+      "offered_levels_per_side": 1000,
+      "generation_seconds": 0.36983239999972284,
+      "runtime_seconds": [
+        1.69490759994369,
+        1.5920295000541955,
+        1.6117536999518052
+      ],
+      "median_seconds": 1.6117536999518052,
+      "minimum_seconds": 1.5920295000541955,
+      "maximum_seconds": 1.69490759994369,
+      "operations_per_second": 62044.21928920667,
+      "traced_current_bytes": 15569408,
+      "traced_peak_bytes": 17221872,
+      "final_active_orders": 8572,
+      "final_active_levels": 429,
+      "retained_order_records": 90000
+    }
+  ],
+  "matching_examples": {
+    "sell_A_FIFO": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "A",
+          "seller": "incoming",
+          "price_ticks": 10000,
+          "quantity": 5,
+          "sequence": 1
+        },
+        {
+          "trade_id": "T2",
+          "resting_order_id": "B",
+          "aggressive_order_id": "incoming",
+          "buyer": "B",
+          "seller": "incoming",
+          "price_ticks": 10000,
+          "quantity": 1,
+          "sequence": 2
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 5,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 5,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "B",
+            "participant": "B",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 3,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 2,
+          "remaining": 2,
+          "filled": 1,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "partially_filled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "sell",
+            "kind": "market",
+            "quantity": 6,
+            "price_ticks": null
+          },
+          "arrival_sequence": 3,
+          "remaining": 0,
+          "filled": 6,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        }
+      ],
+      "vwap_currency": "100"
+    },
+    "sell_B_levels": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "A",
+          "seller": "incoming",
+          "price_ticks": 10000,
+          "quantity": 3,
+          "sequence": 1
+        },
+        {
+          "trade_id": "T2",
+          "resting_order_id": "B",
+          "aggressive_order_id": "incoming",
+          "buyer": "B",
+          "seller": "incoming",
+          "price_ticks": 9999,
+          "quantity": 4,
+          "sequence": 2
+        },
+        {
+          "trade_id": "T3",
+          "resting_order_id": "C",
+          "aggressive_order_id": "incoming",
+          "buyer": "C",
+          "seller": "incoming",
+          "price_ticks": 9998,
+          "quantity": 1,
+          "sequence": 3
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 3,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 3,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "B",
+            "participant": "B",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 4,
+            "price_ticks": 9999
+          },
+          "arrival_sequence": 2,
+          "remaining": 0,
+          "filled": 4,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "C",
+            "participant": "C",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 5,
+            "price_ticks": 9998
+          },
+          "arrival_sequence": 3,
+          "remaining": 4,
+          "filled": 1,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "partially_filled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "sell",
+            "kind": "market",
+            "quantity": 8,
+            "price_ticks": null
+          },
+          "arrival_sequence": 4,
+          "remaining": 0,
+          "filled": 8,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        }
+      ],
+      "vwap_currency": "99.9925"
+    },
+    "sell_C_limit": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "A",
+          "seller": "incoming",
+          "price_ticks": 10000,
+          "quantity": 4,
+          "sequence": 1
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 4,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 4,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "B",
+            "participant": "B",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 6,
+            "price_ticks": 9998
+          },
+          "arrival_sequence": 2,
+          "remaining": 6,
+          "filled": 0,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "open"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 8,
+            "price_ticks": 9999
+          },
+          "arrival_sequence": 3,
+          "remaining": 4,
+          "filled": 4,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "partially_filled"
+        }
+      ],
+      "vwap_currency": "100"
+    },
+    "sell_D_cancel": {
+      "executions": [],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 4,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 0,
+          "cancelled": 4,
+          "expired": 0,
+          "status": "cancelled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "sell",
+            "kind": "market",
+            "quantity": 4,
+            "price_ticks": null
+          },
+          "arrival_sequence": 2,
+          "remaining": 0,
+          "filled": 0,
+          "cancelled": 0,
+          "expired": 4,
+          "status": "expired"
+        }
+      ],
+      "vwap_currency": null
+    },
+    "sell_E_shortfall": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "A",
+          "seller": "incoming",
+          "price_ticks": 10000,
+          "quantity": 2,
+          "sequence": 1
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 2,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 2,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "sell",
+            "kind": "market",
+            "quantity": 5,
+            "price_ticks": null
+          },
+          "arrival_sequence": 2,
+          "remaining": 0,
+          "filled": 2,
+          "cancelled": 0,
+          "expired": 3,
+          "status": "expired"
+        }
+      ],
+      "vwap_currency": "100"
+    },
+    "sell_F_improvement": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "A",
+          "seller": "incoming",
+          "price_ticks": 10000,
+          "quantity": 2,
+          "sequence": 1
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 2,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 2,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 2,
+            "price_ticks": 9990
+          },
+          "arrival_sequence": 2,
+          "remaining": 0,
+          "filled": 2,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        }
+      ],
+      "vwap_currency": "100"
+    },
+    "buy_A_FIFO": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "incoming",
+          "seller": "A",
+          "price_ticks": 10000,
+          "quantity": 5,
+          "sequence": 1
+        },
+        {
+          "trade_id": "T2",
+          "resting_order_id": "B",
+          "aggressive_order_id": "incoming",
+          "buyer": "incoming",
+          "seller": "B",
+          "price_ticks": 10000,
+          "quantity": 1,
+          "sequence": 2
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 5,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 5,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "B",
+            "participant": "B",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 3,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 2,
+          "remaining": 2,
+          "filled": 1,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "partially_filled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "buy",
+            "kind": "market",
+            "quantity": 6,
+            "price_ticks": null
+          },
+          "arrival_sequence": 3,
+          "remaining": 0,
+          "filled": 6,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        }
+      ],
+      "vwap_currency": "100"
+    },
+    "buy_B_levels": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "incoming",
+          "seller": "A",
+          "price_ticks": 10000,
+          "quantity": 3,
+          "sequence": 1
+        },
+        {
+          "trade_id": "T2",
+          "resting_order_id": "B",
+          "aggressive_order_id": "incoming",
+          "buyer": "incoming",
+          "seller": "B",
+          "price_ticks": 10001,
+          "quantity": 4,
+          "sequence": 2
+        },
+        {
+          "trade_id": "T3",
+          "resting_order_id": "C",
+          "aggressive_order_id": "incoming",
+          "buyer": "incoming",
+          "seller": "C",
+          "price_ticks": 10002,
+          "quantity": 1,
+          "sequence": 3
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 3,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 3,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "B",
+            "participant": "B",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 4,
+            "price_ticks": 10001
+          },
+          "arrival_sequence": 2,
+          "remaining": 0,
+          "filled": 4,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "C",
+            "participant": "C",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 5,
+            "price_ticks": 10002
+          },
+          "arrival_sequence": 3,
+          "remaining": 4,
+          "filled": 1,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "partially_filled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "buy",
+            "kind": "market",
+            "quantity": 8,
+            "price_ticks": null
+          },
+          "arrival_sequence": 4,
+          "remaining": 0,
+          "filled": 8,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        }
+      ],
+      "vwap_currency": "100.0075"
+    },
+    "buy_C_limit": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "incoming",
+          "seller": "A",
+          "price_ticks": 10000,
+          "quantity": 4,
+          "sequence": 1
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 4,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 4,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "B",
+            "participant": "B",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 6,
+            "price_ticks": 10002
+          },
+          "arrival_sequence": 2,
+          "remaining": 6,
+          "filled": 0,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "open"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 8,
+            "price_ticks": 10001
+          },
+          "arrival_sequence": 3,
+          "remaining": 4,
+          "filled": 4,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "partially_filled"
+        }
+      ],
+      "vwap_currency": "100"
+    },
+    "buy_D_cancel": {
+      "executions": [],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 4,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 0,
+          "cancelled": 4,
+          "expired": 0,
+          "status": "cancelled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "buy",
+            "kind": "market",
+            "quantity": 4,
+            "price_ticks": null
+          },
+          "arrival_sequence": 2,
+          "remaining": 0,
+          "filled": 0,
+          "cancelled": 0,
+          "expired": 4,
+          "status": "expired"
+        }
+      ],
+      "vwap_currency": null
+    },
+    "buy_E_shortfall": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "incoming",
+          "seller": "A",
+          "price_ticks": 10000,
+          "quantity": 2,
+          "sequence": 1
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 2,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 2,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "buy",
+            "kind": "market",
+            "quantity": 5,
+            "price_ticks": null
+          },
+          "arrival_sequence": 2,
+          "remaining": 0,
+          "filled": 2,
+          "cancelled": 0,
+          "expired": 3,
+          "status": "expired"
+        }
+      ],
+      "vwap_currency": "100"
+    },
+    "buy_F_improvement": {
+      "executions": [
+        {
+          "trade_id": "T1",
+          "resting_order_id": "A",
+          "aggressive_order_id": "incoming",
+          "buyer": "incoming",
+          "seller": "A",
+          "price_ticks": 10000,
+          "quantity": 2,
+          "sequence": 1
+        }
+      ],
+      "orders": [
+        {
+          "request": {
+            "order_id": "A",
+            "participant": "A",
+            "side": "sell",
+            "kind": "limit",
+            "quantity": 2,
+            "price_ticks": 10000
+          },
+          "arrival_sequence": 1,
+          "remaining": 0,
+          "filled": 2,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        },
+        {
+          "request": {
+            "order_id": "incoming",
+            "participant": "incoming",
+            "side": "buy",
+            "kind": "limit",
+            "quantity": 2,
+            "price_ticks": 10010
+          },
+          "arrival_sequence": 2,
+          "remaining": 0,
+          "filled": 2,
+          "cancelled": 0,
+          "expired": 0,
+          "status": "filled"
+        }
+      ],
+      "vwap_currency": "100"
+    }
+  }
+}

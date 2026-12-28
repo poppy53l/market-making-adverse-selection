@@ -1,0 +1,46 @@
+{
+  "archives": {
+    "market-making-adverse-selection-v1.0.0.zip": "a8cea8c4cf027339fd0b221e00db095d74379c1aad6bbf32e8289c59306d574d",
+    "phase9-review-package.zip": "6d516939dda4c4def6006c05fea77720f7b7243525fdeeb5e87d90e87d618586"
+  },
+  "checks": {
+    "E1 bootstrap interval": 1,
+    "E1 empirical root": 1,
+    "analytical mean/fill": 233,
+    "composition interval": 233,
+    "conditional estimates": 233,
+    "conditional profit interval": 233,
+    "execution counts": 233,
+    "fill interval": 233,
+    "grid optimum": 3,
+    "paired effect/SE": 18,
+    "paired simultaneous interval": 18,
+    "primary interval": 233,
+    "primary mean/SE": 233,
+    "replication IDs": 233,
+    "retained exclusions": 1,
+    "risk theory": 54,
+    "selection regret": 3,
+    "variance estimate/SE": 54,
+    "variance interval": 54,
+    "workload": 1
+  },
+  "conditional_statuses": {
+    "adequate": 171,
+    "inconclusive": 2,
+    "low_precision": 60
+  },
+  "failures": [],
+  "manifest_files_verified": 768,
+  "numerical_comparisons": 2305,
+  "review_subset_identical": true,
+  "scope": "Separate read-only implementation; exact archive inputs; no project imports or simulation",
+  "status": "passed",
+  "workload": [
+    233,
+    748000,
+    178480000,
+    93000,
+    34
+  ]
+}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-making-adverse-selection"
+version = "1.0.0"
+description = "Analytical and Monte Carlo study of execution selection and inventory risk."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Hamza Berrahou El Badmoussi"}]
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+research = ["matplotlib>=3.8,<4", "psutil>=5.9,<8"]
+dev = ["pytest>=8,<10"]
+publication = ["pymupdf>=1.24,<2", "cffconvert>=2,<3", "PyYAML>=6,<7"]
+
+[tool.setuptools.packages.find]
+where = ["research/src"]
+
+[tool.pytest.ini_options]
+testpaths = ["research/tests", "tests"]
+addopts = "-ra"

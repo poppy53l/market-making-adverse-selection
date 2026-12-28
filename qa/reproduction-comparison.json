@@ -1,0 +1,11 @@
+{
+  "saved_analysis": {
+    "files_compared": 38,
+    "byte_differences": []
+  },
+  "quick_reproduction": {
+    "cells": 60,
+    "arrays_exactly_equal": true,
+    "new_independent_evidence": false
+  }
+}

@@ -1,0 +1,633 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx,array}
+\usepackage[round,authoryear]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{enumitem}
+\usepackage{needspace}
+\pretocmd{\section}{\Needspace{6\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{5\baselineskip}}{}{}
+\setlist{nosep}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={Market Making Under Adverse Selection: Disentangling Execution Volume, Information Asymmetry and Inventory Risk},pdfauthor={Hamza Berrahou El Badmoussi},pdfsubject={Independent undergraduate research; version 1.0.0}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\title{\vspace{-1.3cm}\Large\bfseries Market Making Under Adverse Selection:\\
+Disentangling Execution Volume,\\ Information Asymmetry and Inventory Risk}
+\author{Hamza Berrahou El Badmoussi\\
+\small Telematics Engineering Student\\
+\small Universidad Polit\'ecnica de Cartagena (UPCT), Spain\\
+\small Independent undergraduate research project}
+\date{\small 28 December 2026 \quad|\quad Report version 1.0.0}
+\begin{document}
+\maketitle
+\vspace{-7mm}
+\begin{abstract}
+\noindent Market maker profitability depends on both the number and information
+content of executions. This study examines those effects in a synthetic,
+fixed-spread market with informed and uninformed customers. Analytical
+expectations and finite-horizon risk identities are compared with seven
+Monte Carlo experiments using exact integer accounting and independently
+implemented event-driven and vectorized engines. A researcher-only random
+thinning control matches expected volume while retaining the arrival
+composition, producing an additive volume/selection decomposition. In the
+central reservation-value configuration, empirical net markout per arrival
+falls from \(0.014958\) under mandatory execution to \(-0.004840425\) under
+selective execution. The paired volume and selection effects are
+\(-0.00660805\) and \(-0.013190375\); selection represents approximately
+66.62\% of the deterioration in this particular comparison. Independent
+held-out evaluation preserves development-selected spreads, including a
+smooth-model choice adjacent to the analytical optimum. Unrestricted
+inventory generates quadratic leading-order terminal wealth variance.
+The study comprises 233 partitioned cells and 93,000 independent random
+addresses, with deliberate coupling across arms. Precision targets and
+retained marginal interval exclusions are reported separately. These
+results explain mechanisms within an explicit IID model; they do not
+establish real-market profitability, empirical causal effects or a
+production trading strategy.
+\end{abstract}
+
+\section{Introduction}
+Market makers provide immediacy by quoting a bid and an ask. Their spread
+revenue must compensate for execution costs, adverse information and the
+risk of holding inventory. An informed customer can choose the side that
+benefits from a subsequent price movement. Even when informed customers
+are a minority of arrivals, they may dominate executions if other customers
+are more sensitive to price.
+
+The central question is: \emph{How does endogenous execution selection
+affect market maker profitability, and under what conditions can spread
+adjustments mitigate adverse selection losses?} A wider spread raises
+revenue conditional on a given trade but may reduce participation and change
+the information mix. Profit per execution therefore need not identify the
+spread maximizing profit per potential arrival.
+
+The contribution is a transparent synthesis: explicit conditioning on
+execution, a controlled additive attribution, finite-horizon inventory
+accounting, and reproducible comparisons under a frozen experimental design.
+The underlying mechanisms are established microstructure ideas. No claim
+of new financial theory, institutional sponsorship or peer review is made.
+
+\section{Background and relationship to the literature}
+\citet{glosten1985} analyze bid, ask and transaction prices with
+heterogeneously informed traders. Their informational spread mechanism
+motivates distinguishing arriving from executed order flow.
+\citet{kyle1985} study strategic insider trading and price formation in
+sequential auctions. Here information is deliberately simpler: an informed
+customer knows the next price sign, and the reference process is exogenous.
+There is no Kyle equilibrium, strategic insider optimization or endogenous
+price impact.
+
+\citet{ho1981} study dealer pricing under transaction and return uncertainty.
+\citet{avellaneda2008} model inventory-sensitive quoting in a limit order
+book. These motivate treating inventory risk separately from trade
+markout. This study does not implement their optimal control problems:
+quotes are symmetric around the current reference and inventory does not
+change the spread. Bibliographic metadata were checked against
+publisher-deposited Crossref records; Kyle's full page range was additionally
+verified on the Econometric Society's article page.
+
+\section{Mathematical framework}
+\subsection{Primitives, timing and notation}
+Time counts potential customer arrivals. At step \(t=0,\ldots,T-1\), the
+maker observes the current reference \(M_t\) and its own inventory, then
+quotes \(M_t-s\) and \(M_t+s\). The latent informed indicator has probability
+\(\alpha\). The next movement is \(D_t=\Delta\epsilon_t\), with independent,
+symmetric sign \(\epsilon_t\). Informed customers choose \(X_t=\epsilon_t\);
+uninformed customers choose an independent symmetric sign \(X_t\).
+Customer buy is \(X_t=+1\), so a fill reduces maker inventory.
+
+\begin{table}[ht]
+\centering\small
+\caption{Notation and units. Conditional quantities are defined only at positive fill probability.}
+\begin{tabular}{@{}ll@{}}
+\toprule Symbol & Meaning\\ \midrule
+\(M_t,D_t,\Delta\) & Reference, next increment and fixed movement magnitude (currency)\\
+\(s,2s,c\) & Half-spread, full spread, cost per executed unit (currency)\\
+\(\alpha,\epsilon_t,X_t\) & Informed arrival probability; movement and customer signs\\
+\(F_t,p_U,p_I,f\) & Fill indicator; type-specific and unconditional fill probabilities\\
+\(\beta\) & Informed share conditional on execution\\
+\(Q_t,C_t,W_t\) & Inventory (asset units), cash and marked wealth (currency)\\
+\(Y_t,g,h\) & Net markout; mean per arrival and per execution (currency)\\
+\(T,v\) & Number of arrivals; \(\Var(Y_t)\) (currency squared)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The execution decision \(F_t\) depends on customer type and willingness,
+not on future information supplied to the maker. The trade executes at
+\(M_t+X_ts\); costs are charged only on fills; then the reference moves.
+With \(W_t=C_t+Q_tM_t\),
+\begin{align}
+ Q_{t+1}&=Q_t-F_tX_t,&
+ C_{t+1}&=C_t+F_tX_t(M_t+X_ts)-cF_t,\\
+ Y_t&=F_t(s-c-X_tD_t),&
+ W_{t+1}-W_t&=Q_tD_t+Y_t. \label{eq:wealth}
+\end{align}
+The first term revalues the pre-existing position. The new trade's
+revaluation is already included in \(Y_t\). Movement occurs even without a
+fill. Omitting that revaluation would mismeasure terminal wealth risk.
+
+\subsection{Mandatory-execution benchmark}
+When \(F_t=1\), write \(\pi_t=Y_t=s-c-\Delta X_t\epsilon_t\).
+Since \(\E[X_t\epsilon_t]=\alpha\) and \((X_t\epsilon_t)^2=1\),
+\begin{equation}
+ \E[\pi_t]=s-\alpha\Delta-c,\qquad
+ \Var(\pi_t)=\Delta^2(1-\alpha^2). \label{eq:mandatory}
+\end{equation}
+For \(\Delta>0\), the break-even fraction is
+\(\alpha^\star=(s-c)/\Delta\), feasible only when it lies in \([0,1]\).
+If \(s<c\), the mandatory expectation is negative throughout that domain;
+if \(s-c>\Delta\), it is positive throughout. At \(\Delta=0\),
+profit is \(s-c\) and a unique informed-fraction root does not exist.
+These boundary distinctions avoid interpreting an infeasible formula as
+an observed economic threshold.
+
+\section{Execution selection and controlled attribution}
+\subsection{From arrivals to executions}
+Let \(p_U(s)\) and \(p_I(s)\) be uninformed and informed execution probabilities.
+Then
+\begin{align}
+ f(s)&=(1-\alpha)p_U(s)+\alpha p_I(s),\\
+ \beta(s)&=\frac{\alpha p_I(s)}{f(s)},&
+ \beta(s)-\alpha&=\frac{\alpha(1-\alpha)(p_I(s)-p_U(s))}{f(s)}. \label{eq:beta}
+\end{align}
+Thus adverse execution selection means \(p_I>p_U\), not necessarily an
+increase in informed arrivals. For positive, differentiable probabilities,
+define \(\eta_j=-p_j'/p_j\). Differentiating the odds ratio gives
+\begin{equation}
+ \beta'(s)=\beta(s)(1-\beta(s))\bigl(\eta_U(s)-\eta_I(s)\bigr). \label{eq:elastic}
+\end{equation}
+Wider spreads increase the informed share when uninformed execution has the
+larger proportional sensitivity. This local statement does not apply
+across discontinuities or at zero volume.
+
+In the reservation specification, uninformed willingness is exponential:
+\(p_U=e^{-k_Us}\). Informed customers execute only for strictly positive
+one-step gross surplus, so \(p_I=\mathbf1\{s<\Delta\}\).
+At \(s=\Delta\) they abstain; equality is not treated as a fill.
+The smooth sensitivity model instead uses \(p_U=e^{-k_Us}\) and
+\(p_I=e^{-k_Is}\). It is a reduced-form participation model, not optimal
+reservation-value behavior. Smooth informed customers may trade even where
+the strict-reservation specification would abstain.
+
+For \(f>0\), expected net markout is
+\begin{equation}
+ g=f(s-c-\beta\Delta),\qquad h=g/f=s-c-\beta\Delta. \label{eq:g}
+\end{equation}
+The unconditional equivalent \(g=f(s-c)-\alpha p_I\Delta\) also holds when
+\(f=0\). There \(g=0\) while \(h,\beta\) are undefined. On smooth regions,
+\(h'=1-\Delta\beta'\) and \(g'=f'h+fh'\): the two objectives can disagree.
+
+\subsection{Three-arm counterfactual}
+Arm A mandates execution. Arm B executes using a common uniform threshold
+at probability \(f\), independent of customer type. Arm C uses its
+type-specific thresholds. Calibration of B uses true \(\alpha\) and execution
+probabilities in the research harness; it is not passed to the maker.
+The resulting expectations are
+\begin{equation}
+g_A=s-c-\alpha\Delta,\qquad g_B=fg_A,\qquad
+g_C=f(s-c-\beta\Delta).
+\end{equation}
+Subtracting adjacent arms yields
+\begin{align}
+ V&=g_B-g_A=(f-1)g_A,\\
+ S&=g_C-g_B=-\alpha(1-\alpha)\Delta(p_I-p_U),\\
+ g_C-g_A&=V+S. \label{eq:decomposition}
+\end{align}
+Reducing volume hurts a profitable mandatory baseline but helps a
+loss-making one. Selection is adverse when informed execution is more
+likely, favorable when it is less likely, and zero when probabilities match.
+The decomposition is exact algebraically and reconciles per replication in
+integer accounting units. It is conditional on the chosen counterfactual;
+matching expected volume does not force equal realized fills or identify
+a universal percentage attribution.
+
+\section{Inventory and portfolio risk}
+Under IID sign-symmetric execution, inventory increments have probabilities
+\(f/2,1-f,f/2\) at \(-1,0,+1\). With \(Q_0=0\),
+\begin{equation}
+ \E[Q_T]=0,\qquad \Var(Q_T)=Tf,\qquad
+ \operatorname{RMS}(Q_T)=\sqrt{Tf}. \label{eq:inventory}
+\end{equation}
+Zero expected inventory is not absence of exposure. Each path can hold a
+large signed position. Time-averaged inventory RMS and the expected maximum
+absolute position are different estimands.
+
+Set \(a=s-c\). One-step second moments and variance are
+\begin{equation}
+ \E[Y_t^2]=f(a^2+\Delta^2)-2a\alpha p_I\Delta,\qquad
+ v=\E[Y_t^2]-g^2.
+\end{equation}
+Given pre-arrival history \(\mathcal F_t\), \(Q_t\) is known and current
+primitives are independent of that history. Sign symmetry gives
+\(\E[D_tY_t]=0\), so the within-step conditional covariance between
+\(Q_tD_t\) and \(Y_t-g\) vanishes. Centered wealth increments form martingale
+differences. Summing their variances gives
+\begin{equation}
+ \E[W_T-W_0]=Tg,\qquad
+ \Var(W_T-W_0)=Tv+\Delta^2 f\,\frac{T(T-1)}2. \label{eq:risk}
+\end{equation}
+The cumulative markout \(\sum_tY_t\) has variance \(Tv\), whereas terminal
+marked wealth includes accumulated inventory revaluation. Its leading
+variance is quadratic in \(T\) for \(f>0,\Delta>0\). The ratio
+\(\E[W_T-W_0]/\operatorname{SD}(W_T-W_0)\) approaches
+\(\sqrt2g/(\Delta\sqrt f)\), not a horizon-diversifying or annualized Sharpe
+ratio. At degenerate variance boundaries that ratio requires separate
+interpretation.
+
+B and C have the same marginal inventory increment distribution, hence
+the same entire terminal inventory law. They need not have identical
+realized paths, markout distributions or terminal wealth distributions.
+Their wealth variances differ by \(T(v_C-v_B)\), even though both contain
+the same quadratic leading term. A small difference between two large
+variances is consequently hard to estimate. Failure to resolve that
+difference is not evidence of equivalence.
+
+\section{Simulation and experimental design}
+\subsection{Implementation and information boundaries}
+The event-driven engine uses integer price ticks and accounting units,
+price-time priority, FIFO queues, order cancellation/replacement and partial
+fills. Tests exercise those general exchange features. The primary
+experiments use one maker, one-unit customer orders and refreshed symmetric
+quotes, so queue competition and partial fills do not drive their results.
+The vector engine independently implements the restricted baseline's
+accounting and execution logic. Equivalence requires the same primitive
+tape, fixed spread, one-unit liquidity and event ordering; it is not a
+claim that arbitrary order-book strategies can be vectorized identically.
+
+Four separate PCG64 streams generate price signs, customer types, uninformed
+signs and execution uniforms. Immutable tapes support complete trace
+comparisons on the integration subset. Latent type and next movement are
+never inputs to the maker. The research-only counterfactual calibration
+is also outside its interface. Price increments and spread are executable
+on the integer lattice; the accounting unit accommodates the smaller cost.
+
+Baseline values are \(s=0.05,\Delta=0.10,c=0.005,\alpha=0.30,k_U=20\).
+For each horizon, initial reference is \(\max(100,T\Delta+1)\), guaranteeing
+positive quotes even on the all-down path. With zero initial inventory
+this translation changes neither P\&L nor its variance. No unfavorable
+price path is discarded.
+
+\subsection{Frozen design and workload}
+Earlier analytical work and exploratory diagnostics preceded the prospective
+design freeze. The final protocol fixed parameter grids, random namespaces,
+replication budgets, sparse policies and development/evaluation separation.
+This is a documented prospective final-experiment design, not complete
+preregistration or an external timestamp authority.
+
+\begin{table}[ht]
+\centering\small
+\caption{Completed experiments. \(R\) is replications per cell; cells within a group are paired.}
+\begin{tabular}{@{}p{.07\linewidth}p{.48\linewidth}p{.13\linewidth}p{.19\linewidth}@{}}
+\toprule ID & Purpose and configurations & Cells & \(R;\ T\)\\ \midrule
+E1 & Mandatory break-even; 21 informed fractions & 21 & 2,000; 100\\
+E2 & Composition; four models at six spreads & 24 & 2,000; 100\\
+E3 & Six scenarios, three attribution arms & 18 & 4,000; 100\\
+E4 & Three models, 20 spreads; development and held-out & 60 + 60 & 2,000 / 4,000; 100\\
+E5 & Three analytical surfaces; selective validation & 18 simulated & 2,000; 100\\
+E6 & A/B/C at six horizons & 18 & 9,000; 10--3,000\\
+E7 & Fourteen one-at-a-time sensitivity scenarios & 14 & 2,000; 100\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The total is 233 partitioned cells, 748,000 arm replications and
+178,480,000 final arm-arrivals. Pairing reduces the independent random
+units to 93,000 seed/address pairs across 34 groups. These counts exclude
+the planning pilot and separate integration check. Neither the full
+arm-replication count nor the arm-arrival count is an independent sample
+size for inference across cells.
+
+\subsection{Estimators and uncertainty}
+The primary observation is each replication's total markout divided by its
+fixed horizon. Mean intervals use replication sample standard errors and
+normal critical values. E3 uses paired row differences with a Bonferroni
+adjustment over eighteen effects. Other intervals are pointwise unless
+explicitly stated. Fill and composition proportions use Wilson intervals;
+these binomial calculations rely on the fixed IID model.
+
+Conditional profit uses pooled markout divided by pooled executions,
+retaining zero-fill paths in unconditional outcomes. Given \(N\) fills,
+the bounded markout range yields a conservative Hoeffding half-width
+\(\Delta\sqrt{2\log(40)/N}\), clipped to feasible bounds.
+Empty conditional samples are undefined, not zero. Variance intervals use
+replication-level squared-centered outcomes and asymptotic fourth-moment
+standard errors. Terminal RMS intervals transform second-moment intervals.
+
+The primary mean half-width target is 0.001 currency/arrival. Fill-rate
+half-width targets are 0.0025 probability points. Wealth-variance relative
+SE must be at most 5\%. Conditional-profit half-widths at most 0.002 are
+adequate, those up to 0.01 are low precision, and larger widths are
+inconclusive. These fixed study conventions are not universal economic
+materiality thresholds.
+
+Break-even uncertainty resamples whole paired curves, with 2,000 bootstrap
+draws. Affine interpolation in informed fraction is distinguished from
+spread interpolation; no root is interpolated across a reservation jump.
+Development chooses the largest empirical \(g\) on the twenty-tick grid,
+breaking exact sample ties toward the smaller spread. The choice and
+development hashes are frozen before independently seeded evaluation.
+The observed evaluation maximum is not adopted as a new strategy.
+
+\clearpage
+\section{Results}
+\subsection{Baseline validation and execution composition: E1--E2}
+The empirical mandatory break-even estimate is \(0.450242915\), compared
+with the analytical \(0.45\). Its paired-bootstrap 95\% interval is
+\([0.446433177,0.453964127]\). This measures Monte Carlo uncertainty within
+the affine model, not real-market or model uncertainty.
+
+At the central reservation spread, informed arrivals remain 30\%, but
+the informed execution share is 0.539689 empirically versus 0.538102
+analytically. Selection operates through conditioning. Smooth specifications
+with adverse, equal and favorable relative sensitivities demonstrate that
+the direction is model-dependent; increasing spread need not always worsen
+composition. The reservation threshold is a genuine discontinuity, not a
+smooth turning point.
+
+\subsection{Paired profitability attribution: E3}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/profitability-waterfall.pdf}
+\caption{Central reservation-value attribution. Totals have pointwise 95\%
+intervals; red bars are paired changes, not independent samples.
+The effect intervals in Table~\ref{tab:effects} account for pairing and
+the prespecified eighteen-effect family.}
+\end{figure}
+
+\begin{table}[ht]
+\centering\small
+\caption{Central empirical markout and paired attribution, currency per arrival.
+Outcome intervals are pointwise; effect intervals are simultaneous within the E3 family.}
+\label{tab:effects}
+\begin{tabular}{@{}lrrr@{}}
+\toprule Quantity & Estimate & Lower 95\% & Upper 95\%\\ \midrule
+Mandatory A & 0.014958000 & 0.014664102 & 0.015251898\\
+Matched volume B & 0.008349950 & 0.008128291 & 0.008571609\\
+Selective C & -0.004840425 & -0.005037949 & -0.004642901\\
+Volume B--A & -0.006608050 & -0.006916255 & -0.006299845\\
+Selection C--B & -0.013190375 & -0.013392897 & -0.012987853\\
+Total C--A & -0.019798425 & -0.020128628 & -0.019468222\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The analytical A/B/C expectations are \(0.015\), \(0.0083627341\) and
+\(-0.0049117976\). The empirical selection share of the total decline,
+\(S/(V+S)\), is approximately 66.62\%; its theoretical counterpart is exactly
+two-thirds for these parameters. This ratio is descriptive, not an
+additional independently estimated effect or a universal causal allocation.
+Absolute paired effects are the primary comparison.
+
+All eighteen simultaneous E3 intervals contain their analytical references.
+Other prespecified scenarios retain economically different outcomes:
+thinning improves a loss-making baseline, favorable selection raises
+profitability, and equal sensitivities eliminate the selection effect.
+In the smooth-adverse scenario, opposing effects nearly offset and the
+simultaneous total interval includes zero. A resolved component does not
+necessarily resolve the total.
+
+\subsection{Spread selection and surfaces: E4--E5}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/spread-objective.pdf}
+\caption{Analytical markout curves and independent evaluation estimates.
+The mandatory optimum is a boundary of the declared grid, not a global
+unconstrained optimum. Reservation branches are not joined across the threshold.}
+\end{figure}
+
+\begin{table}[ht]
+\centering\small
+\caption{Frozen spread choices and held-out mean markout, currency per arrival.}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule Model & Optimum & Choice & Held-out \(g\) & Pointwise 95\% interval\\ \midrule
+Mandatory & 0.20 & 0.20 & 0.1650885 & [0.164794774, 0.165382226]\\
+Reservation & 0.10 & 0.10 & 0.0089661625 & [0.008837920, 0.009094405]\\
+Smooth & 0.16 & 0.15 & 0.0006612125 & [0.000644295, 0.000678130]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The smooth development choice differs by one executable tick from the
+analytical optimum. Its analytical regret is
+\(1.26848947\times10^{-7}\) currency/arrival: neighboring expected values
+are too close to demand exact optimizer recovery from finite Monte Carlo
+data. Evaluation is used to measure the frozen choice, not to retune it.
+The complete held-out intervals and paired contrasts are retained in the
+machine-readable spread-optimization table.
+
+E5 evaluates 1,260 analytical model/grid cells and eighteen selective
+Monte Carlo validation locations. The grid contains 800 positive,
+439 negative and 21 zero expected-markout cells; eleven of the latter
+have zero volume. Such cells cannot be interpreted as attractive
+conditional-profit observations. The shared-scale original heatmap is
+preserved. The supplementary independent-scale version improves visibility
+within models but explicitly prevents interpreting equal colors as equal
+economic magnitudes across models.
+
+\subsection{Inventory-risk scaling and sensitivity: E6--E7}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/inventory-risk.pdf}
+\caption{E6 finite-horizon risk and retained relative residuals.
+All arms use 9,000 replications per horizon. Lines are analytical;
+markers and pointwise 95\% intervals are empirical. B/C overlap reflects
+matched marginal inventory laws, not identical wealth samples.}
+\end{figure}
+
+At \(T=3{,}000\), empirical wealth variances are 44,176.56 for A,
+23,934.01 for B and 23,740.33 for C, in currency squared.
+Relative wealth-variance SE ranges from 2.285\% to 3.132\%, meeting the
+5\% target in all eighteen cells. Nevertheless, four wealth-variance
+intervals exclude their analytical values. The quadratic leading term
+and the marginal exclusions are separate findings.
+
+E7 varies movement magnitude, execution cost, uninformed sensitivity and
+smooth relative sensitivities. The sign of selection changes with the
+specified execution behavior. Across reservation costs 0--0.01, the
+analytical optimal spread remains 0.10 despite changing profit levels.
+Parameter sensitivity therefore need not imply optimizer movement.
+Near-optimal ticks use the prespecified regret tolerance of 0.001
+currency/arrival; they are not additional exact maximizers. Repeated
+baseline scenarios have distinct seeds but are not independent economic
+discoveries.
+
+\section{Statistical diagnostics and interpretation}
+All 233 primary mean precision targets and all eighteen wealth-variance
+targets are achieved. Fill precision is achieved in 231 of 233 cells:
+the B/C \(T=10\) inventory cells miss the secondary fill half-width target.
+Conditional-profit classifications are 171 adequate, sixty low precision
+and two inconclusive. The two inconclusive cells,
+\texttt{full/E5-0071} and \texttt{full/E5-0074}, have 513 and 587 fills.
+They retain their estimates and all zero-fill replications.
+
+There are eight theoretical-value exclusions among 233 primary mean
+intervals, nine among 233 composition intervals, and nine among 54
+inventory/markout/wealth variance intervals. Adequate interval width is
+not nominal coverage. Intervals were not widened, seeds replaced or
+replication budgets increased after observing exclusions.
+
+\subsection{Shared E6 randomness and variance intervals}
+The actual E6 configuration uses seed 620001 and group 40 for all arms
+and horizons. The runner maps replication \(r\) to address \(4000000+r\).
+\texttt{SeedSequence} uses that address as its spawn key and spawns the
+four PCG64 children in a fixed order. Regenerating a tape at a common
+address shares arms and horizon prefixes. Thus the 54 marginal variance
+intervals are dependent and their exclusion count is not a binomial
+coverage experiment with 54 independent trials.
+
+That dependence can cluster errors, but it does not explain away an
+individual exclusion. A separately labelled exploratory diagnostic of the
+saved squared-centered influence vectors confirms heterogeneous dependence;
+it adds no primary samples and is not a coverage experiment.
+The asymptotic variance SE uses the dispersion of
+\((Z_r-\bar Z)^2\); finite-sample behavior depends on higher moments and
+tail representation. A small relative SE estimates precision conditional
+on the sample and does not demonstrate correct tail approximation.
+Conversely, this single dependent collection does not establish that the
+interval method is invalid. No new coverage simulation was conducted.
+Exact enumeration and agreement of independently implemented engines
+provide complementary correctness checks, not a proof of coverage.
+
+The nine exclusions are preserved with signed standardized discrepancies
+in the original results table. An independent, prospectively designed
+coverage study could resolve more of this uncertainty. It would be
+exploratory follow-up, not a replacement for the frozen primary evidence.
+
+\subsection{Economic interpretation}
+The central loss is generated by differential execution probabilities:
+the selective maker faces fewer customers and a more informed executed
+mix. Increasing spread can counter the first-order per-fill loss, while
+also reducing volume or worsening composition. These mechanisms compete;
+maximizing \(h\) can favor very sparse trading, whereas maximizing \(g\)
+accounts for opportunities not filled.
+
+Matching expected volume holds the marginal inventory law fixed in this
+model but does not neutralize information in trade markouts. Expected
+wealth remains \(Tg\), yet inventory revaluation accumulates enough
+variance to make horizon extension fundamentally different from averaging
+IID trade profits. These are conditional model comparisons, not empirical
+causal claims about financial markets.
+
+\section{Limitations, reproducibility and conclusion}
+\subsection{Scope and remaining uncertainty}
+Order flow and primitive innovations are IID. Informed customers have
+perfect one-step foresight, movement size is fixed, the reference walk is
+exogenous, and smooth participation is reduced-form. There is no empirical
+calibration, strategic interaction, competing liquidity provider, latency,
+queue-position competition, funding cost or capital constraint. Inventory
+is unrestricted and terminal wealth is marked to the reference rather than
+liquidated through a costly book. The finite-horizon reference shift prevents
+invalid negative quotes but is not an infinite-horizon positive-price model.
+
+Results depend on execution specification, grid bounds and synthetic
+parameters. Finite Monte Carlo precision limits sparse conditional
+estimates and differences of large variances. Tail risk and nominal
+interval coverage remain imperfectly characterized. Tests validate defined
+behavior and numerical identities, not economic realism.
+
+Potential extensions include imperfect information, correlated arrivals,
+stochastic volatility, inventory-dependent reservation prices, competing
+makers, empirical calibration, and queue/latency effects. Adaptive spread
+strategies are explicitly deferred.
+
+\subsection{Reproducibility and research provenance}
+The original computational source, frozen design, seven-experiment tables,
+replication summaries and ten figures are retained with checksum provenance.
+The original project had no Git history; no historical commits have been
+manufactured. The publication layer adds figures and documentation without
+changing the scientific implementation. Exact integer accounting and
+183 existing tests support reproducibility.
+
+The successful original run took 5,197.90 elapsed seconds (86.6 minutes).
+Its 5,140.19 seconds inside timed simulation sections are elapsed, not CPU
+measurements. A long-horizon outlier exceeded the planning allowance;
+an in-run worker observation supports a non-CPU pause component without
+identifying its exact cause. Simulation peak resident memory was about
+44.7 MiB. Checkpoint-write and rendering corrections remain documented;
+no scientific protocol amendment was made.
+
+Source installation, lightweight validation, isolated full execution,
+saved-result analysis and LaTeX rebuilding are documented in the repository.
+Release verification is recorded separately in the public repository. The study is AI-assisted
+independent undergraduate research, not independent replication or
+institutionally endorsed work.
+
+\subsection{Conclusion}
+Under the central synthetic reservation model, selective execution changes
+a positive mandatory markout into a loss. The matched-volume control
+attributes approximately two-thirds of the empirical deterioration to
+execution composition, with the remainder associated with volume under
+this counterfactual. Wider spreads can improve the selected objective,
+but their effect depends on participation behavior and the feasible grid.
+Unrestricted inventory introduces a distinct quadratic leading risk term.
+The defensible conclusion is a mechanism-level account under explicit
+assumptions, with uncertainty and unfavorable diagnostics retained.
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\section{Conditional covariance and inventory-law details}
+For fixed \(Q_t\), write \(a=s-c\) and use sign symmetry to obtain
+\[
+\E[D_tY_t]
+=a\Delta\,\E[F_t\epsilon_t]-\Delta^2\E[F_tX_t]=0.
+\]
+Type-specific execution is sign-symmetric, so both expectations vanish.
+Since \(\E[D_t]=0\) and \(\E[Y_t]=g\),
+\(\Cov(Q_tD_t,Y_t-g\mid\mathcal F_t)=0\).
+The conditional wealth increment variance is
+\(Q_t^2\Delta^2+v\). Centered increments are martingale differences, giving
+zero cross-time covariances. Substituting
+\(\E[Q_t^2]=tf\) and summing \(t=0,\ldots,T-1\) proves
+Equation~\eqref{eq:risk}. This is uncorrelatedness, not independence of
+inventory revaluation and cumulative markout.
+
+The terminal inventory characteristic function is
+\(\E[e^{iuQ_T}]=(1-f+f\cos u)^T\). Thus matching \(f\) matches the full
+marginal inventory law under the stated IID symmetry, not only its
+variance. Correlated arrivals, inventory-dependent execution or asymmetric
+sign selection would require a new derivation.
+
+\section{Supplementary publication figures}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/profitability-independent-scales.pdf}
+\caption{Analytical surfaces with independent, zero-centered color scales.
+Dashed curves are feasible positive-volume break-even boundaries, diamonds
+are simulated validation locations, and gray squares denote zero volume.
+The reservation threshold is marked separately. Compare numerical colorbars,
+not colors across panels. No interpolation crosses the execution jump.}
+\end{figure}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/spread-sensitivity.pdf}
+\caption{Reservation-model sensitivity. Exact maximizing ticks are diamonds;
+gray ticks satisfy the disclosed near-optimal regret tolerance.
+Horizontal locations enumerate tested values without fitting a continuous
+optimizer response.}
+\end{figure}
+
+\section{Evidence navigation}
+\begingroup\raggedright
+The root \texttt{README.md} links to the current results, reproducibility
+instructions, source and tests. Full-precision files are in
+\texttt{research/results/phase7/tables/}. Key records are
+\texttt{controlled-attribution.json}, \texttt{spread-optimization.json},
+\texttt{inventory-risk.json} and \texttt{break-even-bootstrap.json}.
+The structured claim index records selection rules, metrics and rounding.
+Original protocol-relative paths remain stable inside \texttt{research/}.
+Public diagnostic derivatives redact local machine paths and disclose their
+original hashes; preserved private originals are not presented as distributed
+files. No new primary simulations were needed to make the publication figures.
+\par\endgroup
+\end{document}

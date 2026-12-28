@@ -1,0 +1,21 @@
+group,model,from_spread,to_spread,beta_change,se,interval,method,crosses_threshold
+10,reservation,.02,.05,0.148270578206654,0.0007375761310767878,"[0.1468249555538871, 0.14971620085942092]",paired ratio influence normal approximation; see individual sparse statuses,False
+10,reservation,.05,.09,0.18156588194294943,0.0010056884915421798,"[0.17959476871986033, 0.18353699516603852]",paired ratio influence normal approximation; see individual sparse statuses,False
+10,reservation,.09,.10,-0.7212548137871648,0.001527626551674879,"[-0.7242489068102747, -0.718260720764055]",paired ratio influence normal approximation; see individual sparse statuses,True
+10,reservation,.10,.12,0.0,0.0,"[0.0, 0.0]",paired ratio influence normal approximation; see individual sparse statuses,False
+10,reservation,.12,.20,0.0,0.0,"[0.0, 0.0]",paired ratio influence normal approximation; see individual sparse statuses,False
+11,smooth,.02,.05,0.3034433246037913,0.0021967601627106196,"[0.29913775380220614, 0.3077488954053765]",paired ratio influence normal approximation; see individual sparse statuses,False
+11,smooth,.05,.09,0.09788723150498801,0.002001432779478862,"[0.09396449533973154, 0.10180996767024449]",paired ratio influence normal approximation; see individual sparse statuses,False
+11,smooth,.09,.10,0.00546616231139696,0.0008086024548873074,"[0.0038813306220071646, 0.007050994000786756]",paired ratio influence normal approximation; see individual sparse statuses,False
+11,smooth,.10,.12,0.003759473206468966,0.0007348240289079164,"[0.0023192445748348306, 0.005199701838103102]",paired ratio influence normal approximation; see individual sparse statuses,False
+11,smooth,.12,.20,0.0014716703458425018,0.0005190579271402562,"[0.0004543355027575844, 0.002489005188927419]",paired ratio influence normal approximation; see individual sparse statuses,False
+12,smooth,.02,.05,0.00016090817682645753,0.001125820057187597,"[-0.002045658588334056, 0.002367474941986971]",paired ratio influence normal approximation; see individual sparse statuses,False
+12,smooth,.05,.09,0.003041848541962988,0.0019390329002921688,"[-0.0007585861074479072, 0.006842283191373883]",paired ratio influence normal approximation; see individual sparse statuses,False
+12,smooth,.09,.10,0.0003205005678008077,0.001218058646035603,"[-0.0020668505094865956, 0.002707851645088211]",paired ratio influence normal approximation; see individual sparse statuses,False
+12,smooth,.10,.12,0.003883137357585442,0.0019586173791433944,"[4.4317834970158e-05, 0.007721956880200727]",paired ratio influence normal approximation; see individual sparse statuses,False
+12,smooth,.12,.20,-0.0049427996363605176,0.006919246935246811,"[-0.01850427442958341, 0.008618675156862377]",paired ratio influence normal approximation; see individual sparse statuses,False
+13,smooth,.02,.05,-0.1064539131941391,0.0011348225878823092,"[-0.10867812459523098, -0.10422970179304723]",paired ratio influence normal approximation; see individual sparse statuses,False
+13,smooth,.05,.09,-0.04333474160206338,0.001005351265362236,"[-0.045305193873985135, -0.04136428933014163]",paired ratio influence normal approximation; see individual sparse statuses,False
+13,smooth,.09,.10,-0.004298055898116781,0.0004909299022681839,"[-0.00526026082549619, -0.003335850970737372]",paired ratio influence normal approximation; see individual sparse statuses,False
+13,smooth,.10,.12,-0.004111273870369655,0.0005230508143656901,"[-0.0051364346286107525, -0.0030861131121285574]",paired ratio influence normal approximation; see individual sparse statuses,False
+13,smooth,.12,.20,-0.0023292588532526225,0.0005435738366932712,"[-0.0033946439961096905, -0.0012638737103955542]",paired ratio influence normal approximation; see individual sparse statuses,False

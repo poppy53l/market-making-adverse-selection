@@ -1,0 +1,38 @@
+{
+  "title": "Market Making Under Adverse Selection: Disentangling Execution Volume, Information Asymmetry and Inventory Risk",
+  "parent": "30de0240832daf35f30f37c74912c3fa3520dbac1197b1301894bc3374a5d690",
+  "status": "complete",
+  "experiments": 7,
+  "partitioned_cells": 233,
+  "arm_replications": 748000,
+  "arm_arrivals": 178480000,
+  "independent_replication_addresses": 93000,
+  "paired_groups": 34,
+  "mean_precision_met": 233,
+  "pointwise_mean_CI_exclusions": [
+    "quick/E4-0044",
+    "quick/E4-0045",
+    "full/E1-0018",
+    "full/E2-0026",
+    "full/E2-0039",
+    "full/E3-0048",
+    "full/E3-0052",
+    "full/E7-0107"
+  ],
+  "E3_family_CI_exclusions": [],
+  "E6_variance_precision_met": 18,
+  "conditional_beta_statuses": {
+    "adequate": 233
+  },
+  "conditional_h_statuses": {
+    "adequate": 171,
+    "low_precision": 60,
+    "inconclusive": 2
+  },
+  "simulation_compute_seconds": 5140.19120760262,
+  "simulation_peak_rss_bytes": 46833664,
+  "analysis_peak_rss_bytes": 127217664,
+  "retained_input_array_bytes": 65824000,
+  "analysis_seconds": 3.793893599882722,
+  "completed": "2026-12-26T23:23:19.205768+00:00"
+}

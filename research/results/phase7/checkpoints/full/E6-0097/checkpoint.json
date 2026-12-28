@@ -1,0 +1,144 @@
+{
+  "identity": "fefebabea2880144166dfd13235b5e6da0942ed79df6494b3f18045a906971b3",
+  "cell": {
+    "alpha": 0.3,
+    "spread": ".05",
+    "movement": ".10",
+    "cost": ".005",
+    "k_u": 20,
+    "k_i": 20,
+    "model": "reservation",
+    "arm": "B",
+    "id": "E6-0097",
+    "experiment": "E6",
+    "group": 40,
+    "replications": 9000,
+    "horizon": 3000,
+    "reference": 301.0,
+    "engine": "vectorized"
+  },
+  "profile": "full",
+  "config_checksum": "9e2b7ec26ef31182a7009149ea0b3909aa3ad62cda76c62bf22fdaef4ee13b9e",
+  "snapshot": "b09ba8e79ae63664947dafa0604fde8d4def29f2ac7e3d7bd05711f99b3280ce",
+  "seed": 620001,
+  "start": "2026-12-26T22:03:23.228992+00:00",
+  "completed": 9000,
+  "chunks": [
+    {
+      "start": 0,
+      "stop": 500,
+      "file": "000000-000500.npz",
+      "sha256": "4d5df7c5c159c834b62e024aa334f3d53ee418d845529763fb90e7b0a5aa38eb"
+    },
+    {
+      "start": 500,
+      "stop": 1000,
+      "file": "000500-001000.npz",
+      "sha256": "efbb3adb2d0d9f38f5bbf51d125bfa766ed9857bb6e25702085cb771256b73fd"
+    },
+    {
+      "start": 1000,
+      "stop": 1500,
+      "file": "001000-001500.npz",
+      "sha256": "96d9d82a570ef67189310cc12b855fa44c895a002d1bac5ed0d7d1abf759b359"
+    },
+    {
+      "start": 1500,
+      "stop": 2000,
+      "file": "001500-002000.npz",
+      "sha256": "018a5a71e68c0449fb130075f5b0d890e0f08b7aa87f059bf125fcf991db8aa3"
+    },
+    {
+      "start": 2000,
+      "stop": 2500,
+      "file": "002000-002500.npz",
+      "sha256": "aa9291d59ba39935ffc14881a6744e870a646f226e65a36489f39615072d4ed0"
+    },
+    {
+      "start": 2500,
+      "stop": 3000,
+      "file": "002500-003000.npz",
+      "sha256": "49237d29c2b4e05bf8260094b79930219fccb9de2aa3df08a60d1e6ccab6fa8b"
+    },
+    {
+      "start": 3000,
+      "stop": 3500,
+      "file": "003000-003500.npz",
+      "sha256": "d5fc1032e9187453ceaf16927521e0a208ca583e584e2843ecfba4cba0983def"
+    },
+    {
+      "start": 3500,
+      "stop": 4000,
+      "file": "003500-004000.npz",
+      "sha256": "dca28557d215972f5c9606a237b880fee74741bb5d6f5db39ab1df9f9abff0f5"
+    },
+    {
+      "start": 4000,
+      "stop": 4500,
+      "file": "004000-004500.npz",
+      "sha256": "cc933795be6964b5fe7cf50e6ed8e7232fede66bcffdc88f66b73bafb8ca3d49"
+    },
+    {
+      "start": 4500,
+      "stop": 5000,
+      "file": "004500-005000.npz",
+      "sha256": "6a8fd8b6ba33a444265fbcbe59ca822c7971b5ccd855320c635aab583e8287bb"
+    },
+    {
+      "start": 5000,
+      "stop": 5500,
+      "file": "005000-005500.npz",
+      "sha256": "06c71d4642f2d6721bce232c8d40bf750a28077c07990d1b27be02e66a34eba5"
+    },
+    {
+      "start": 5500,
+      "stop": 6000,
+      "file": "005500-006000.npz",
+      "sha256": "85dba6b48cfefa4180d95509ac1e43a531b5350b92ee648b276312ce01c9a430"
+    },
+    {
+      "start": 6000,
+      "stop": 6500,
+      "file": "006000-006500.npz",
+      "sha256": "42c1457de89571bb0655eb2e201fbbe20a107cfb0d9f8c252d650817a669dd39"
+    },
+    {
+      "start": 6500,
+      "stop": 7000,
+      "file": "006500-007000.npz",
+      "sha256": "8b26909269b87e79b2390f6d55fcbc6c5368906346880bc0684dd49f54ea64dc"
+    },
+    {
+      "start": 7000,
+      "stop": 7500,
+      "file": "007000-007500.npz",
+      "sha256": "feec709b7381f4c5b33e65b9e77a60a40871c029512dac207aa0e35aedc0235f"
+    },
+    {
+      "start": 7500,
+      "stop": 8000,
+      "file": "007500-008000.npz",
+      "sha256": "89b627cae240a9d84fd1f2fea1704ae8c6b07a2005978d981783ca5cf6c68da2"
+    },
+    {
+      "start": 8000,
+      "stop": 8500,
+      "file": "008000-008500.npz",
+      "sha256": "1a76db8fa64b1e27019687455f3e3907f6606070f49e3b5325c90579dd911d5b"
+    },
+    {
+      "start": 8500,
+      "stop": 9000,
+      "file": "008500-009000.npz",
+      "sha256": "984fc21afde2023fa09064b66dc3b32c66b1551adde7f164217054315ea7674c"
+    }
+  ],
+  "compute_seconds": 188.16266529960558,
+  "peak_rss_bytes": 46682112,
+  "status": "complete",
+  "memory_method": "Windows process peak working set",
+  "finish": "2026-12-26T22:06:32.668755+00:00",
+  "output": "full\\E6-0097.npz",
+  "output_sha256": "835d91e528fbc6346ac8d712a4ef29f16cf732ab6f94096282736148c127bea8",
+  "arrivals": 27000000
+}

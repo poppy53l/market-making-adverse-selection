@@ -1,0 +1,177 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "kind": "primitive_distribution_validation",
+      "timestamp_utc": "2026-12-20T21:49:52.048693+00:00",
+      "python": "3.12.10",
+      "numpy": "2.5.5",
+      "seed": 20261220,
+      "replication": 0,
+      "horizon": 100000,
+      "generator": "PCG64",
+      "stream_order": [
+        "price",
+        "selection",
+        "uninformed",
+        "execution"
+      ],
+      "config": {
+        "initial_price": 100.0,
+        "movement": 0.1,
+        "informed_fraction": 0.3
+      },
+      "family_failure_bound": 1e-06,
+      "bernoulli_checks": {
+        "price_up": {
+          "n": 100000,
+          "observed": 0.49816,
+          "expected": 0.5,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "informed_arrival": {
+          "n": 100000,
+          "observed": 0.30081,
+          "expected": 0.3,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "private_buy": {
+          "n": 100000,
+          "observed": 0.50032,
+          "expected": 0.5,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "customer_buy": {
+          "n": 100000,
+          "observed": 0.49757,
+          "expected": 0.5,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "direction_match": {
+          "n": 100000,
+          "observed": 0.65317,
+          "expected": 0.6499999999999999,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "uninformed_buy": {
+          "n": 69919,
+          "observed": 0.4999213375477338,
+          "expected": 0.5,
+          "absolute_tolerance": 0.010847524480969544,
+          "passed": true
+        },
+        "uninformed_match": {
+          "n": 69919,
+          "observed": 0.5039545760093823,
+          "expected": 0.5,
+          "absolute_tolerance": 0.010847524480969544,
+          "passed": true
+        }
+      },
+      "price_increment_checks": {
+        "mean": -0.00036800000000000005,
+        "expected_mean": 0.0,
+        "mean_tolerance": 0.0018140875340357978,
+        "variance_ddof0": 0.009999864576,
+        "expected_variance": 0.010000000000000002,
+        "variance_tolerance": 3.2909145775159065e-06,
+        "passed": true
+      },
+      "mean_customer_times_direction": 0.30634,
+      "direction_mismatch_probability": 0.34683,
+      "informed_always_matches": true,
+      "runtime_seconds": 1.5551656999159604
+    },
+    {
+      "kind": "primitive_distribution_validation",
+      "timestamp_utc": "2026-12-20T21:49:53.616518+00:00",
+      "python": "3.12.10",
+      "numpy": "2.5.5",
+      "seed": 20261220,
+      "replication": 1,
+      "horizon": 100000,
+      "generator": "PCG64",
+      "stream_order": [
+        "price",
+        "selection",
+        "uninformed",
+        "execution"
+      ],
+      "config": {
+        "initial_price": 100.0,
+        "movement": 0.1,
+        "informed_fraction": 0.3
+      },
+      "family_failure_bound": 1e-06,
+      "bernoulli_checks": {
+        "price_up": {
+          "n": 100000,
+          "observed": 0.49968,
+          "expected": 0.5,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "informed_arrival": {
+          "n": 100000,
+          "observed": 0.29894,
+          "expected": 0.3,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "private_buy": {
+          "n": 100000,
+          "observed": 0.49889,
+          "expected": 0.5,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "customer_buy": {
+          "n": 100000,
+          "observed": 0.49884,
+          "expected": 0.5,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "direction_match": {
+          "n": 100000,
+          "observed": 0.6486,
+          "expected": 0.6499999999999999,
+          "absolute_tolerance": 0.009070437665178989,
+          "passed": true
+        },
+        "uninformed_buy": {
+          "n": 70106,
+          "observed": 0.4992582660542607,
+          "expected": 0.5,
+          "absolute_tolerance": 0.010833047534800494,
+          "passed": true
+        },
+        "uninformed_match": {
+          "n": 70106,
+          "observed": 0.49875902205232076,
+          "expected": 0.5,
+          "absolute_tolerance": 0.010833047534800494,
+          "passed": true
+        }
+      },
+      "price_increment_checks": {
+        "mean": -6.400000000000005e-05,
+        "expected_mean": 0.0,
+        "mean_tolerance": 0.0018140875340357978,
+        "variance_ddof0": 0.009999995904,
+        "expected_variance": 0.010000000000000002,
+        "variance_tolerance": 3.2909145775159065e-06,
+        "passed": true
+      },
+      "mean_customer_times_direction": 0.2972,
+      "direction_mismatch_probability": 0.3514,
+      "informed_always_matches": true,
+      "runtime_seconds": 1.5601031000260264
+    }
+  ]
+}

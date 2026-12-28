@@ -1,0 +1,1420 @@
+{
+  "stage": "diagnostics",
+  "timestamp_utc": "2026-12-22T07:58:05.898624+00:00",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "os": "Windows-11-10.0.26300-SP0",
+  "runtime_seconds": 32.19325569993816,
+  "git_commit": null,
+  "data": {
+    "passed": true,
+    "primary_comparisons": 60,
+    "marginal_ci95_exclusions": 2,
+    "cells": [
+      {
+        "case": "mandatory",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0.1,
+            "informed_fraction": 0.3
+          },
+          "half_spread": ".05",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "MandatoryExecution",
+        "execution_parameters": {},
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 0,
+        "theory": {
+          "fill": "1",
+          "beta": "0.3",
+          "uplift": "0.0",
+          "per_arrival": "0.0150",
+          "per_execution": "0.015",
+          "second_moment": "0.0093250",
+          "variance": "0.009100000",
+          "informed_fill": "0.3",
+          "uninformed_fill": "0.7"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 100.0,
+            "expected_mean": 100.0,
+            "mean_se": 0.0,
+            "mean_ci95": [
+              100.0,
+              100.0
+            ],
+            "variance": 0.0,
+            "expected_variance": 0.0,
+            "variance_se": 0.0,
+            "variance_ci95": [
+              0,
+              0.0
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": 1.4849,
+            "expected_mean": 1.5,
+            "mean_se": 0.021431417307866317,
+            "mean_ci95": [
+              1.442894422076582,
+              1.5269055779234182
+            ],
+            "variance": 0.918611295647824,
+            "expected_variance": 0.91,
+            "variance_se": 0.029811722581561596,
+            "variance_ci95": [
+              0.8601803193879632,
+              0.9770422719076847
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": 1.3333000000000002,
+            "expected_mean": 1.5,
+            "mean_se": 0.16285286636421703,
+            "mean_ci95": [
+              1.0141083819261347,
+              1.6524916180738656
+            ],
+            "variance": 53.04211216608305,
+            "expected_variance": 50.41,
+            "variance_se": 2.8784683663205395,
+            "variance_ci95": [
+              47.400314168094795,
+              58.68391016407131
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": -0.031,
+          "expected_mean": 0,
+          "mean_se": 0.23018038796887702,
+          "mean_ci95": [
+            -0.4821535604189989,
+            0.420153560418999
+          ],
+          "variance": 105.96602201100549,
+          "expected_variance": 100.0,
+          "variance_se": 3.3722373859921153,
+          "variance_ci95": [
+            99.35643673446094,
+            112.57560728755004
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": 0.300445,
+          "expected": "0.3",
+          "se": 0.001062610256763452,
+          "ci95": [
+            0.29836228389674363,
+            0.3025277161032564
+          ],
+          "total_fills": 200000,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": 0.014849000000000001,
+          "expected": "0.015",
+          "se": 0.00021431417307866317,
+          "ci95": [
+            0.014428944220765821,
+            0.01526905577923418
+          ],
+          "total_fills": 200000,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "observed_fill_rate": 1.0,
+        "observed_markout_per_arrival": 0.014849000000000001,
+        "zero_fill_replications": 0,
+        "inference_status": "prespecified implementation diagnostic",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 3.285883800010197,
+        "passed": true
+      },
+      {
+        "case": "reservation_below",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0.1,
+            "informed_fraction": 0.3
+          },
+          "half_spread": ".05",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "ReservationValueExecution",
+        "execution_parameters": {
+          "k_u": 20.0
+        },
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 10000,
+        "theory": {
+          "fill": "0.557515608820009625116866639113022607212067791722237484155486",
+          "beta": "0.538101526224448893287084225115637853129125209126416744885678",
+          "uplift": "0.238101526224448893287084225115637853129125209126416744885678",
+          "per_arrival": "-0.0049117976030995668697410012399139826754569493724993132130031",
+          "per_execution": "-0.0088101526224448893287084225115637853129125209126416744885678",
+          "second_moment": "0.00400412519606061574203032133533409685172511519545990574696972",
+          "variance": "0.00397999944036680109179704729553048777415381346473865174255383",
+          "informed_fill": "0.3",
+          "uninformed_fill": "0.257515608820009625116866639113022607212067791722237484155486"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 55.7345,
+            "expected_mean": 55.751560882000966,
+            "mean_se": 0.11140561242702327,
+            "mean_ci95": [
+              55.51614499964303,
+              55.95285500035696
+            ],
+            "variance": 24.822420960480237,
+            "expected_variance": 24.66919547420636,
+            "variance_se": 0.8116729703356911,
+            "variance_ci95": [
+              23.231541938622282,
+              26.41329998233819
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": -0.48189750000000003,
+            "expected_mean": -0.4911797603099567,
+            "mean_se": 0.01458987279557195,
+            "mean_ci95": [
+              -0.5104936506793211,
+              -0.453301349320679
+            ],
+            "variance": 0.425728776381941,
+            "expected_variance": 0.3979999440366801,
+            "variance_se": 0.013447209004834112,
+            "variance_ci95": [
+              0.39937224673246613,
+              0.4520853060314159
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": -0.2864975,
+            "expected_mean": -0.4911797603099567,
+            "mean_se": 0.11946828651670909,
+            "mean_ci95": [
+              -0.5206553415727498,
+              -0.05233965842725022
+            ],
+            "variance": 28.54534296647699,
+            "expected_variance": 27.995022580627158,
+            "variance_se": 1.7585899445060742,
+            "variance_ci95": [
+              25.098506675245083,
+              31.992179257708898
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": 0.1225,
+          "expected_mean": 0,
+          "mean_se": 0.1660769028005457,
+          "mean_ci95": [
+            -0.20301072948906956,
+            0.44801072948906956
+          ],
+          "variance": 55.16307528764382,
+          "expected_variance": 55.751560882000966,
+          "variance_se": 1.7245381899404384,
+          "variance_ci95": [
+            51.782980435360564,
+            58.54317013992708
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": 0.5364181969875033,
+          "expected": "0.538101526224448893287084225115637853129125209126416744885678",
+          "se": 0.0015245011377643205,
+          "ci95": [
+            0.5334301747574852,
+            0.5394062192175213
+          ],
+          "total_fills": 111469,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": -0.008646305250787216,
+          "expected": "-0.0088101526224448893287084225115637853129125209126416744885678",
+          "se": 0.00026140579703212794,
+          "ci95": [
+            -0.009158660612970186,
+            -0.008133949888604245
+          ],
+          "total_fills": 111469,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "observed_fill_rate": 0.557345,
+        "observed_markout_per_arrival": -0.0048189750000000005,
+        "zero_fill_replications": 0,
+        "inference_status": "prespecified implementation diagnostic",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 3.3293696000473574,
+        "passed": true
+      },
+      {
+        "case": "reservation_equal",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0.1,
+            "informed_fraction": 0.3
+          },
+          "half_spread": ".10",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "ReservationValueExecution",
+        "execution_parameters": {
+          "k_u": 20.0
+        },
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 20000,
+        "theory": {
+          "fill": "0.0947346982656288843257996464807390823853420821367031170277113",
+          "beta": "0E+60",
+          "uplift": "-0.3",
+          "per_arrival": "0.00899979633523474401095096641567021282660749780298679611763257",
+          "per_execution": "0.095",
+          "second_moment": "0.00180232763450358952429833827429606104238113311265077680145221",
+          "variance": "0.00172133130042788479549444375472046995900950497191241935248234",
+          "informed_fill": "0.0",
+          "uninformed_fill": "0.0947346982656288843257996464807390823853420821367031170277113"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 9.537,
+            "expected_mean": 9.473469826562889,
+            "mean_se": 0.06719801549631746,
+            "mean_ci95": [
+              9.405291889627218,
+              9.668708110372783
+            ],
+            "variance": 9.031146573286644,
+            "expected_variance": 8.576003521014913,
+            "variance_se": 0.2794494238519573,
+            "variance_ci95": [
+              8.483425702536808,
+              9.578867444036481
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": 0.9057149999999999,
+            "expected_mean": 0.8999796335234744,
+            "mean_se": 0.009308719461693335,
+            "mean_ci95": [
+              0.887469909855081,
+              0.9239600901449189
+            ],
+            "variance": 0.17330451603301653,
+            "expected_variance": 0.1721331300427885,
+            "variance_se": 0.005543677634995532,
+            "variance_ci95": [
+              0.1624389078684253,
+              0.18417012419760775
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": 0.889865,
+            "expected_mean": 0.8999796335234744,
+            "mean_se": 0.04788248917686283,
+            "mean_ci95": [
+              0.7960153212133488,
+              0.9837146787866512
+            ],
+            "variance": 4.585465539544772,
+            "expected_variance": 4.8615006941914185,
+            "variance_se": 0.26445897865276047,
+            "variance_ci95": [
+              4.0671259413853615,
+              5.103805137704182
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": 0.003,
+          "expected_mean": 0,
+          "mean_se": 0.07043419615495017,
+          "mean_ci95": [
+            -0.13505102446370232,
+            0.14105102446370232
+          ],
+          "variance": 9.921951975987996,
+          "expected_variance": 9.473469826562889,
+          "variance_se": 0.3195880954421088,
+          "variance_ci95": [
+            9.295559308921463,
+            10.548344643054529
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": 0.0,
+          "expected": "0E+60",
+          "se": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "total_fills": 19074,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": 0.09496854356715947,
+          "expected": "0.095",
+          "se": 0.0007067229758508629,
+          "ci95": [
+            0.09358336653449179,
+            0.09635372059982716
+          ],
+          "total_fills": 19074,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "observed_fill_rate": 0.09537000000000001,
+        "observed_markout_per_arrival": 0.00905715,
+        "zero_fill_replications": 0,
+        "inference_status": "prespecified implementation diagnostic",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 2.921798800001852,
+        "passed": true
+      },
+      {
+        "case": "reservation_above",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0.1,
+            "informed_fraction": 0.3
+          },
+          "half_spread": ".12",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "ReservationValueExecution",
+        "execution_parameters": {
+          "k_u": 20.0
+        },
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 30000,
+        "theory": {
+          "fill": "0.0635025673025887523626205540557840268032460199405816085861213",
+          "beta": "0E+60",
+          "uplift": "-0.3",
+          "per_arrival": "0.00730279523979770652170136371641516308237329229316688498740395",
+          "per_execution": "0.115",
+          "second_moment": "0.00147484712560262377362186236794558402250538881312000785941267",
+          "variance": "0.00142151630728821173172262609399473113603281407383053985943815",
+          "informed_fill": "0.0",
+          "uninformed_fill": "0.0635025673025887523626205540557840268032460199405816085861213"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 6.382,
+            "expected_mean": 6.3502567302588755,
+            "mean_se": 0.05418030779606589,
+            "mean_ci95": [
+              6.27580659671971,
+              6.488193403280289
+            ],
+            "variance": 5.871011505752876,
+            "expected_variance": 5.946999124856894,
+            "variance_se": 0.18453047940333409,
+            "variance_ci95": [
+              5.509331766122341,
+              6.232691245383411
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": 0.73073,
+            "expected_mean": 0.7302795239797707,
+            "mean_se": 0.008429302172633199,
+            "mean_ci95": [
+              0.7142085677416389,
+              0.7472514322583611
+            ],
+            "variance": 0.14210627023511757,
+            "expected_variance": 0.14215163072882117,
+            "variance_se": 0.004894087959532425,
+            "variance_ci95": [
+              0.132513857834434,
+              0.15169868263580114
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": 0.68738,
+            "expected_mean": 0.7302795239797707,
+            "mean_se": 0.039915962155726736,
+            "mean_ci95": [
+              0.6091447141747756,
+              0.7656152858252244
+            ],
+            "variance": 3.1865680696348178,
+            "expected_variance": 3.2855287122069643,
+            "variance_se": 0.1621951940173796,
+            "variance_ci95": [
+              2.8686654893607537,
+              3.504470649908882
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": -0.028,
+          "expected_mean": 0,
+          "mean_se": 0.05615322423775992,
+          "mean_ci95": [
+            -0.13806031950600944,
+            0.08206031950600944
+          ],
+          "variance": 6.306369184592296,
+          "expected_variance": 6.3502567302588755,
+          "variance_se": 0.21238645035822534,
+          "variance_ci95": [
+            5.890091741890174,
+            6.722646627294418
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": 0.0,
+          "expected": "0E+60",
+          "se": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "total_fills": 12764,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": 0.11449858978376684,
+          "expected": "0.115",
+          "se": 0.0008887548787839856,
+          "ci95": [
+            0.11275663022135023,
+            0.11624054934618346
+          ],
+          "total_fills": 12764,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "observed_fill_rate": 0.06382,
+        "observed_markout_per_arrival": 0.0073073,
+        "zero_fill_replications": 2,
+        "inference_status": "prespecified implementation diagnostic",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 3.2120723999105394,
+        "passed": true
+      },
+      {
+        "case": "reservation_no_volume",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0.1,
+            "informed_fraction": 1
+          },
+          "half_spread": ".10",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "ReservationValueExecution",
+        "execution_parameters": {
+          "k_u": 20.0
+        },
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 40000,
+        "theory": {
+          "fill": "0E-60",
+          "beta": null,
+          "uplift": null,
+          "per_arrival": "0E-63",
+          "per_execution": null,
+          "second_moment": "0E-66",
+          "variance": "0E-122",
+          "informed_fill": "0",
+          "uninformed_fill": "0E-60"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 0.0,
+            "expected_mean": 0.0,
+            "mean_se": 0.0,
+            "mean_ci95": [
+              0.0,
+              0.0
+            ],
+            "variance": 0.0,
+            "expected_variance": 0.0,
+            "variance_se": 0.0,
+            "variance_ci95": [
+              0,
+              0.0
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": 0.0,
+            "expected_mean": 0.0,
+            "mean_se": 0.0,
+            "mean_ci95": [
+              0.0,
+              0.0
+            ],
+            "variance": 0.0,
+            "expected_variance": 0.0,
+            "variance_se": 0.0,
+            "variance_ci95": [
+              0,
+              0.0
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": 0.0,
+            "expected_mean": 0.0,
+            "mean_se": 0.0,
+            "mean_ci95": [
+              0.0,
+              0.0
+            ],
+            "variance": 0.0,
+            "expected_variance": 0.0,
+            "variance_se": 0.0,
+            "variance_ci95": [
+              0,
+              0.0
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": 0.0,
+          "expected_mean": 0,
+          "mean_se": 0.0,
+          "mean_ci95": [
+            0.0,
+            0.0
+          ],
+          "variance": 0.0,
+          "expected_variance": 0.0,
+          "variance_se": 0.0,
+          "variance_ci95": [
+            0,
+            0.0
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": null,
+          "expected": null,
+          "se": null,
+          "ci95": null,
+          "total_fills": 0,
+          "status": "undefined: no observed executions"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": null,
+          "expected": null,
+          "se": null,
+          "ci95": null,
+          "total_fills": 0,
+          "status": "undefined: no observed executions"
+        },
+        "observed_fill_rate": 0.0,
+        "observed_markout_per_arrival": 0.0,
+        "zero_fill_replications": 2000,
+        "inference_status": "prespecified implementation diagnostic",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 3.543017099960707,
+        "passed": true
+      },
+      {
+        "case": "smooth_uninformed_more_sensitive",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0.1,
+            "informed_fraction": 0.3
+          },
+          "half_spread": ".02",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "SmoothExecution",
+        "execution_parameters": {
+          "k_u": 80.0,
+          "k_i": 20.0
+        },
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 50000,
+        "theory": {
+          "fill": "0.342423576406950576162955364894692655584462180061452359864388",
+          "beta": "0.587272687005934520938178257406357526707483845512996416223224",
+          "uplift": "0.287272687005934520938178257406357526707483845512996416223224",
+          "per_arrival": "-0.0149732477349649203798886572810143923243424950554025805987015",
+          "per_execution": "-0.0437272687005934520938178257406357526707483845512996416223224",
+          "second_moment": "0.00289799302732899427059622897341518893860784295843861939971335",
+          "variance": "0.00267379487959636215205598138846516176574156169852697521574086",
+          "informed_fill": "0.201096013810691790223329877544347821581094277563243659966673",
+          "uninformed_fill": "0.141327562596258785939625487350344834003367902498208699897715"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 34.187,
+            "expected_mean": 34.242357640695054,
+            "mean_se": 0.10752114163246675,
+            "mean_ci95": [
+              33.97625856240036,
+              34.397741437599635
+            ],
+            "variance": 23.121591795897945,
+            "expected_variance": 22.516967072762387,
+            "variance_se": 0.7197071146900524,
+            "variance_ci95": [
+              21.710965851105442,
+              24.53221774069045
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": -1.476395,
+            "expected_mean": -1.497324773496492,
+            "mean_se": 0.011757907495887222,
+            "mean_ci95": [
+              -1.499440498691939,
+              -1.4533495013080608
+            ],
+            "variance": 0.27649677736368183,
+            "expected_variance": 0.26737948795963623,
+            "variance_se": 0.008940357538761354,
+            "variance_ci95": [
+              0.2589736765877096,
+              0.2940198781396541
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": -1.473145,
+            "expected_mean": -1.497324773496492,
+            "mean_se": 0.0940587783988525,
+            "mean_ci95": [
+              -1.657500205661751,
+              -1.288789794338249
+            ],
+            "variance": 17.694107587768887,
+            "expected_variance": 17.21734652010369,
+            "variance_se": 1.0130469739256551,
+            "variance_ci95": [
+              15.708535518874603,
+              19.679679656663172
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": -0.253,
+          "expected_mean": 0,
+          "mean_se": 0.13168206249444683,
+          "mean_ci95": [
+            -0.5110968424891158,
+            0.005096842489115794
+          ],
+          "variance": 34.6803311655828,
+          "expected_variance": 34.242357640695054,
+          "variance_se": 1.0947220868222074,
+          "variance_ci95": [
+            32.534675875411274,
+            36.825986455754325
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": 0.5864802410272911,
+          "expected": "0.587272687005934520938178257406357526707483845512996416223224",
+          "se": 0.0018954768229109949,
+          "ci95": [
+            0.5827651064543856,
+            0.5901953756001966
+          ],
+          "total_fills": 68374,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": -0.043185860122268695,
+          "expected": "-0.0437272687005934520938178257406357526707483845512996416223224",
+          "se": 0.00031496915355260294,
+          "ci95": [
+            -0.0438031996632318,
+            -0.04256852058130559
+          ],
+          "total_fills": 68374,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "observed_fill_rate": 0.34186999999999995,
+        "observed_markout_per_arrival": -0.01476395,
+        "zero_fill_replications": 0,
+        "inference_status": "prespecified implementation diagnostic",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 3.3070526000810787,
+        "passed": true
+      },
+      {
+        "case": "smooth_equal_sensitivity",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0.1,
+            "informed_fraction": 0.3
+          },
+          "half_spread": ".05",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "SmoothExecution",
+        "execution_parameters": {
+          "k_u": 20.0,
+          "k_i": 20.0
+        },
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 60000,
+        "theory": {
+          "fill": "0.367879441171442321595523770161460867445811131031767834507837",
+          "beta": "0.3",
+          "uplift": "0.0",
+          "per_arrival": "0.00551819161757163482393285655242191301168716696547651751761760",
+          "per_execution": "0.015",
+          "second_moment": "0.00343047578892369964887825915675562258893218879687123505678558",
+          "variance": "0.00340002535019546179320210927038681359816547169904158048345525",
+          "informed_fill": "0.110363832351432696478657131048438260233743339309530350352351",
+          "uninformed_fill": "0.257515608820009625116866639113022607212067791722237484155486"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 36.8045,
+            "expected_mean": 36.787944117144235,
+            "mean_se": 0.10488870623354868,
+            "mean_ci95": [
+              36.59891813578224,
+              37.01008186421775
+            ],
+            "variance": 22.003281390695346,
+            "expected_variance": 23.254415793482963,
+            "variance_se": 0.7027354744674283,
+            "variance_ci95": [
+              20.625919860739188,
+              23.380642920651503
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": 0.5284525000000001,
+            "expected_mean": 0.5518191617571635,
+            "mean_se": 0.013166584631076452,
+            "mean_ci95": [
+              0.5026459941230903,
+              0.5542590058769099
+            ],
+            "variance": 0.34671790169459726,
+            "expected_variance": 0.3400025350195462,
+            "variance_se": 0.010878213882364865,
+            "variance_ci95": [
+              0.3253966024851621,
+              0.3680392009040324
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": 0.5136025000000001,
+            "expected_mean": 0.5518191617571635,
+            "mean_se": 0.09364344519057623,
+            "mean_ci95": [
+              0.33006134742647064,
+              0.6971436525735295
+            ],
+            "variance": 17.53818965432091,
+            "expected_variance": 18.55003487300594,
+            "variance_se": 0.9398001628449456,
+            "variance_ci95": [
+              15.696181335144816,
+              19.380197973497005
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": 0.1885,
+          "expected_mean": 0,
+          "mean_se": 0.1378567594209984,
+          "mean_ci95": [
+            -0.08169924846515686,
+            0.45869924846515686
+          ],
+          "variance": 38.00897223611806,
+          "expected_variance": 36.787944117144235,
+          "variance_se": 1.182120573069736,
+          "variance_ci95": [
+            35.69201591290138,
+            40.32592855933474
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": 0.30028936678938717,
+          "expected": "0.3",
+          "se": 0.0017035020032389854,
+          "ci95": [
+            0.29695050286303876,
+            0.3036282307157356
+          ],
+          "total_fills": 73609,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": 0.014358366504095969,
+          "expected": "0.015",
+          "se": 0.0003554316618210503,
+          "ci95": [
+            0.01366172044692671,
+            0.015055012561265228
+          ],
+          "total_fills": 73609,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "observed_fill_rate": 0.36804499999999996,
+        "observed_markout_per_arrival": 0.005284525000000001,
+        "zero_fill_replications": 0,
+        "inference_status": "prespecified implementation diagnostic",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 3.1309007999952883,
+        "passed": true
+      },
+      {
+        "case": "smooth_informed_more_sensitive",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0.1,
+            "informed_fraction": 0.3
+          },
+          "half_spread": ".05",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "SmoothExecution",
+        "execution_parameters": {
+          "k_u": 20.0,
+          "k_i": 60.0
+        },
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 70000,
+        "theory": {
+          "fill": "0.272451729330368808010669363808041140201577669378764448825774",
+          "beta": "0.0548211624388259279687981830573490775561637251386264218488677",
+          "uplift": "-0.245178837561174072031201816942650922443836274861373578151132",
+          "per_arrival": "0.0107667157688306780710998489018599980101200073563917037301310",
+          "per_execution": "0.0395178837561174072031201816942650922443836274861373578151132",
+          "second_moment": "0.00314180696060445227028407457753652791401838257537089981509734",
+          "variance": "0.00302588479215766509108689941493057469818298012909679941093345",
+          "informed_fill": "0.0149361205103591828938027246950185329895098776565269646702883",
+          "uninformed_fill": "0.257515608820009625116866639113022607212067791722237484155486"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 27.3345,
+            "expected_mean": 27.24517293303688,
+            "mean_se": 0.0982376210527059,
+            "mean_ci95": [
+              27.141954262736697,
+              27.5270457372633
+            ],
+            "variance": 19.30126038019009,
+            "expected_variance": 19.822178451526025,
+            "variance_se": 0.6051898386856877,
+            "variance_ci95": [
+              18.115088296366142,
+              20.487432464014038
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": 1.0881025,
+            "expected_mean": 1.076671576883068,
+            "mean_se": 0.012394267422052007,
+            "mean_ci95": [
+              1.063809735852778,
+              1.112395264147222
+            ],
+            "variance": 0.30723572985867936,
+            "expected_variance": 0.3025884792157665,
+            "variance_se": 0.009348320433626638,
+            "variance_ci95": [
+              0.28891302180877115,
+              0.3255584379085876
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": 1.1284524999999999,
+            "expected_mean": 1.076671576883068,
+            "mean_se": 0.0829217753022782,
+            "mean_ci95": [
+              0.9659258204075346,
+              1.2909791795924652
+            ],
+            "variance": 13.752041638563032,
+            "expected_variance": 13.788949081069022,
+            "variance_se": 0.714848611580995,
+            "variance_ci95": [
+              12.350938359864282,
+              15.153144917261782
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": 0.1425,
+          "expected_mean": 0,
+          "mean_se": 0.1165885642833843,
+          "mean_ci95": [
+            -0.08601358599543321,
+            0.3710135859954332
+          ],
+          "variance": 27.185786643321663,
+          "expected_variance": 27.24517293303688,
+          "variance_se": 0.8713688694761195,
+          "variance_ci95": [
+            25.477903659148467,
+            28.89366962749486
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": 0.054765955111672066,
+          "expected": "0.0548211624388259279687981830573490775561637251386264218488677",
+          "se": 0.00098515231560645,
+          "ci95": [
+            0.052835056573083426,
+            0.056696853650260705
+          ],
+          "total_fills": 54669,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": 0.039806928972543856,
+          "expected": "0.0395178837561174072031201816942650922443836274861373578151132",
+          "se": 0.00043182312394189675,
+          "ci95": [
+            0.038960555649617735,
+            0.04065330229546998
+          ],
+          "total_fills": 54669,
+          "status": "trade-weighted ratio; replication-level delta SE"
+        },
+        "observed_fill_rate": 0.273345,
+        "observed_markout_per_arrival": 0.010881024999999999,
+        "zero_fill_replications": 0,
+        "inference_status": "prespecified implementation diagnostic",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 3.1926014999626204,
+        "passed": true
+      },
+      {
+        "case": "reservation_zero_movement",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0,
+            "informed_fraction": 1
+          },
+          "half_spread": ".05",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "ReservationValueExecution",
+        "execution_parameters": {
+          "k_u": 20.0
+        },
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 80000,
+        "theory": {
+          "fill": "0E-60",
+          "beta": null,
+          "uplift": null,
+          "per_arrival": "0E-63",
+          "per_execution": null,
+          "second_moment": "0E-66",
+          "variance": "0E-122",
+          "informed_fill": "0",
+          "uninformed_fill": "0E-60"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 0.0,
+            "expected_mean": 0.0,
+            "mean_se": 0.0,
+            "mean_ci95": [
+              0.0,
+              0.0
+            ],
+            "variance": 0.0,
+            "expected_variance": 0.0,
+            "variance_se": 0.0,
+            "variance_ci95": [
+              0,
+              0.0
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": 0.0,
+            "expected_mean": 0.0,
+            "mean_se": 0.0,
+            "mean_ci95": [
+              0.0,
+              0.0
+            ],
+            "variance": 0.0,
+            "expected_variance": 0.0,
+            "variance_se": 0.0,
+            "variance_ci95": [
+              0,
+              0.0
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": 0.0,
+            "expected_mean": 0.0,
+            "mean_se": 0.0,
+            "mean_ci95": [
+              0.0,
+              0.0
+            ],
+            "variance": 0.0,
+            "expected_variance": 0.0,
+            "variance_se": 0.0,
+            "variance_ci95": [
+              0,
+              0.0
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": 0.0,
+          "expected_mean": 0,
+          "mean_se": 0.0,
+          "mean_ci95": [
+            0.0,
+            0.0
+          ],
+          "variance": 0.0,
+          "expected_variance": 0.0,
+          "variance_se": 0.0,
+          "variance_ci95": [
+            0,
+            0.0
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": null,
+          "expected": null,
+          "se": null,
+          "ci95": null,
+          "total_fills": 0,
+          "status": "undefined: no observed executions"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": null,
+          "expected": null,
+          "se": null,
+          "ci95": null,
+          "total_fills": 0,
+          "status": "undefined: no observed executions"
+        },
+        "observed_fill_rate": 0.0,
+        "observed_markout_per_arrival": 0.0,
+        "zero_fill_replications": 2000,
+        "inference_status": "prespecified implementation diagnostic",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 3.030945700011216,
+        "passed": true
+      },
+      {
+        "case": "smooth_sparse",
+        "config": {
+          "market": {
+            "initial_price": 200,
+            "movement": 0.1,
+            "informed_fraction": 0.3
+          },
+          "half_spread": ".05",
+          "cost": "0.005",
+          "tick_size": "0.01",
+          "accounting_unit": "0.001",
+          "initial_cash": "0",
+          "initial_inventory": 0
+        },
+        "execution_model": "SmoothExecution",
+        "execution_parameters": {
+          "k_u": 200.0,
+          "k_i": 200.0
+        },
+        "horizon": 100,
+        "replications": 2000,
+        "seed": 20261227,
+        "replication_offset": 90000,
+        "theory": {
+          "fill": "0.0000453999297624848515355915155605506102379180888665649692590713",
+          "beta": "0.3",
+          "uplift": "0.0",
+          "per_arrival": "6.80998946437272773033872733408259153568771332998474538886073E-7",
+          "per_execution": "0.015",
+          "second_moment": "4.23354345035171240569390882602134440468586178680718338340840E-7",
+          "variance": "4.23353881275606191893879590265548905408866494124081328542509E-7",
+          "informed_fill": "0.0000136199789287454554606774546681651830713754266599694907777214",
+          "uninformed_fill": "0.0000317799508337393960749140608923854271665426622065954784813499"
+        },
+        "moments": {
+          "volume": {
+            "n": 2000,
+            "mean": 0.005,
+            "expected_mean": 0.004539992976248485,
+            "mean_se": 0.0015775754727384976,
+            "mean_ci95": [
+              0.0019079520734325449,
+              0.008092047926567456
+            ],
+            "variance": 0.004977488744372188,
+            "expected_variance": 0.004539786860886241,
+            "variance_se": 0.00156258100851537,
+            "variance_ci95": [
+              0.0019148299676820632,
+              0.008040147521062314
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "markout": {
+            "n": 2000,
+            "mean": -0.00017500000000000003,
+            "expected_mean": 6.809989464372728e-05,
+            "mean_se": 0.00010978713088087115,
+            "mean_ci95": [
+              -0.00039018277652650747,
+              4.018277652650742e-05
+            ],
+            "variance": 2.410642821410706e-05,
+            "expected_variance": 4.233538812756062e-05,
+            "variance_se": 1.1457827068470467e-05,
+            "variance_ci95": [
+              1.6490871599049451e-06,
+              4.656376926830918e-05
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          },
+          "wealth": {
+            "n": 2000,
+            "mean": -0.000925,
+            "expected_mean": 6.809989464372728e-05,
+            "mean_se": 0.0011340316139114796,
+            "mean_ci95": [
+              -0.0031477019632665,
+              0.0012977019632665
+            ],
+            "variance": 0.0025720554027013507,
+            "expected_variance": 0.002289631911370561,
+            "variance_se": 0.0013537546460534228,
+            "variance_ci95": [
+              0,
+              0.00522541450896606
+            ],
+            "mean_passed": true,
+            "variance_passed": true
+          }
+        },
+        "secondary_inventory": {
+          "n": 2000,
+          "mean": 0.0,
+          "expected_mean": 0,
+          "mean_se": 0.0015815342630852664,
+          "mean_ci95": [
+            -0.003099807155647122,
+            0.003099807155647122
+          ],
+          "variance": 0.0050025012506253125,
+          "expected_variance": 0.004539992976248485,
+          "variance_se": 0.0015783646550660306,
+          "variance_ci95": [
+            0.0019089065266958928,
+            0.008096095974554733
+          ],
+          "mean_passed": true,
+          "variance_passed": true
+        },
+        "pooled_beta": {
+          "estimate": 0.5,
+          "expected": "0.3",
+          "se": null,
+          "ci95": null,
+          "total_fills": 10,
+          "status": "sparse: conditional inference inconclusive"
+        },
+        "pooled_markout_per_execution": {
+          "estimate": -0.035,
+          "expected": "0.015",
+          "se": null,
+          "ci95": null,
+          "total_fills": 10,
+          "status": "sparse: conditional inference inconclusive"
+        },
+        "observed_fill_rate": 5e-05,
+        "observed_markout_per_arrival": -1.7500000000000002e-06,
+        "zero_fill_replications": 1990,
+        "inference_status": "sparse: asymptotic intervals are not strong validation evidence",
+        "paired_engine_replications_checked": 3,
+        "runtime_seconds": 3.0713702000211924,
+        "passed": true
+      }
+    ]
+  }
+}

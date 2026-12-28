@@ -1,0 +1,45 @@
+{
+  "stage": "pilot",
+  "timestamp_utc": "2026-12-20T22:18:27.852810+00:00",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "runtime_seconds": 1.686227499973029,
+  "git_commit": null,
+  "git_note": "local project not initialized as Git repository",
+  "data": {
+    "seed": 20261224,
+    "replications": 200,
+    "horizon": 1000,
+    "alpha": 0.3,
+    "initial_price": 200,
+    "runtime_seconds": 1.531434900010936,
+    "wealth_moments": {
+      "n": 200,
+      "mean": 17.884,
+      "expected_mean": 15.000000000000004,
+      "mean_se": 5.078432148353184,
+      "mean_ci95": [
+        7.93027298922776,
+        27.83772701077224
+      ],
+      "variance": 5158.094617085428,
+      "expected_variance": 5004.100000000001,
+      "variance_se": 933.6889045086288,
+      "variance_ci95": [
+        3328.0643642485156,
+        6988.12486992234
+      ],
+      "mean_passed": true,
+      "variance_passed": true
+    },
+    "relative_variance_se": 0.18101430350190204,
+    "target_relative_variance_se": 0.05,
+    "unbounded_required_replications": 2622,
+    "selected_replications": 2622,
+    "replication_cap": 20000,
+    "cap_binding": false,
+    "diagnostic_seed": 20261225
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "stage": "benchmark",
+  "timestamp_utc": "2026-12-20T22:21:18.911754+00:00",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "runtime_seconds": 20.048897700035013,
+  "git_commit": null,
+  "git_note": "local project not initialized as Git repository",
+  "data": [
+    {
+      "engine": "event_driven",
+      "horizon": 1000,
+      "seed": 20261226,
+      "replication": 1000,
+      "config": {
+        "market": {
+          "initial_price": 2000,
+          "movement": 0.1,
+          "informed_fraction": 0.3
+        },
+        "half_spread": "0.05",
+        "cost": "0.005",
+        "tick_size": "0.01",
+        "accounting_unit": "0.001",
+        "initial_cash": "0",
+        "initial_inventory": 0
+      },
+      "repetitions": 3,
+      "generation_seconds": 0.0069049999583512545,
+      "runtime_seconds": [
+        0.20726749999448657,
+        0.19745700003113598,
+        0.2062637999188155
+      ],
+      "median_seconds": 0.2062637999188155,
+      "events_per_second": 4848.160464383937,
+      "peak_traced_bytes": 1118123,
+      "identical_full_traces": true
+    },
+    {
+      "engine": "vectorized",
+      "horizon": 1000,
+      "seed": 20261226,
+      "replication": 1000,
+      "config": {
+        "market": {
+          "initial_price": 2000,
+          "movement": 0.1,
+          "informed_fraction": 0.3
+        },
+        "half_spread": "0.05",
+        "cost": "0.005",
+        "tick_size": "0.01",
+        "accounting_unit": "0.001",
+        "initial_cash": "0",
+        "initial_inventory": 0
+      },
+      "repetitions": 3,
+      "generation_seconds": 0.0069049999583512545,
+      "runtime_seconds": [
+        0.0016197999939322472,
+        0.001474499935284257,
+        0.0014476999640464783
+      ],
+      "median_seconds": 0.001474499935284257,
+      "events_per_second": 678196.0284096032,
+      "peak_traced_bytes": 157960,
+      "identical_full_traces": true
+    },
+    {
+      "engine": "event_driven",
+      "horizon": 10000,
+      "seed": 20261226,
+      "replication": 10000,
+      "config": {
+        "market": {
+          "initial_price": 2000,
+          "movement": 0.1,
+          "informed_fraction": 0.3
+        },
+        "half_spread": "0.05",
+        "cost": "0.005",
+        "tick_size": "0.01",
+        "accounting_unit": "0.001",
+        "initial_cash": "0",
+        "initial_inventory": 0
+      },
+      "repetitions": 3,
+      "generation_seconds": 0.0626796999713406,
+      "runtime_seconds": [
+        2.085279899998568,
+        1.9381527000805363,
+        1.9828687999397516
+      ],
+      "median_seconds": 1.9828687999397516,
+      "events_per_second": 5043.198017087083,
+      "peak_traced_bytes": 10341860,
+      "identical_full_traces": true
+    },
+    {
+      "engine": "vectorized",
+      "horizon": 10000,
+      "seed": 20261226,
+      "replication": 10000,
+      "config": {
+        "market": {
+          "initial_price": 2000,
+          "movement": 0.1,
+          "informed_fraction": 0.3
+        },
+        "half_spread": "0.05",
+        "cost": "0.005",
+        "tick_size": "0.01",
+        "accounting_unit": "0.001",
+        "initial_cash": "0",
+        "initial_inventory": 0
+      },
+      "repetitions": 3,
+      "generation_seconds": 0.0626796999713406,
+      "runtime_seconds": [
+        0.00849549996200949,
+        0.007484199944883585,
+        0.008812400046736002
+      ],
+      "median_seconds": 0.00849549996200949,
+      "events_per_second": 1177093.760781401,
+      "peak_traced_bytes": 1535011,
+      "identical_full_traces": true
+    }
+  ]
+}

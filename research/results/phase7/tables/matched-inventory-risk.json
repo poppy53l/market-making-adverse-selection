@@ -1,0 +1,620 @@
+[
+  {
+    "horizon": 10,
+    "theoretical_variance_difference": "-0.01148898289712250813745643674",
+    "estimate": -0.0059097170426343215,
+    "se": 0.005673819446761336,
+    "interval": [
+      -0.017030198813069518,
+      0.005210764727800873
+    ],
+    "inventory_cdf_differences": [
+      {
+        "inventory_threshold": -7,
+        "estimate": -0.0008888888888888889,
+        "se": 0.0006666378562586876,
+        "half_width": 0.0013065861889980169,
+        "interval": [
+          -0.002195475077886906,
+          0.00041769730010912795
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.7219144317812078
+      },
+      {
+        "inventory_threshold": -5,
+        "estimate": -0.0005555555555555556,
+        "se": 0.0018889847576748304,
+        "half_width": 0.0037023420923877884,
+        "interval": [
+          -0.004257897647943344,
+          0.0031467865368322327
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.6075018913086688
+      },
+      {
+        "inventory_threshold": -2,
+        "estimate": -0.00011111111111111112,
+        "se": 0.0044460799734190315,
+        "half_width": 0.008714156620286101,
+        "interval": [
+          -0.008825267731397211,
+          0.00860304550917499
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.45806845404190855
+      },
+      {
+        "inventory_threshold": 0,
+        "estimate": 0.0005555555555555556,
+        "se": 0.0048473089006633085,
+        "half_width": 0.009500550867240526,
+        "interval": [
+          -0.00894499531168497,
+          0.010056106422796082
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.433856737697058
+      },
+      {
+        "inventory_threshold": 2,
+        "estimate": 0.0008888888888888889,
+        "se": 0.0036108721877720746,
+        "half_width": 0.007077179440810616,
+        "interval": [
+          -0.006188290551921727,
+          0.007966068329699505
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.475635573816846
+      },
+      {
+        "inventory_threshold": 5,
+        "estimate": 0.0011111111111111111,
+        "se": 0.0010886595875695048,
+        "half_width": 0.002133733583060458,
+        "interval": [
+          -0.001022622471949347,
+          0.0032448446941715694
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.6129262955952174
+      },
+      {
+        "inventory_threshold": 7,
+        "estimate": 0.00011111111111111112,
+        "se": 0.0002484630407926081,
+        "half_width": 0.00048697861144281803,
+        "interval": [
+          -0.00037586750033170694,
+          0.0005980897225539291
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 1.0002667437259654
+      }
+    ]
+  },
+  {
+    "horizon": 30,
+    "theoretical_variance_difference": "-0.03446694869136752441236931022",
+    "estimate": -0.12839749469045936,
+    "se": 0.04859076370374124,
+    "interval": [
+      -0.22363364153108828,
+      -0.033161347849830436
+    ],
+    "inventory_cdf_differences": [
+      {
+        "inventory_threshold": -12,
+        "estimate": -0.00011111111111111112,
+        "se": 0.0006383191271087324,
+        "half_width": 0.00125108249977616,
+        "interval": [
+          -0.0013621936108872711,
+          0.001139971388665049
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.7351696960545758
+      },
+      {
+        "inventory_threshold": -8,
+        "estimate": -0.0026666666666666666,
+        "se": 0.0020305479042966494,
+        "half_width": 0.003979800761304717,
+        "interval": [
+          -0.006646467427971384,
+          0.00131313409463805
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.5509969713191993
+      },
+      {
+        "inventory_threshold": -4,
+        "estimate": -0.0038888888888888888,
+        "se": 0.004096091016035513,
+        "half_width": 0.008028190868827681,
+        "interval": [
+          -0.01191707975771657,
+          0.004139301979938792
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.47017626321251316
+      },
+      {
+        "inventory_threshold": 0,
+        "estimate": -0.00044444444444444447,
+        "se": 0.0048638387706923655,
+        "half_width": 0.009532948817166605,
+        "interval": [
+          -0.00997739326161105,
+          0.00908850437272216
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.42986856390013095
+      },
+      {
+        "inventory_threshold": 4,
+        "estimate": 0.0036666666666666666,
+        "se": 0.0035538062812412335,
+        "half_width": 0.006965332319265038,
+        "interval": [
+          -0.0032986656525983717,
+          0.010631998985931704
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.4898847088880132
+      },
+      {
+        "inventory_threshold": 8,
+        "estimate": -0.00022222222222222223,
+        "se": 0.0016330822111303067,
+        "half_width": 0.003200782317608437,
+        "interval": [
+          -0.0034230045398306592,
+          0.002978560095386215
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.6189828155497465
+      },
+      {
+        "inventory_threshold": 12,
+        "estimate": -0.00011111111111111112,
+        "se": 0.0003333497956613635,
+        "half_width": 0.0006533535937500586,
+        "interval": [
+          -0.0007644647048611697,
+          0.0005422424826389475
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.6928024633280588
+      }
+    ]
+  },
+  {
+    "horizon": 100,
+    "theoretical_variance_difference": "-0.1148898289712250813745643674",
+    "estimate": -1.1807381093995026,
+    "se": 0.6417339920094535,
+    "interval": [
+      -2.438513621393146,
+      0.07703740259414094
+    ],
+    "inventory_cdf_differences": [
+      {
+        "inventory_threshold": -22,
+        "estimate": 0.00011111111111111112,
+        "se": 0.0006383191271087325,
+        "half_width": 0.0012510824997761603,
+        "interval": [
+          -0.0011399713886650492,
+          0.0013621936108872714
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.7351696960545759
+      },
+      {
+        "inventory_threshold": -15,
+        "estimate": -0.0014444444444444444,
+        "se": 0.0018559621097545117,
+        "half_width": 0.0036376188917898174,
+        "interval": [
+          -0.005082063336234262,
+          0.002193174447345373
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.6237198412649125
+      },
+      {
+        "inventory_threshold": -7,
+        "estimate": 0.001888888888888889,
+        "se": 0.0040811487593412025,
+        "half_width": 0.00799890458385908,
+        "interval": [
+          -0.0061100156949701915,
+          0.00988779347274797
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.4779366611969611
+      },
+      {
+        "inventory_threshold": 0,
+        "estimate": 0.0014444444444444444,
+        "se": 0.004935635682373405,
+        "half_width": 0.009673668178262646,
+        "interval": [
+          -0.008229223733818201,
+          0.01111811262270709
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.43991540026996695
+      },
+      {
+        "inventory_threshold": 7,
+        "estimate": 0.00022222222222222223,
+        "se": 0.0039033646167793727,
+        "half_width": 0.0076504540674155585,
+        "interval": [
+          -0.007428231845193336,
+          0.007872676289637781
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.5182812990730573
+      },
+      {
+        "inventory_threshold": 15,
+        "estimate": -0.0011111111111111111,
+        "se": 0.0016330418875319494,
+        "half_width": 0.0032007032848079295,
+        "interval": [
+          -0.00431181439591904,
+          0.0020895921736968186
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.700087731555845
+      },
+      {
+        "inventory_threshold": 22,
+        "estimate": 0.00044444444444444447,
+        "se": 0.0003513524708269255,
+        "half_width": 0.0006886381886999338,
+        "interval": [
+          -0.00024419374425548935,
+          0.0011330826331443782
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.7147600362209476
+      }
+    ]
+  },
+  {
+    "horizon": 300,
+    "theoretical_variance_difference": "-0.3446694869136752441236931022",
+    "estimate": -7.13062994766085,
+    "se": 5.677199404094928,
+    "interval": [
+      -18.257736312739166,
+      3.9964764174174654
+    ],
+    "inventory_cdf_differences": [
+      {
+        "inventory_threshold": -39,
+        "estimate": 0.0003333333333333333,
+        "se": 0.0005328881907188257,
+        "half_width": 0.0010444416615956098,
+        "interval": [
+          -0.0007111083282622765,
+          0.001377774994928943
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.7943624676196872
+      },
+      {
+        "inventory_threshold": -26,
+        "estimate": -0.0003333333333333333,
+        "se": 0.0017674251136589887,
+        "half_width": 0.0034640895681432287,
+        "interval": [
+          -0.003797422901476562,
+          0.003130756234809895
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.5753907656618978
+      },
+      {
+        "inventory_threshold": -13,
+        "estimate": 0.004888888888888889,
+        "se": 0.004021440127639294,
+        "half_width": 0.007881877816157174,
+        "interval": [
+          -0.002992988927268285,
+          0.012770766705046063
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.527034232449091
+      },
+      {
+        "inventory_threshold": 0,
+        "estimate": -0.0054444444444444445,
+        "se": 0.004990060897463665,
+        "half_width": 0.0097803396396904,
+        "interval": [
+          -0.015224784084134845,
+          0.004335895195245956
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.44879063569281036
+      },
+      {
+        "inventory_threshold": 13,
+        "estimate": -0.0033333333333333335,
+        "se": 0.0036885248263097098,
+        "half_width": 0.0072293758156488875,
+        "interval": [
+          -0.01056270914898222,
+          0.003896042482315554
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.4909854553523609
+      },
+      {
+        "inventory_threshold": 26,
+        "estimate": 0.0003333333333333333,
+        "se": 0.001598695465270202,
+        "half_width": 0.0031333855341771,
+        "interval": [
+          -0.0028000522008437665,
+          0.0034667188675104334
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.6333362909567097
+      },
+      {
+        "inventory_threshold": 39,
+        "estimate": 0.00022222222222222223,
+        "se": 0.00044446296463493266,
+        "half_width": 0.0008711314031463676,
+        "interval": [
+          -0.0006489091809241453,
+          0.0010933536253685898
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.8008765392273551
+      }
+    ]
+  },
+  {
+    "horizon": 1000,
+    "theoretical_variance_difference": "-1.148898289712250813745643674",
+    "estimate": -61.94849769745815,
+    "se": 54.454146220582516,
+    "interval": [
+      -168.67666309867778,
+      44.779667703761476
+    ],
+    "inventory_cdf_differences": [
+      {
+        "inventory_threshold": -71,
+        "estimate": 0.0003333333333333333,
+        "se": 0.0004843362676694985,
+        "half_width": 0.0009492816410387682,
+        "interval": [
+          -0.000615948307705435,
+          0.0012826149743721015
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.7047368225824401
+      },
+      {
+        "inventory_threshold": -47,
+        "estimate": -0.0003333333333333333,
+        "se": 0.0018493568487876724,
+        "half_width": 0.003624672818186324,
+        "interval": [
+          -0.003958006151519657,
+          0.0032913394848529906
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.6299735046287931
+      },
+      {
+        "inventory_threshold": -24,
+        "estimate": 0.005,
+        "se": 0.00395798301087694,
+        "half_width": 0.007757504152740205,
+        "interval": [
+          -0.002757504152740205,
+          0.012757504152740205
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.5214123121976638
+      },
+      {
+        "inventory_threshold": 0,
+        "estimate": 0.0071111111111111115,
+        "se": 0.0050549753804748606,
+        "half_width": 0.009907569688467382,
+        "interval": [
+          -0.0027964585773562704,
+          0.017018680799578495
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.46090689603019186
+      },
+      {
+        "inventory_threshold": 24,
+        "estimate": -0.0007777777777777777,
+        "se": 0.0037203463338501127,
+        "half_width": 0.007291744824361847,
+        "interval": [
+          -0.008069522602139625,
+          0.00651396704658407
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.49775731832374015
+      },
+      {
+        "inventory_threshold": 47,
+        "estimate": 0.001888888888888889,
+        "se": 0.0016960148536442749,
+        "half_width": 0.0033241280303877487,
+        "interval": [
+          -0.0014352391414988598,
+          0.0052130169192766375
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.612143542192488
+      },
+      {
+        "inventory_threshold": 71,
+        "estimate": -0.00011111111111111112,
+        "se": 0.0004303537982971896,
+        "half_width": 0.0008434779452725062,
+        "interval": [
+          -0.0009545890563836173,
+          0.0007323668341613952
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.7903043572436322
+      }
+    ]
+  },
+  {
+    "horizon": 3000,
+    "theoretical_variance_difference": "-3.446694869136752441236931022",
+    "estimate": -193.67971325807594,
+    "se": 497.6327983750805,
+    "interval": [
+      -1169.0220755991159,
+      781.6626490829641
+    ],
+    "inventory_cdf_differences": [
+      {
+        "inventory_threshold": -123,
+        "estimate": -0.00011111111111111112,
+        "se": 0.0004843475976366371,
+        "half_width": 0.0009493038473663059,
+        "interval": [
+          -0.001060414958477417,
+          0.0008381927362551948
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.9058157951890834
+      },
+      {
+        "inventory_threshold": -82,
+        "estimate": 0.002,
+        "se": 0.0017212924573764812,
+        "half_width": 0.0033736712233183486,
+        "interval": [
+          -0.0013736712233183485,
+          0.005373671223318348
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.6105892051989292
+      },
+      {
+        "inventory_threshold": -41,
+        "estimate": -0.004,
+        "se": 0.0039627857345855355,
+        "half_width": 0.007766917318236749,
+        "interval": [
+          -0.01176691731823675,
+          0.0037669173182367493
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.517355097731434
+      },
+      {
+        "inventory_threshold": 0,
+        "estimate": 0.007,
+        "se": 0.004965039336360908,
+        "half_width": 0.00973129828109203,
+        "interval": [
+          -0.002731298281092029,
+          0.01673129828109203
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.44395019277297565
+      },
+      {
+        "inventory_threshold": 41,
+        "estimate": -0.0022222222222222222,
+        "se": 0.0038072153875072295,
+        "half_width": 0.007462005040900874,
+        "interval": [
+          -0.009684227263123096,
+          0.005239782818678651
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.508435752576923
+      },
+      {
+        "inventory_threshold": 82,
+        "estimate": -0.0012222222222222222,
+        "se": 0.0016741011189961798,
+        "half_width": 0.003281177899710715,
+        "interval": [
+          -0.004503400121932937,
+          0.0020589556774884927
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.5994266524454563
+      },
+      {
+        "inventory_threshold": 123,
+        "estimate": -0.0003333333333333333,
+        "se": 0.00036851758835216116,
+        "half_width": 0.000722281200839793,
+        "interval": [
+          -0.0010556145341731264,
+          0.0003889478675064597
+        ],
+        "family": 1,
+        "status": "normal_MC_approximation",
+        "CRN_variance_ratio": 0.5243861740166867
+      }
+    ]
+  }
+]

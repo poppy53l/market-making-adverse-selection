@@ -1,0 +1,12 @@
+{
+  "original_checkpoint_files_unchanged": 2429,
+  "scientific_python_modules_unchanged": 36,
+  "test_files_unchanged": 13,
+  "original_figure_exports_unchanged": 30,
+  "report_pages": 12,
+  "main_text_pages": 10,
+  "pdf_sha256": "d400bc6ff386ff3a1ad747a209b0fa305a85eb57b367e6b9ca9fc618bb1af363",
+  "source_snapshot": "7ff909d864fc714ae30738bd96c632a84a9c31b28667855d5fce6b7f31f9c1ab",
+  "full_primary_simulation_rerun": false,
+  "publication_changes": "New presentation and wrappers; unchanged computational source"
+}

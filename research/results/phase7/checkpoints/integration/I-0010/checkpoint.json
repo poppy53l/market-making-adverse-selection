@@ -1,0 +1,43 @@
+{
+  "identity": "befbdc60105ddaf7ddc75182984fc25014502af6a2a0d231944b2595d527315c",
+  "cell": {
+    "alpha": 0.3,
+    "spread": ".02",
+    "movement": ".10",
+    "cost": ".005",
+    "k_u": 80,
+    "k_i": 20,
+    "model": "smooth",
+    "arm": "B",
+    "name": "smooth_adverse",
+    "id": "I-0010",
+    "experiment": "I",
+    "group": 93,
+    "replications": 3,
+    "horizon": 30,
+    "reference": 100.0,
+    "engine": "event_and_vectorized"
+  },
+  "profile": "integration",
+  "config_checksum": "49784bf0ec5204dd933623653fe96c8d4a44c33969d3cffde2cf6e9e6798e786",
+  "snapshot": "b09ba8e79ae63664947dafa0604fde8d4def29f2ac7e3d7bd05711f99b3280ce",
+  "seed": 650001,
+  "start": "2026-12-26T21:56:15.777994+00:00",
+  "completed": 3,
+  "chunks": [
+    {
+      "start": 0,
+      "stop": 3,
+      "file": "000000-000003.npz",
+      "sha256": "deffe9542b71d4f6efbff3552f56ae7974f66a74939aebc3afd903e9ac210d70"
+    }
+  ],
+  "compute_seconds": 0.045516000129282475,
+  "peak_rss_bytes": 45170688,
+  "status": "complete",
+  "memory_method": "Windows process peak working set",
+  "finish": "2026-12-26T21:56:15.842448+00:00",
+  "output": "integration\\I-0010.npz",
+  "output_sha256": "deffe9542b71d4f6efbff3552f56ae7974f66a74939aebc3afd903e9ac210d70",
+  "arrivals": 90
+}

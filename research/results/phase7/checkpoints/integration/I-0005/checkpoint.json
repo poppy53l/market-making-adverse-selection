@@ -1,0 +1,43 @@
+{
+  "identity": "2a50e4e1a25e485fb5ac778dcee60bc99e68d705a41659d1d2e02f72202aae04",
+  "cell": {
+    "alpha": 0.3,
+    "spread": ".10",
+    "movement": ".10",
+    "cost": ".005",
+    "k_u": 20,
+    "k_i": 20,
+    "model": "reservation",
+    "arm": "C",
+    "name": "reservation_threshold",
+    "id": "I-0005",
+    "experiment": "I",
+    "group": 91,
+    "replications": 3,
+    "horizon": 30,
+    "reference": 100.0,
+    "engine": "event_and_vectorized"
+  },
+  "profile": "integration",
+  "config_checksum": "49784bf0ec5204dd933623653fe96c8d4a44c33969d3cffde2cf6e9e6798e786",
+  "snapshot": "b09ba8e79ae63664947dafa0604fde8d4def29f2ac7e3d7bd05711f99b3280ce",
+  "seed": 650001,
+  "start": "2026-12-26T21:56:15.433897+00:00",
+  "completed": 3,
+  "chunks": [
+    {
+      "start": 0,
+      "stop": 3,
+      "file": "000000-000003.npz",
+      "sha256": "fca4f549ccd27d4a27940a3699c9b3267cc849a13bd2516e84db17916fcbc0c0"
+    }
+  ],
+  "compute_seconds": 0.02680039987899363,
+  "peak_rss_bytes": 45051904,
+  "status": "complete",
+  "memory_method": "Windows process peak working set",
+  "finish": "2026-12-26T21:56:15.491045+00:00",
+  "output": "integration\\I-0005.npz",
+  "output_sha256": "fca4f549ccd27d4a27940a3699c9b3267cc849a13bd2516e84db17916fcbc0c0",
+  "arrivals": 90
+}

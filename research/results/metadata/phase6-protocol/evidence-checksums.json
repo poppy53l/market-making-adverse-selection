@@ -1,0 +1,8 @@
+{
+  "results/metadata/phase6-integration-replications.npz": "10086cc483569b7f40d7bb047b66ea5825464409a44831455100621a25254d2d",
+  "results/metadata/phase6-integration.json": "08e11ca0b8caf63b664c70413055ef63c6116eeaf89143c7eeacc97baa273a1f",
+  "results/metadata/phase6-pilot-replications.npz": "28cd43f76164f431480815f8124ea6cc436f092933341e2ff7572ff865ffea5d",
+  "results/metadata/phase6-pilot.json": "d6ba367e10f547c357dadbf71c3986ea512f4c315382db71f8c604ca9cc3e0c2",
+  "results/metadata/phase6-precision-plan.json": "f2c654bd2e9ae1f2d62987d5bf165400b15a474d08f26daf1c846a6a6b73f9df",
+  "results/metadata/phase6-tests.txt": "5e4a2fb8fa3b664732003fc29ac2ba77d9ac3bee1f08f58cc21b6768e09e5d7f"
+}

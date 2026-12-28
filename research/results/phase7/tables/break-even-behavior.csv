@@ -1,0 +1,124 @@
+model,alpha,axis,source,classifications,spread,root,classification,feasible,root_has_volume
+mandatory,0.0,spread,analytical,"[{""kind"": ""no_grid_root_or_bracket""}]",,,,,
+mandatory,0.05,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.01}]",,,,,
+mandatory,0.1,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.01, 0.02]}]",,,,,
+mandatory,0.15,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.02}]",,,,,
+mandatory,0.2,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.02, 0.03]}]",,,,,
+mandatory,0.25,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.03}]",,,,,
+mandatory,0.3,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.03, 0.04]}]",,,,,
+mandatory,0.35,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.04}]",,,,,
+mandatory,0.4,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.04, 0.05]}]",,,,,
+mandatory,0.45,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.05}]",,,,,
+mandatory,0.5,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.05, 0.06]}]",,,,,
+mandatory,0.55,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.06}]",,,,,
+mandatory,0.6,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.06, 0.07]}]",,,,,
+mandatory,0.65,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.07}]",,,,,
+mandatory,0.7,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.07, 0.08]}]",,,,,
+mandatory,0.75,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.08}]",,,,,
+mandatory,0.8,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.08, 0.09]}]",,,,,
+mandatory,0.85,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.09}]",,,,,
+mandatory,0.9,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+mandatory,0.95,spread,analytical,"[{""kind"": ""exact_grid_zero"", ""spread"": 0.1}]",,,,,
+mandatory,1.0,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+mandatory,,alpha,analytical,,0.01,0.05,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.02,0.15,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.03,0.25,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.04,0.35,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.05,0.45,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.06,0.55,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.07,0.65,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.08,0.75,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.09,0.85,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.10,0.95,positive_below_root,True,True
+mandatory,,alpha,analytical,,0.11,1.05,positive_below_root,False,
+mandatory,,alpha,analytical,,0.12,1.15,positive_below_root,False,
+mandatory,,alpha,analytical,,0.13,1.25,positive_below_root,False,
+mandatory,,alpha,analytical,,0.14,1.35,positive_below_root,False,
+mandatory,,alpha,analytical,,0.15,1.45,positive_below_root,False,
+mandatory,,alpha,analytical,,0.16,1.55,positive_below_root,False,
+mandatory,,alpha,analytical,,0.17,1.65,positive_below_root,False,
+mandatory,,alpha,analytical,,0.18,1.75,positive_below_root,False,
+mandatory,,alpha,analytical,,0.19,1.85,positive_below_root,False,
+mandatory,,alpha,analytical,,0.20,1.95,positive_below_root,False,
+reservation,0.0,spread,analytical,"[{""kind"": ""no_grid_root_or_bracket""}]",,,,,
+reservation,0.05,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.01, 0.02]}]",,,,,
+reservation,0.1,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.01, 0.02]}]",,,,,
+reservation,0.15,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.02, 0.03]}]",,,,,
+reservation,0.2,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.04, 0.05]}]",,,,,
+reservation,0.25,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.05, 0.06]}]",,,,,
+reservation,0.3,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.06, 0.07]}]",,,,,
+reservation,0.35,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.07, 0.08]}]",,,,,
+reservation,0.4,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.08, 0.09]}]",,,,,
+reservation,0.45,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.08, 0.09]}]",,,,,
+reservation,0.5,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,0.55,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,0.6,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,0.65,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,0.7,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,0.75,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,0.8,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,0.85,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,0.9,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,0.95,spread,analytical,"[{""kind"": ""discontinuity_bracket"", ""bracket"": [0.09, 0.1]}]",,,,,
+reservation,1.0,spread,analytical,"[{""kind"": ""zero_volume_boundary"", ""spread"": 0.1}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.11}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.12}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.13}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.14}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.15}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.16}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.17}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.18}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.19}, {""kind"": ""zero_volume_boundary"", ""spread"": 0.2}]",,,,,
+reservation,,alpha,analytical,,0.01,0.0413109579659044250089832532914873746097397178583486921029079,positive_below_root,True,True
+reservation,,alpha,analytical,,0.02,0.105778988725351470444413197026591575217915064761905930814832,positive_below_root,True,True
+reservation,,alpha,analytical,,0.03,0.154646595077689709472978621441681628724192022351406378712778,positive_below_root,True,True
+reservation,,alpha,analytical,,0.04,0.194812249590694248561081256262011772526468212493883571138993,positive_below_root,True,True
+reservation,,alpha,analytical,,0.05,0.231355924995574133251257672254338551938339558623637835154518,positive_below_root,True,True
+reservation,,alpha,analytical,,0.06,0.269073308535027098310753311045320487773687048263907084345707,positive_below_root,True,True
+reservation,,alpha,analytical,,0.07,0.314112850426748796842300793622668485799158799573128711038918,positive_below_root,True,True
+reservation,,alpha,analytical,,0.08,0.377214606946377630490703152223966817953176357446783761111672,positive_below_root,True,True
+reservation,,alpha,analytical,,0.09,0.483656088704110683185841851958975905102761119816537606343092,positive_below_root,True,True
+reservation,,alpha,analytical,,0.10,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.11,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.12,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.13,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.14,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.15,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.16,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.17,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.18,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.19,1,positive_below_root,True,False
+reservation,,alpha,analytical,,0.20,1,positive_below_root,True,False
+smooth,0.0,spread,analytical,"[{""kind"": ""no_grid_root_or_bracket""}]",,,,,
+smooth,0.05,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.01, 0.02]}, {""kind"": ""sign_change_bracket"", ""bracket"": [0.03, 0.04]}, {""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.1,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.15,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.2,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.25,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.3,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.35,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.4,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.45,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.5,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.55,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.6,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.65,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.7,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.75,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.8,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.85,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.9,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,0.95,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,1.0,spread,analytical,"[{""kind"": ""sign_change_bracket"", ""bracket"": [0.1, 0.11]}]",,,,,
+smooth,,alpha,analytical,,0.01,0.0280739129472569000891521223002125396063630970496120453686415,positive_below_root,True,True
+smooth,,alpha,analytical,,0.02,0.0504693755501763142198932653719459622820610186281294048287779,positive_below_root,True,True
+smooth,,alpha,analytical,,0.03,0.0522222052510368811063766563354148353168807449194524283878205,positive_below_root,True,True
+smooth,,alpha,analytical,,0.04,0.0465731189844516445237315444854257142980667050401715945013686,positive_below_root,True,True
+smooth,,alpha,analytical,,0.05,0.0391404911396265672388716250124707902340347038742546900752156,positive_below_root,True,True
+smooth,,alpha,analytical,,0.06,0.0323164321631315936316570286805920104965428731963980792897318,positive_below_root,True,True
+smooth,,alpha,analytical,,0.07,0.0270943789616593027079232654725387447993416948118225303589297,positive_below_root,True,True
+smooth,,alpha,analytical,,0.08,0.0240943694494365892030563822387808603643262252387713512496515,positive_below_root,True,True
+smooth,,alpha,analytical,,0.09,0.0249552549118714531400452242903746832300591807805720098849425,positive_below_root,True,True
+smooth,,alpha,analytical,,0.10,0.0449779946175159568430717655558485380990353501211951627445979,positive_below_root,True,True
+smooth,,alpha,analytical,,0.11,-0.0294078441030977157716108148353116022607548912248182333227631,positive_above_root,False,
+smooth,,alpha,analytical,,0.12,-0.00575677530258361270792141469480731855157361887944112484164563,positive_above_root,False,
+smooth,,alpha,analytical,,0.13,-0.00205288057980500562395871542010331175797611257928880647013804,positive_above_root,False,
+smooth,,alpha,analytical,,0.14,-0.000868098334352470307835161988528507752740406413208975853239542,positive_above_root,False,
+smooth,,alpha,analytical,,0.15,-0.000397812004628754365180739901247573662891067899012122049501130,positive_above_root,False,
+smooth,,alpha,analytical,,0.16,-0.000190908332781961990269873751275302680794420241316106942942510,positive_above_root,False,
+smooth,,alpha,analytical,,0.17,-0.0000943643281382391185742182263949746057697700093260381626518244,positive_above_root,False,
+smooth,,alpha,analytical,,0.18,-0.0000476011070502743627976389499752939142443396925024077428713211,positive_above_root,False,
+smooth,,alpha,analytical,,0.19,-0.0000243672372287153977050089536099134724039554919045678208755404,positive_above_root,False,
+smooth,,alpha,analytical,,0.20,-0.0000126119633638138456649528424860803306488362012236827825795473,positive_above_root,False,

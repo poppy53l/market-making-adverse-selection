@@ -1,0 +1,141 @@
+{
+  "checks": [
+    {
+      "check": "tests",
+      "command": "python -m pytest -q",
+      "elapsed_seconds": 15.335,
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "check": "demo",
+      "command": "python tools/reproduce.py demo",
+      "elapsed_seconds": 0.689,
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "check": "verify",
+      "command": "python tools/reproduce.py verify",
+      "elapsed_seconds": 19.709,
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "check": "integration",
+      "command": "python tools/reproduce.py integration",
+      "elapsed_seconds": 1.761,
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "check": "claims",
+      "command": "python tools/claims.py",
+      "elapsed_seconds": 0.285,
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "check": "claims-optimized",
+      "command": "python -O tools/claims.py",
+      "elapsed_seconds": 0.497,
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "check": "verify-optimized",
+      "command": "python -O tools/reproduce.py verify",
+      "elapsed_seconds": 23.324,
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "check": "verify-repeated",
+      "command": "python tools/reproduce.py verify",
+      "elapsed_seconds": 20.782,
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "check": "citation",
+      "command": "python -c from cffconvert import Citation; Citation(open('CITATION.cff', encoding='utf-8').read()).validate()",
+      "elapsed_seconds": 0.773,
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "check": "workflow structural YAML validation",
+      "scope": "Parse triggers, permissions and OS matrix; no remote workflow execution",
+      "status": "passed"
+    },
+    {
+      "broken": [],
+      "check": "publication documentation links",
+      "status": "passed"
+    },
+    {
+      "check": "Python AST parsing",
+      "files": 46,
+      "imports": [
+        "PIL",
+        "argparse",
+        "ast",
+        "bisect",
+        "collections",
+        "csv",
+        "dataclasses",
+        "datetime",
+        "decimal",
+        "enum",
+        "fractions",
+        "gc",
+        "hashlib",
+        "importlib",
+        "io",
+        "itertools",
+        "json",
+        "market_making",
+        "math",
+        "matplotlib",
+        "numbers",
+        "numpy",
+        "os",
+        "pathlib",
+        "platform",
+        "psutil",
+        "publication_io",
+        "pymupdf",
+        "re",
+        "shutil",
+        "statistics",
+        "subprocess",
+        "sys",
+        "time",
+        "traceback",
+        "tracemalloc",
+        "typing",
+        "yaml",
+        "zipfile"
+      ],
+      "status": "passed"
+    }
+  ],
+  "claim_entries": 94,
+  "full_experiments_rerun": false,
+  "logs": "scratch/check-publication; current combined test result retained in qa/engineering-tests.txt",
+  "packages": {
+    "cffconvert": "2.0.0",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "psutil": "7.2.2",
+    "pymupdf": "1.28.2",
+    "pytest": "9.2.0"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "publication_regression_tests": 14,
+  "python": "3.12.10",
+  "remote_CI": "pending",
+  "scientific_tests": 183,
+  "stage": "Phase 10 corrected publication engineering",
+  "total_tests": 197
+}

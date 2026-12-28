@@ -1,0 +1,8 @@
+# Publication text is UTF-8/LF. Frozen research bytes must never be normalized.
+* text=auto eol=lf
+research/** -text
+qa/history/** -text
+*.png -text
+*.pdf -text
+*.zip -text
+*.npz -text

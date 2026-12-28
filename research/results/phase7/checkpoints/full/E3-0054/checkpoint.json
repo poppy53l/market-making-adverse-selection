@@ -1,0 +1,85 @@
+{
+  "identity": "1964ee1df60625ca2892b5a2e9d030a3d412ca4299bbb5bee793700377265595",
+  "cell": {
+    "alpha": 0.3,
+    "spread": ".02",
+    "movement": ".10",
+    "cost": ".005",
+    "k_u": 80,
+    "k_i": 20,
+    "model": "smooth",
+    "arm": "A",
+    "name": "smooth_adverse",
+    "id": "E3-0054",
+    "experiment": "E3",
+    "group": 23,
+    "replications": 4000,
+    "horizon": 100,
+    "reference": 100.0,
+    "engine": "vectorized"
+  },
+  "profile": "full",
+  "config_checksum": "9e2b7ec26ef31182a7009149ea0b3909aa3ad62cda76c62bf22fdaef4ee13b9e",
+  "snapshot": "b09ba8e79ae63664947dafa0604fde8d4def29f2ac7e3d7bd05711f99b3280ce",
+  "seed": 620001,
+  "start": "2026-12-26T21:59:19.082680+00:00",
+  "completed": 4000,
+  "chunks": [
+    {
+      "start": 0,
+      "stop": 500,
+      "file": "000000-000500.npz",
+      "sha256": "4333a52ffa10c861c262e3c09d954903143618d2c272d4b26962e3d7d7af5296"
+    },
+    {
+      "start": 500,
+      "stop": 1000,
+      "file": "000500-001000.npz",
+      "sha256": "e1aaf005de5d4f9fd99ec82c945a1d6b1d33dfb21e454c1f566c9c89b68c0529"
+    },
+    {
+      "start": 1000,
+      "stop": 1500,
+      "file": "001000-001500.npz",
+      "sha256": "10ace8c6e810398844bd9d179e14736ca8440dbcaf60bfdae6d920e9938bd088"
+    },
+    {
+      "start": 1500,
+      "stop": 2000,
+      "file": "001500-002000.npz",
+      "sha256": "504c159a620f8637ca426d4c22dd4fc2b04090dc6680ad36ac6e254faeabe6a4"
+    },
+    {
+      "start": 2000,
+      "stop": 2500,
+      "file": "002000-002500.npz",
+      "sha256": "0232f3c927ee46de664d1dd8b19e71e34b4734a20ab47284053e89b1e4677e85"
+    },
+    {
+      "start": 2500,
+      "stop": 3000,
+      "file": "002500-003000.npz",
+      "sha256": "e50162eeea7cfffe8b9affe5527a4645d1a02d7015652597c519341b362bb5a2"
+    },
+    {
+      "start": 3000,
+      "stop": 3500,
+      "file": "003000-003500.npz",
+      "sha256": "39c2ccec4accfcc53b6ce1a1cad5dbfffc91427f74f5c7363f86a132a7ef1bdb"
+    },
+    {
+      "start": 3500,
+      "stop": 4000,
+      "file": "003500-004000.npz",
+      "sha256": "50191b50d4e810abeb0ee541d8c22fc6f2e06aeaf1b26058628450607deb166b"
+    }
+  ],
+  "compute_seconds": 1.7678573001176119,
+  "peak_rss_bytes": 43249664,
+  "status": "complete",
+  "memory_method": "Windows process peak working set",
+  "finish": "2026-12-26T21:59:21.123776+00:00",
+  "output": "full\\E3-0054.npz",
+  "output_sha256": "cda95ccfe1c1fdc65485e46337893eb941ff4be5d2e3495c046fdefcd396f496",
+  "arrivals": 400000
+}

@@ -1,0 +1,851 @@
+{
+  "stage": "enumeration",
+  "timestamp_utc": "2026-12-22T07:54:38.801110+00:00",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "os": "Windows-11-10.0.26300-SP0",
+  "runtime_seconds": 0.33594049990642816,
+  "git_commit": null,
+  "data": {
+    "passed": true,
+    "comparisons": [
+      {
+        "case": "rational_mixed",
+        "horizon": 1,
+        "enumeration": {
+          "arithmetic": "exact rational",
+          "paths": 12,
+          "probability_mass": "1",
+          "moments": {
+            "volume": {
+              "mean": "23/40",
+              "variance": "391/1600"
+            },
+            "markout": {
+              "mean": "27/8",
+              "variance": "312191/64"
+            },
+            "inventory": {
+              "mean": "0",
+              "variance": "23/40"
+            },
+            "wealth": {
+              "mean": "27/8",
+              "variance": "312191/64"
+            }
+          },
+          "fill": "23/40",
+          "informed_volume_mean": "9/40",
+          "beta": "9/23",
+          "per_arrival": "27/8",
+          "per_execution": "135/23"
+        },
+        "theory": {
+          "volume_mean": "0.575",
+          "volume_variance": "0.244375",
+          "informed_volume_mean": "0.225",
+          "uninformed_volume_mean": "0.35",
+          "inventory_mean": "0",
+          "inventory_variance": "0.575",
+          "markout_mean": "3.375",
+          "markout_variance": "4877.984375000",
+          "wealth_mean": "3.375",
+          "wealth_variance": "4877.984375000"
+        }
+      },
+      {
+        "case": "rational_mixed",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "exact rational",
+          "paths": 144,
+          "probability_mass": "1",
+          "moments": {
+            "volume": {
+              "mean": "23/20",
+              "variance": "391/800"
+            },
+            "markout": {
+              "mean": "27/4",
+              "variance": "312191/32"
+            },
+            "inventory": {
+              "mean": "0",
+              "variance": "23/20"
+            },
+            "wealth": {
+              "mean": "27/4",
+              "variance": "496191/32"
+            }
+          },
+          "fill": "23/40",
+          "informed_volume_mean": "9/20",
+          "beta": "9/23",
+          "per_arrival": "27/8",
+          "per_execution": "135/23"
+        },
+        "theory": {
+          "volume_mean": "1.150",
+          "volume_variance": "0.488750",
+          "informed_volume_mean": "0.450",
+          "uninformed_volume_mean": "0.70",
+          "inventory_mean": "0",
+          "inventory_variance": "1.150",
+          "markout_mean": "6.750",
+          "markout_variance": "9755.968750000",
+          "wealth_mean": "6.750",
+          "wealth_variance": "15505.968750000"
+        }
+      },
+      {
+        "case": "rational_mixed",
+        "horizon": 3,
+        "enumeration": {
+          "arithmetic": "exact rational",
+          "paths": 1728,
+          "probability_mass": "1",
+          "moments": {
+            "volume": {
+              "mean": "69/40",
+              "variance": "1173/1600"
+            },
+            "markout": {
+              "mean": "81/8",
+              "variance": "936573/64"
+            },
+            "inventory": {
+              "mean": "0",
+              "variance": "69/40"
+            },
+            "wealth": {
+              "mean": "81/8",
+              "variance": "2040573/64"
+            }
+          },
+          "fill": "23/40",
+          "informed_volume_mean": "27/40",
+          "beta": "9/23",
+          "per_arrival": "27/8",
+          "per_execution": "135/23"
+        },
+        "theory": {
+          "volume_mean": "1.725",
+          "volume_variance": "0.733125",
+          "informed_volume_mean": "0.675",
+          "uninformed_volume_mean": "1.05",
+          "inventory_mean": "0",
+          "inventory_variance": "1.725",
+          "markout_mean": "10.125",
+          "markout_variance": "14633.953125000",
+          "wealth_mean": "10.125",
+          "wealth_variance": "31883.953125000"
+        }
+      },
+      {
+        "case": "mandatory",
+        "horizon": 1,
+        "enumeration": {
+          "arithmetic": "exact rational",
+          "paths": 6,
+          "probability_mass": "1",
+          "moments": {
+            "volume": {
+              "mean": "1",
+              "variance": "0"
+            },
+            "markout": {
+              "mean": "15",
+              "variance": "9100"
+            },
+            "inventory": {
+              "mean": "0",
+              "variance": "1"
+            },
+            "wealth": {
+              "mean": "15",
+              "variance": "9100"
+            }
+          },
+          "fill": "1",
+          "informed_volume_mean": "3/10",
+          "beta": "3/10",
+          "per_arrival": "15",
+          "per_execution": "15"
+        },
+        "theory": {
+          "volume_mean": "1",
+          "volume_variance": "0",
+          "informed_volume_mean": "0.3",
+          "uninformed_volume_mean": "0.7",
+          "inventory_mean": "0",
+          "inventory_variance": "1",
+          "markout_mean": "15.0",
+          "markout_variance": "9100.000",
+          "wealth_mean": "15.0",
+          "wealth_variance": "9100.000"
+        }
+      },
+      {
+        "case": "mandatory",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "exact rational",
+          "paths": 36,
+          "probability_mass": "1",
+          "moments": {
+            "volume": {
+              "mean": "2",
+              "variance": "0"
+            },
+            "markout": {
+              "mean": "30",
+              "variance": "18200"
+            },
+            "inventory": {
+              "mean": "0",
+              "variance": "2"
+            },
+            "wealth": {
+              "mean": "30",
+              "variance": "28200"
+            }
+          },
+          "fill": "1",
+          "informed_volume_mean": "3/5",
+          "beta": "3/10",
+          "per_arrival": "15",
+          "per_execution": "15"
+        },
+        "theory": {
+          "volume_mean": "2",
+          "volume_variance": "0",
+          "informed_volume_mean": "0.6",
+          "uninformed_volume_mean": "1.4",
+          "inventory_mean": "0",
+          "inventory_variance": "2",
+          "markout_mean": "30.0",
+          "markout_variance": "18200.000",
+          "wealth_mean": "30.0",
+          "wealth_variance": "28200.000"
+        }
+      },
+      {
+        "case": "mandatory",
+        "horizon": 3,
+        "enumeration": {
+          "arithmetic": "exact rational",
+          "paths": 216,
+          "probability_mass": "1",
+          "moments": {
+            "volume": {
+              "mean": "3",
+              "variance": "0"
+            },
+            "markout": {
+              "mean": "45",
+              "variance": "27300"
+            },
+            "inventory": {
+              "mean": "0",
+              "variance": "3"
+            },
+            "wealth": {
+              "mean": "45",
+              "variance": "57300"
+            }
+          },
+          "fill": "1",
+          "informed_volume_mean": "9/10",
+          "beta": "3/10",
+          "per_arrival": "15",
+          "per_execution": "15"
+        },
+        "theory": {
+          "volume_mean": "3",
+          "volume_variance": "0",
+          "informed_volume_mean": "0.9",
+          "uninformed_volume_mean": "2.1",
+          "inventory_mean": "0",
+          "inventory_variance": "3",
+          "markout_mean": "45.0",
+          "markout_variance": "27300.000",
+          "wealth_mean": "45.0",
+          "wealth_variance": "57300.000"
+        }
+      },
+      {
+        "case": "zero_volume",
+        "horizon": 1,
+        "enumeration": {
+          "arithmetic": "exact rational",
+          "paths": 6,
+          "probability_mass": "1",
+          "moments": {
+            "volume": {
+              "mean": "0",
+              "variance": "0"
+            },
+            "markout": {
+              "mean": "0",
+              "variance": "0"
+            },
+            "inventory": {
+              "mean": "0",
+              "variance": "0"
+            },
+            "wealth": {
+              "mean": "0",
+              "variance": "0"
+            }
+          },
+          "fill": "0",
+          "informed_volume_mean": "0",
+          "beta": null,
+          "per_arrival": "0",
+          "per_execution": null
+        },
+        "theory": {
+          "volume_mean": "0",
+          "volume_variance": "0",
+          "informed_volume_mean": "0.0",
+          "uninformed_volume_mean": "0.0",
+          "inventory_mean": "0",
+          "inventory_variance": "0",
+          "markout_mean": "0.0",
+          "markout_variance": "0.000",
+          "wealth_mean": "0.0",
+          "wealth_variance": "0.000"
+        }
+      },
+      {
+        "case": "zero_volume",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "exact rational",
+          "paths": 36,
+          "probability_mass": "1",
+          "moments": {
+            "volume": {
+              "mean": "0",
+              "variance": "0"
+            },
+            "markout": {
+              "mean": "0",
+              "variance": "0"
+            },
+            "inventory": {
+              "mean": "0",
+              "variance": "0"
+            },
+            "wealth": {
+              "mean": "0",
+              "variance": "0"
+            }
+          },
+          "fill": "0",
+          "informed_volume_mean": "0",
+          "beta": null,
+          "per_arrival": "0",
+          "per_execution": null
+        },
+        "theory": {
+          "volume_mean": "0",
+          "volume_variance": "0",
+          "informed_volume_mean": "0.0",
+          "uninformed_volume_mean": "0.0",
+          "inventory_mean": "0",
+          "inventory_variance": "0",
+          "markout_mean": "0.0",
+          "markout_variance": "0.000",
+          "wealth_mean": "0.0",
+          "wealth_variance": "0.000"
+        }
+      },
+      {
+        "case": "zero_volume",
+        "horizon": 3,
+        "enumeration": {
+          "arithmetic": "exact rational",
+          "paths": 216,
+          "probability_mass": "1",
+          "moments": {
+            "volume": {
+              "mean": "0",
+              "variance": "0"
+            },
+            "markout": {
+              "mean": "0",
+              "variance": "0"
+            },
+            "inventory": {
+              "mean": "0",
+              "variance": "0"
+            },
+            "wealth": {
+              "mean": "0",
+              "variance": "0"
+            }
+          },
+          "fill": "0",
+          "informed_volume_mean": "0",
+          "beta": null,
+          "per_arrival": "0",
+          "per_execution": null
+        },
+        "theory": {
+          "volume_mean": "0",
+          "volume_variance": "0",
+          "informed_volume_mean": "0.0",
+          "uninformed_volume_mean": "0.0",
+          "inventory_mean": "0",
+          "inventory_variance": "0",
+          "markout_mean": "0.0",
+          "markout_variance": "0.000",
+          "wealth_mean": "0.0",
+          "wealth_variance": "0.000"
+        }
+      },
+      {
+        "case": "mandatory",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 36,
+          "probability_mass": "1.000000",
+          "moments": {
+            "volume": {
+              "mean": "2.000000",
+              "variance": "0.000000"
+            },
+            "markout": {
+              "mean": "30.000000",
+              "variance": "18200.000000000000000000"
+            },
+            "inventory": {
+              "mean": "0.000000",
+              "variance": "2.000000000000000000"
+            },
+            "wealth": {
+              "mean": "30.000000",
+              "variance": "28200.000000000000000000"
+            }
+          },
+          "fill": "1.000000",
+          "informed_volume_mean": "0.600000",
+          "beta": "0.3",
+          "per_arrival": "15.000000",
+          "per_execution": "15"
+        },
+        "theory": {
+          "volume_mean": "2",
+          "volume_variance": "0",
+          "informed_volume_mean": "0.6",
+          "uninformed_volume_mean": "1.4",
+          "inventory_mean": "0",
+          "inventory_variance": "2",
+          "markout_mean": "30.0",
+          "markout_variance": "18200.000",
+          "wealth_mean": "30.0",
+          "wealth_variance": "28200.000"
+        }
+      },
+      {
+        "case": "reservation_below",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 100,
+          "probability_mass": "1.00000000000000000000000000000000000000000000000000000000000",
+          "moments": {
+            "volume": {
+              "mean": "1.11503121764001925023373327822604521442413558344447496831094",
+              "variance": "0.493383909484127262037373806217383370430175318386405623485613"
+            },
+            "markout": {
+              "mean": "-9.82359520619913373948200247982796535091389874499862642600639",
+              "variance": "7959.99888073360218359409459106097554830762692947730348510767"
+            },
+            "inventory": {
+              "mean": "-4.1E-61",
+              "variance": "1.11503121764001925023373327822604521442413558344447496831096"
+            },
+            "wealth": {
+              "mean": "-9.82359520619913373948200247982796535091389874499862642600646",
+              "variance": "13535.1549689336984347627609821912016204283048466996783266629"
+            }
+          },
+          "fill": "0.55751560882000962511686663911302260721206779172223748415547",
+          "informed_volume_mean": "0.600000000000000000000000000000000000000000000000000000000000",
+          "beta": "0.538101526224448893287084225115637853129125209126416744885694",
+          "per_arrival": "-4.91179760309956686974100123991398267545694937249931321300320",
+          "per_execution": "-8.81015262244488932870842251156378531291252091264167448856818"
+        },
+        "theory": {
+          "volume_mean": "1.11503121764001925023373327822604521442413558344447496831097",
+          "volume_variance": "0.493383909484127262037373806217383370430175318386405623485592",
+          "informed_volume_mean": "0.6",
+          "uninformed_volume_mean": "0.515031217640019250233733278226045214424135583444474968310972",
+          "inventory_mean": "0",
+          "inventory_variance": "1.11503121764001925023373327822604521442413558344447496831097",
+          "markout_mean": "-9.8235952061991337394820024798279653509138987449986264260062",
+          "markout_variance": "7959.99888073360218359409459106097554830762692947730348510766",
+          "wealth_mean": "-9.8235952061991337394820024798279653509138987449986264260062",
+          "wealth_variance": "13535.1549689336984347627609821912016204283048466996783266625"
+        }
+      },
+      {
+        "case": "reservation_equal",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 100,
+          "probability_mass": "0.999999999999999999999999999999999999999999999999999999999984",
+          "moments": {
+            "volume": {
+              "mean": "0.189469396531257768651599292961478164770684164273406234055416",
+              "variance": "0.171520070420298271963755632113701747403010338071000151181208"
+            },
+            "markout": {
+              "mean": "17.9995926704694880219019328313404256532149956059735922352654",
+              "variance": "3442.66260085576959098888750944093991801900994382483870496460"
+            },
+            "inventory": {
+              "mean": "2E-62",
+              "variance": "0.189469396531257768651599292961478164770684164273406234055416"
+            },
+            "wealth": {
+              "mean": "17.9995926704694880219019328313404256532149956059735922352651",
+              "variance": "4390.00958351205843424688397424833074187243076519186987524172"
+            }
+          },
+          "fill": "0.094734698265628884325799646480739082385342082136703117027708",
+          "informed_volume_mean": "0E-63",
+          "beta": "0.000",
+          "per_arrival": "8.9997963352347440109509664156702128266074978029867961176327",
+          "per_execution": "95.0000000000000000000000000000000000000000000000000000000046"
+        },
+        "theory": {
+          "volume_mean": "0.189469396531257768651599292961478164770684164273406234055423",
+          "volume_variance": "0.171520070420298271963755632113701747403010338071000151181215",
+          "informed_volume_mean": "0.0",
+          "uninformed_volume_mean": "0.189469396531257768651599292961478164770684164273406234055423",
+          "inventory_mean": "0",
+          "inventory_variance": "0.189469396531257768651599292961478164770684164273406234055423",
+          "markout_mean": "17.9995926704694880219019328313404256532149956059735922352651",
+          "markout_variance": "3442.66260085576959098888750944093991801900994382483870496468",
+          "wealth_mean": "17.9995926704694880219019328313404256532149956059735922352651",
+          "wealth_variance": "4390.00958351205843424688397424833074187243076519186987524180"
+        }
+      },
+      {
+        "case": "reservation_above",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 100,
+          "probability_mass": "1.00000000000000000000000000000000000000000000000000000000000",
+          "moments": {
+            "volume": {
+              "mean": "0.127005134605177504725241108111568053606492039881163217172246",
+              "variance": "0.118939982497137876460706321880815254139940094430960116987059"
+            },
+            "markout": {
+              "mean": "14.6055904795954130434027274328303261647465845863337699748076",
+              "variance": "2843.03261457642346344525218798946227206562814766107971887628"
+            },
+            "inventory": {
+              "mean": "3.78E-61",
+              "variance": "0.127005134605177504725241108111568053606492039881163217172245"
+            },
+            "wealth": {
+              "mean": "14.6055904795954130434027274328303261647465845863337699748077",
+              "variance": "3478.05828760231098707145772854730254009808834706689580473748"
+            }
+          },
+          "fill": "0.063502567302588752362620554055784026803246019940581608586123",
+          "informed_volume_mean": "0E-63",
+          "beta": "0.000",
+          "per_arrival": "7.3027952397977065217013637164151630823732922931668849874038",
+          "per_execution": "114.999999999999999999999999999999999999999999999999999999995"
+        },
+        "theory": {
+          "volume_mean": "0.127005134605177504725241108111568053606492039881163217172243",
+          "volume_variance": "0.118939982497137876460706321880815254139940094430960116987061",
+          "informed_volume_mean": "0.0",
+          "uninformed_volume_mean": "0.127005134605177504725241108111568053606492039881163217172243",
+          "inventory_mean": "0",
+          "inventory_variance": "0.127005134605177504725241108111568053606492039881163217172243",
+          "markout_mean": "14.6055904795954130434027274328303261647465845863337699748079",
+          "markout_variance": "2843.03261457642346344525218798946227206562814766107971887630",
+          "wealth_mean": "14.6055904795954130434027274328303261647465845863337699748079",
+          "wealth_variance": "3478.05828760231098707145772854730254009808834706689580473752"
+        }
+      },
+      {
+        "case": "reservation_no_volume",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 4,
+          "probability_mass": "1.00",
+          "moments": {
+            "volume": {
+              "mean": "0.00",
+              "variance": "0.00"
+            },
+            "markout": {
+              "mean": "0.00",
+              "variance": "0.00"
+            },
+            "inventory": {
+              "mean": "0.00",
+              "variance": "0.00"
+            },
+            "wealth": {
+              "mean": "0.00",
+              "variance": "0.00"
+            }
+          },
+          "fill": "0.00",
+          "informed_volume_mean": "0.00",
+          "beta": null,
+          "per_arrival": "0.00",
+          "per_execution": null
+        },
+        "theory": {
+          "volume_mean": "0E-60",
+          "volume_variance": "0E-119",
+          "informed_volume_mean": "0",
+          "uninformed_volume_mean": "0E-60",
+          "inventory_mean": "0",
+          "inventory_variance": "0E-60",
+          "markout_mean": "0E-60",
+          "markout_variance": "0E-116",
+          "wealth_mean": "0E-60",
+          "wealth_variance": "0E-116"
+        }
+      },
+      {
+        "case": "smooth_uninformed_more_sensitive",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 144,
+          "probability_mass": "1.00000000000000000000000000000000000000000000000000000000000",
+          "moments": {
+            "volume": {
+              "mean": "0.684847152813901152325910729789385311168924360122904719728771",
+              "variance": "0.450339341455247713814775047808160550506402397161120186113757"
+            },
+            "markout": {
+              "mean": "-29.9464954699298407597773145620287846486849901108051611974021",
+              "variance": "5347.58975919272430411196277693032353148312339705395043148164"
+            },
+            "inventory": {
+              "mean": "5.8E-61",
+              "variance": "0.684847152813901152325910729789385311168924360122904719728786"
+            },
+            "wealth": {
+              "mean": "-29.9464954699298407597773145620287846486849901108051611974016",
+              "variance": "8771.82552326223006574151642587725008732774519766847403012542"
+            }
+          },
+          "fill": "0.342423576406950576162955364894692655584462180061452359864386",
+          "informed_volume_mean": "0.402192027621383580446659755088695643162188555126487319933346",
+          "beta": "0.587272687005934520938178257406357526707483845512996416223228",
+          "per_arrival": "-14.9732477349649203798886572810143923243424950554025805987010",
+          "per_execution": "-43.7272687005934520938178257406357526707483845512996416223215"
+        },
+        "theory": {
+          "volume_mean": "0.684847152813901152325910729789385311168924360122904719728776",
+          "volume_variance": "0.450339341455247713814775047808160550506402397161120186113750",
+          "informed_volume_mean": "0.402192027621383580446659755088695643162188555126487319933346",
+          "uninformed_volume_mean": "0.282655125192517571879250974700689668006735804996417399795430",
+          "inventory_mean": "0",
+          "inventory_variance": "0.684847152813901152325910729789385311168924360122904719728776",
+          "markout_mean": "-29.9464954699298407597773145620287846486849901108051611974030",
+          "markout_variance": "5347.58975919272430411196277693032353148312339705395043148172",
+          "wealth_mean": "-29.9464954699298407597773145620287846486849901108051611974030",
+          "wealth_variance": "8771.82552326223006574151642587725008732774519766847403012560"
+        }
+      },
+      {
+        "case": "smooth_equal_sensitivity",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 144,
+          "probability_mass": "1.00000000000000000000000000000000000000000000000000000000002",
+          "moments": {
+            "volume": {
+              "mean": "0.735758882342884643191047540322921734891622262063535669015681",
+              "variance": "0.465088315869659259403048550377952928076359170244383906079360"
+            },
+            "markout": {
+              "mean": "11.0363832351432696478657131048438260233743339309530350352351",
+              "variance": "6800.05070039092358640421854077362719633094339808316096691047"
+            },
+            "inventory": {
+              "mean": "-4.1E-61",
+              "variance": "0.735758882342884643191047540322921734891622262063535669015684"
+            },
+            "wealth": {
+              "mean": "11.0363832351432696478657131048438260233743339309530350352351",
+              "variance": "10478.8451121053468023594562423882358707890547084008393119889"
+            }
+          },
+          "fill": "0.367879441171442321595523770161460867445811131031767834507840",
+          "informed_volume_mean": "0.220727664702865392957314262096876520467486678619060700704706",
+          "beta": "0.300000000000000000000000000000000000000000000000000000000002",
+          "per_arrival": "5.51819161757163482393285655242191301168716696547651751761755",
+          "per_execution": "14.9999999999999999999999999999999999999999999999999999999998"
+        },
+        "theory": {
+          "volume_mean": "0.735758882342884643191047540322921734891622262063535669015674",
+          "volume_variance": "0.465088315869659259403048550377952928076359170244383906079356",
+          "informed_volume_mean": "0.220727664702865392957314262096876520467486678619060700704702",
+          "uninformed_volume_mean": "0.515031217640019250233733278226045214424135583444474968310972",
+          "inventory_mean": "0",
+          "inventory_variance": "0.735758882342884643191047540322921734891622262063535669015674",
+          "markout_mean": "11.0363832351432696478657131048438260233743339309530350352352",
+          "markout_variance": "6800.05070039092358640421854077362719633094339808316096691050",
+          "wealth_mean": "11.0363832351432696478657131048438260233743339309530350352352",
+          "wealth_variance": "10478.8451121053468023594562423882358707890547084008393119889"
+        }
+      },
+      {
+        "case": "smooth_informed_more_sensitive",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 144,
+          "probability_mass": "1.00000000000000000000000000000000000000000000000000000000000",
+          "moments": {
+            "volume": {
+              "mean": "0.544903458660737616021338727616082280403155338757528897651549",
+              "variance": "0.396443569030520522002347954535977921385199120695828924097150"
+            },
+            "markout": {
+              "mean": "21.5334315376613561421996978037199960202400147127834074602617",
+              "variance": "6051.76958431533018217379882986114939636596025819359882186697"
+            },
+            "inventory": {
+              "mean": "-1E-62",
+              "variance": "0.544903458660737616021338727616082280403155338757528897651548"
+            },
+            "wealth": {
+              "mean": "21.5334315376613561421996978037199960202400147127834074602619",
+              "variance": "8776.28687761901826228049246794156079838173695198124331012471"
+            }
+          },
+          "fill": "0.272451729330368808010669363808041140201577669378764448825774",
+          "informed_volume_mean": "0.0298722410207183657876054493900370659790197553130539293405764",
+          "beta": "0.0548211624388259279687981830573490775561637251386264218488673",
+          "per_arrival": "10.7667157688306780710998489018599980101200073563917037301308",
+          "per_execution": "39.5178837561174072031201816942650922443836274861373578151126"
+        },
+        "theory": {
+          "volume_mean": "0.544903458660737616021338727616082280403155338757528897651548",
+          "volume_variance": "0.396443569030520522002347954535977921385199120695828924097130",
+          "informed_volume_mean": "0.0298722410207183657876054493900370659790197553130539293405766",
+          "uninformed_volume_mean": "0.515031217640019250233733278226045214424135583444474968310972",
+          "inventory_mean": "0",
+          "inventory_variance": "0.544903458660737616021338727616082280403155338757528897651548",
+          "markout_mean": "21.5334315376613561421996978037199960202400147127834074602620",
+          "markout_variance": "6051.76958431533018217379882986114939636596025819359882186690",
+          "wealth_mean": "21.5334315376613561421996978037199960202400147127834074602620",
+          "wealth_variance": "8776.28687761901826228049246794156079838173695198124331012464"
+        }
+      },
+      {
+        "case": "reservation_zero_movement",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 4,
+          "probability_mass": "1.00",
+          "moments": {
+            "volume": {
+              "mean": "0.00",
+              "variance": "0.00"
+            },
+            "markout": {
+              "mean": "0.00",
+              "variance": "0.00"
+            },
+            "inventory": {
+              "mean": "0.00",
+              "variance": "0.00"
+            },
+            "wealth": {
+              "mean": "0.00",
+              "variance": "0.00"
+            }
+          },
+          "fill": "0.00",
+          "informed_volume_mean": "0.00",
+          "beta": null,
+          "per_arrival": "0.00",
+          "per_execution": null
+        },
+        "theory": {
+          "volume_mean": "0E-60",
+          "volume_variance": "0E-119",
+          "informed_volume_mean": "0",
+          "uninformed_volume_mean": "0E-60",
+          "inventory_mean": "0",
+          "inventory_variance": "0E-60",
+          "markout_mean": "0E-60",
+          "markout_variance": "0E-116",
+          "wealth_mean": "0E-60",
+          "wealth_variance": "0E-116"
+        }
+      },
+      {
+        "case": "smooth_sparse",
+        "horizon": 2,
+        "enumeration": {
+          "arithmetic": "60-digit numerical",
+          "paths": 144,
+          "probability_mass": "1.00000000000000000000000000000000000000000000000000000000001",
+          "moments": {
+            "volume": {
+              "mean": "0.0000907998595249697030711830311211012204758361777331299385181447",
+              "variance": "0.0000907957372177248259555270992403409088338834261185787403107585"
+            },
+            "markout": {
+              "mean": "0.00136199789287454554606774546681651830713754266599694907777211",
+              "variance": "0.846707762551212383787759180531097810817732988248162657085011"
+            },
+            "inventory": {
+              "mean": "-4.550E-66",
+              "variance": "0.0000907998595249697030711830311211012204758361777331299385181447"
+            },
+            "wealth": {
+              "mean": "0.00136199789287454554606774546681651830713754266599694907777213",
+              "variance": "1.30070706017606089914367433613660391319691387691381234967573"
+            }
+          },
+          "fill": "0.0000453999297624848515355915155605506102379180888665649692590724",
+          "informed_volume_mean": "0.0000272399578574909109213549093363303661427508533199389815554425",
+          "beta": "0.299999999999999999999999999999999999999999999999999999999990",
+          "per_arrival": "0.000680998946437272773033872733408259153568771332998474538886055",
+          "per_execution": "14.9999999999999999999999999999999999999999999999999999999993"
+        },
+        "theory": {
+          "volume_mean": "0.0000907998595249697030711830311211012204758361777331299385181426",
+          "volume_variance": "0.0000907957372177248259555270992403409088338834261185787403107567",
+          "informed_volume_mean": "0.0000272399578574909109213549093363303661427508533199389815554428",
+          "uninformed_volume_mean": "0.0000635599016674787921498281217847708543330853244131909569626998",
+          "inventory_mean": "0",
+          "inventory_variance": "0.0000907998595249697030711830311211012204758361777331299385181426",
+          "markout_mean": "0.00136199789287454554606774546681651830713754266599694907777215",
+          "markout_variance": "0.846707762551212383787759180531097810817732988248162657085018",
+          "wealth_mean": "0.00136199789287454554606774546681651830713754266599694907777215",
+          "wealth_variance": "1.30070706017606089914367433613660391319691387691381234967573"
+        }
+      }
+    ],
+    "note": "enumeration monetary units are 0.001 currency; variances are squared units"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "observed_utc": "2026-12-26T23:21:47.630875+00:00",
+  "pid": 26268,
+  "process_create_time": 1798322180.3584397,
+  "cpu_times": {
+    "user": 0.296875,
+    "system": 0.390625,
+    "children_user": 0.0,
+    "children_system": 0.0
+  },
+  "memory": {
+    "rss": 66101248,
+    "vms": 54112256,
+    "num_page_faults": 21515,
+    "peak_wset": 66895872,
+    "wset": 66101248,
+    "peak_paged_pool": 462000,
+    "paged_pool": 455768,
+    "peak_nonpaged_pool": 39224,
+    "nonpaged_pool": 27184,
+    "pagefile": 54112256,
+    "peak_pagefile": 55181312,
+    "private": 54112256
+  },
+  "status": "running",
+  "cell": {
+    "identity": "1cbc5415645201d375e8e4583684bf8c89a213b24f3432c2b9f137d162bed07c",
+    "cell": {
+      "alpha": 0.3,
+      "spread": ".05",
+      "movement": ".10",
+      "cost": ".005",
+      "k_u": 20,
+      "k_i": 20,
+      "model": "reservation",
+      "arm": "C",
+      "id": "E6-0098",
+      "experiment": "E6",
+      "group": 40,
+      "replications": 9000,
+      "horizon": 3000,
+      "reference": 301.0,
+      "engine": "vectorized"
+    },
+    "profile": "full",
+    "config_checksum": "9e2b7ec26ef31182a7009149ea0b3909aa3ad62cda76c62bf22fdaef4ee13b9e",
+    "snapshot": "b09ba8e79ae63664947dafa0604fde8d4def29f2ac7e3d7bd05711f99b3280ce",
+    "seed": 620001,
+    "start": "2026-12-26T22:06:32.721803+00:00",
+    "completed": 9000,
+    "chunks": [
+      {
+        "start": 0,
+        "stop": 500,
+        "file": "000000-000500.npz",
+        "sha256": "5a2582892814e851d13ab72d6bddd036d695d6bc510e9b6849bc9823b99c9919"
+      },
+      {
+        "start": 500,
+        "stop": 1000,
+        "file": "000500-001000.npz",
+        "sha256": "015fecfb2430b12980ee781926796c61fbb02911cdb17478bbb1ac7c54c551c9"
+      },
+      {
+        "start": 1000,
+        "stop": 1500,
+        "file": "001000-001500.npz",
+        "sha256": "654c639aab7fe452d89f093173a86dd356bcfc40c9f70f1aeb8d373fa9edc51b"
+      },
+      {
+        "start": 1500,
+        "stop": 2000,
+        "file": "001500-002000.npz",
+        "sha256": "9682ecdad9e244e67cebc3e0f35713165e6f6381f7a95a59dd303dacafd0afaf"
+      },
+      {
+        "start": 2000,
+        "stop": 2500,
+        "file": "002000-002500.npz",
+        "sha256": "a926b35e479cee5f772778a938fd76b394b849cadf5990cf2861cb0623526f05"
+      },
+      {
+        "start": 2500,
+        "stop": 3000,
+        "file": "002500-003000.npz",
+        "sha256": "ae7a6eccafb81eda9d500b236090c5f394bd58196e7fe3574ebeda43d7ff6798"
+      },
+      {
+        "start": 3000,
+        "stop": 3500,
+        "file": "003000-003500.npz",
+        "sha256": "8c431fc91f1855ad2eeda533b13edddcc8aedf61906ba851d6764203635872cc"
+      },
+      {
+        "start": 3500,
+        "stop": 4000,
+        "file": "003500-004000.npz",
+        "sha256": "d8c465e3c1c00702753f54979009c8ce6db5462aa18ec4941abd1edcfbe7588f"
+      },
+      {
+        "start": 4000,
+        "stop": 4500,
+        "file": "004000-004500.npz",
+        "sha256": "bcd30765dda6e065a104493de487f30d9454e215855889ea47ebc5ba38358d69"
+      },
+      {
+        "start": 4500,
+        "stop": 5000,
+        "file": "004500-005000.npz",
+        "sha256": "52d78b1685f4423c0117148257e4eecc4d0a0a4de648332e6d7c3566feae845a"
+      },
+      {
+        "start": 5000,
+        "stop": 5500,
+        "file": "005000-005500.npz",
+        "sha256": "ce9fadd161164c0ddb1c25d3dd93a1e4348d3fa28aa95358f2a1ab6a36180e37"
+      },
+      {
+        "start": 5500,
+        "stop": 6000,
+        "file": "005500-006000.npz",
+        "sha256": "7889b3ca3b2864c0aefcfe74cacc6ed3d94d55fa8485a868e4f139ec4e21482e"
+      },
+      {
+        "start": 6000,
+        "stop": 6500,
+        "file": "006000-006500.npz",
+        "sha256": "6d1ec4c48c14c5bdb2a419709099038e62975e9b032b5bd0baaa8f18a3da7777"
+      },
+      {
+        "start": 6500,
+        "stop": 7000,
+        "file": "006500-007000.npz",
+        "sha256": "8eab08f2eb79676060aca5956852ac7a4426ffdabae6df63431eae1f955d64bc"
+      },
+      {
+        "start": 7000,
+        "stop": 7500,
+        "file": "007000-007500.npz",
+        "sha256": "08b6b6ea00494272bb12d0b92c8040499f5255c9e3864d12fe816a47aec4ba4f"
+      },
+      {
+        "start": 7500,
+        "stop": 8000,
+        "file": "007500-008000.npz",
+        "sha256": "cee347ad41db93c2eee2282612c8e2b5bd1b67d7912d4b3b419944c390202699"
+      },
+      {
+        "start": 8000,
+        "stop": 8500,
+        "file": "008000-008500.npz",
+        "sha256": "b887beed8aa7ca65c7dc08989f900bff384b70ef07e2869fc1a10a29cc32c165"
+      },
+      {
+        "start": 8500,
+        "stop": 9000,
+        "file": "008500-009000.npz",
+        "sha256": "5b6e38a4980718da6d82fc9a728abc4b7d616f1e4713d70ae9ce15458da0a37e"
+      }
+    ],
+    "compute_seconds": 4428.161198799964,
+    "peak_rss_bytes": 46833664,
+    "status": "complete",
+    "memory_method": "Windows process peak working set",
+    "finish": "2026-12-26T23:20:21.734241+00:00",
+    "output": "full\\E6-0098.npz",
+    "output_sha256": "d38d129afd5f437f1842861196257fdb5f483e58579e53ce7cf3bb89b59adcc5",
+    "arrivals": 27000000
+  },
+  "chunk_modification_times": {
+    "000000-000500.npz": 1798327110.8247564,
+    "000500-001000.npz": 1798327128.4582226,
+    "001000-001500.npz": 1798327141.291418,
+    "001500-002000.npz": 1798327154.2489004,
+    "002000-002500.npz": 1798327167.4204972,
+    "002500-003000.npz": 1798327172.2119057,
+    "003000-003500.npz": 1798327176.0557153,
+    "003500-004000.npz": 1798327181.7045717,
+    "004000-004500.npz": 1798327185.679807,
+    "004500-005000.npz": 1798327189.5505464,
+    "005000-005500.npz": 1798327193.6157947,
+    "005500-006000.npz": 1798327197.5345235,
+    "006000-006500.npz": 1798327201.5536582,
+    "006500-007000.npz": 1798327205.5472894,
+    "007000-007500.npz": 1798327209.6681259,
+    "007500-008000.npz": 1798327213.6232202,
+    "008000-008500.npz": 1798327217.6215463,
+    "008500-009000.npz": 1798327221.6383302
+  },
+  "wrapper_name": "powershell.exe",
+  "descendants": [
+    {
+      "pid": 19632,
+      "name": "conhost.exe",
+      "cmdline": [
+        "<local command line redacted; CPU and memory measurements unchanged>"
+      ],
+      "cpu_times": {
+        "user": 0.015625,
+        "system": 0.015625,
+        "children_user": 0.0,
+        "children_system": 0.0
+      },
+      "memory": {
+        "rss": 8753152,
+        "vms": 1241088,
+        "num_page_faults": 2253,
+        "peak_wset": 8777728,
+        "wset": 8753152,
+        "peak_paged_pool": 116816,
+        "paged_pool": 116544,
+        "peak_nonpaged_pool": 9344,
+        "nonpaged_pool": 8704,
+        "pagefile": 1241088,
+        "peak_pagefile": 1290240,
+        "private": 1241088
+      },
+      "create_time": 1798322180.3682256
+    },
+    {
+      "pid": 38528,
+      "name": "python.exe",
+      "cmdline": [
+        "<local command line redacted; CPU and memory measurements unchanged>"
+      ],
+      "cpu_times": {
+        "user": 0.015625,
+        "system": 0.015625,
+        "children_user": 0.0,
+        "children_system": 0.0
+      },
+      "memory": {
+        "rss": 4972544,
+        "vms": 782336,
+        "num_page_faults": 1281,
+        "peak_wset": 4993024,
+        "wset": 4972544,
+        "peak_paged_pool": 37368,
+        "paged_pool": 37096,
+        "peak_nonpaged_pool": 13576,
+        "nonpaged_pool": 5312,
+        "pagefile": 782336,
+        "peak_pagefile": 835584,
+        "private": 782336
+      },
+      "create_time": 1798322180.9399357
+    },
+    {
+      "pid": 16640,
+      "name": "python.exe",
+      "cmdline": [
+        "<local command line redacted; CPU and memory measurements unchanged>"
+      ],
+      "cpu_times": {
+        "user": 712.640625,
+        "system": 13.265625,
+        "children_user": 0.0,
+        "children_system": 0.0
+      },
+      "memory": {
+        "rss": 44466176,
+        "vms": 602308608,
+        "num_page_faults": 58823,
+        "peak_wset": 46833664,
+        "wset": 44466176,
+        "peak_paged_pool": 228160,
+        "paged_pool": 227888,
+        "peak_nonpaged_pool": 22784,
+        "nonpaged_pool": 22160,
+        "pagefile": 602308608,
+        "peak_pagefile": 604741632,
+        "private": 602308608
+      },
+      "create_time": 1798322180.9680057
+    }
+  ],
+  "publication_derivative": {
+    "original_sha256": "606aef8e021816b08dd4de1ac6736a5813f3bf5deb4a540be70ed4f68cda1b66",
+    "change": "Only descendant command lines redacted"
+  }
+}

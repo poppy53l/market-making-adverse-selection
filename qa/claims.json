@@ -1,0 +1,1895 @@
+{
+  "claims": [
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-A",
+      "configuration_identifier": "E3-0045",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "empirical_estimate",
+      "reported_value": 0.014958,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.014958000000000003,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-A-confidence_interval_lower",
+      "configuration_identifier": "E3-0045",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_lower",
+      "reported_value": 0.01466410223856006,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.01466410223856006,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-A-confidence_interval_upper",
+      "configuration_identifier": "E3-0045",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_upper",
+      "reported_value": 0.015251897761439944,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.015251897761439944,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-A-theoretical_value",
+      "configuration_identifier": "E3-0045",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "theoretical_value",
+      "reported_value": 0.015,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.015,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-A-theoretical_fill",
+      "configuration_identifier": "E3-0045",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "theoretical_fill",
+      "reported_value": 1.0,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 1.0,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-A-theoretical_beta",
+      "configuration_identifier": "E3-0045",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "theoretical_beta",
+      "reported_value": 0.3,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.3,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-B",
+      "configuration_identifier": "E3-0046",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "empirical_estimate",
+      "reported_value": 0.00834995,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.00834995,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-B-confidence_interval_lower",
+      "configuration_identifier": "E3-0046",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_lower",
+      "reported_value": 0.008128291246662199,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.008128291246662199,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-B-confidence_interval_upper",
+      "configuration_identifier": "E3-0046",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_upper",
+      "reported_value": 0.008571608753337802,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.008571608753337802,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-B-theoretical_value",
+      "configuration_identifier": "E3-0046",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "theoretical_value",
+      "reported_value": 0.008362734132300145,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.008362734132300145,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-B-theoretical_fill",
+      "configuration_identifier": "E3-0046",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "theoretical_fill",
+      "reported_value": 0.5575156088200096,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.5575156088200096,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-B-theoretical_beta",
+      "configuration_identifier": "E3-0046",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "theoretical_beta",
+      "reported_value": 0.3,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.3,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-C",
+      "configuration_identifier": "E3-0047",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "empirical_estimate",
+      "reported_value": -0.004840425,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": -0.004840425,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-C-confidence_interval_lower",
+      "configuration_identifier": "E3-0047",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_lower",
+      "reported_value": -0.005037949419792788,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": -0.005037949419792788,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-C-confidence_interval_upper",
+      "configuration_identifier": "E3-0047",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_upper",
+      "reported_value": -0.004642900580207211,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": -0.004642900580207211,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-C-theoretical_value",
+      "configuration_identifier": "E3-0047",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "theoretical_value",
+      "reported_value": -0.004911797603099567,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": -0.004911797603099567,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-C-theoretical_fill",
+      "configuration_identifier": "E3-0047",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "theoretical_fill",
+      "reported_value": 0.5575156088200096,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.5575156088200096,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-C-theoretical_beta",
+      "configuration_identifier": "E3-0047",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "theoretical_beta",
+      "reported_value": 0.5381015262244488,
+      "rounding_policy": "Intervals: 9 decimal places; probabilities: 6",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.5381015262244488,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-volume",
+      "configuration_identifier": {
+        "effect": "volume",
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "empirical_estimate",
+      "reported_value": -0.00660805,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": -0.006608050000000001,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-volume-confidence_interval_lower",
+      "configuration_identifier": {
+        "effect": "volume",
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_lower",
+      "reported_value": -0.006916255283847121,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": -0.006916255283847121,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-volume-confidence_interval_upper",
+      "configuration_identifier": {
+        "effect": "volume",
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_upper",
+      "reported_value": -0.006299844716152881,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": -0.006299844716152881,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-selection",
+      "configuration_identifier": {
+        "effect": "selection",
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "empirical_estimate",
+      "reported_value": -0.013190375,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": -0.013190375,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-selection-confidence_interval_lower",
+      "configuration_identifier": {
+        "effect": "selection",
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_lower",
+      "reported_value": -0.013392896868887047,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": -0.013392896868887047,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-selection-confidence_interval_upper",
+      "configuration_identifier": {
+        "effect": "selection",
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_upper",
+      "reported_value": -0.012987853131112954,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": -0.012987853131112954,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-total",
+      "configuration_identifier": {
+        "effect": "total",
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "empirical_estimate",
+      "reported_value": -0.019798425,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": -0.019798425,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-total-confidence_interval_lower",
+      "configuration_identifier": {
+        "effect": "total",
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_lower",
+      "reported_value": -0.020128627670296228,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": -0.020128627670296228,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E3-total-confidence_interval_upper",
+      "configuration_identifier": {
+        "effect": "total",
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "confidence_interval_upper",
+      "reported_value": -0.019468222329703775,
+      "rounding_policy": "9 decimal places",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": -0.019468222329703775,
+      "verified": true
+    },
+    {
+      "calculation_method": "Ratio of paired mean effects; descriptive, no independent ratio interval",
+      "claim_identifier": "E3-selection-percent",
+      "configuration_identifier": {
+        "group": 20
+      },
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "selection/total * 100",
+      "reported_value": 66.62335514062356,
+      "rounding_policy": "2 decimals: 66.62",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/controlled-attribution.json",
+      "unrounded_value": 66.62335514062356,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E1-root",
+      "configuration_identifier": "E1-group1-sNone",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E1",
+      "relevant_metric": "observed[0].root",
+      "reported_value": 0.4502429149797571,
+      "rounding_policy": "9 decimals; percentages to 4 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/break-even-bootstrap.json",
+      "unrounded_value": 0.4502429149797571,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E1-root-CI",
+      "configuration_identifier": "E1-group1-sNone",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E1",
+      "relevant_metric": "root_percentile_interval",
+      "reported_value": [
+        0.44643317715773434,
+        0.45396412723496393
+      ],
+      "rounding_policy": "9 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/break-even-bootstrap.json",
+      "unrounded_value": [
+        0.44643317715773434,
+        0.45396412723496393
+      ],
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E2-conditional.beta",
+      "configuration_identifier": "E2-0022",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E2",
+      "relevant_metric": "conditional.beta",
+      "reported_value": 0.5396889318442154,
+      "rounding_policy": "6 decimals; percentage to 4 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.5396889318442154,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E2-theoretical_beta",
+      "configuration_identifier": "E2-0022",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E2",
+      "relevant_metric": "theoretical_beta",
+      "reported_value": 0.5381015262244488,
+      "rounding_policy": "6 decimals; percentage to 4 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.5381015262244488,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "baseline-half_spread",
+      "configuration_identifier": "E2-0022",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "baseline",
+      "relevant_metric": "half_spread",
+      "reported_value": 0.05,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.05,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "baseline-movement_magnitude",
+      "configuration_identifier": "E2-0022",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "baseline",
+      "relevant_metric": "movement_magnitude",
+      "reported_value": 0.1,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.1,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "baseline-transaction_cost",
+      "configuration_identifier": "E2-0022",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "baseline",
+      "relevant_metric": "transaction_cost",
+      "reported_value": 0.005,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.005,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "baseline-informed_fraction",
+      "configuration_identifier": "E2-0022",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "baseline",
+      "relevant_metric": "informed_fraction",
+      "reported_value": 0.3,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.3,
+      "verified": true
+    },
+    {
+      "calculation_method": "Mandatory analytical break-even under central parameters",
+      "claim_identifier": "E1-analytical-root",
+      "configuration_identifier": "E2-0022",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E1",
+      "relevant_metric": "(half_spread-transaction_cost)/movement_magnitude",
+      "reported_value": 0.45,
+      "rounding_policy": "2 decimals; 45 percent",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 0.45,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-mandatory",
+      "configuration_identifier": "mandatory",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "held_out.empirical_estimate",
+      "reported_value": 0.1650885,
+      "rounding_policy": "7\u201310 decimals as saved",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 0.16508849999999997,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-mandatory-selected_spread",
+      "configuration_identifier": "mandatory",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "selected_spread",
+      "reported_value": "0.20",
+      "rounding_policy": "Spreads: 2 decimals; regret: 9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": "0.20",
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-mandatory-regret",
+      "configuration_identifier": "mandatory",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "regret",
+      "reported_value": "0.0000",
+      "rounding_policy": "Spreads: 2 decimals; regret: 9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": "0.0000",
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-mandatory-analytical_g_optimum",
+      "configuration_identifier": "mandatory",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "analytical_g_optimum",
+      "reported_value": {
+        "all_zero_volume": false,
+        "positive_profit": true,
+        "spreads": [
+          "0.20"
+        ],
+        "value": "0.1650"
+      },
+      "rounding_policy": "Spreads: 2 decimals; regret: 9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": {
+        "all_zero_volume": false,
+        "positive_profit": true,
+        "spreads": [
+          "0.20"
+        ],
+        "value": "0.1650"
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-mandatory-confidence_interval_lower",
+      "configuration_identifier": "mandatory",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "held_out.confidence_interval_lower",
+      "reported_value": 0.1647947739965406,
+      "rounding_policy": "9 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 0.1647947739965406,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-mandatory-confidence_interval_upper",
+      "configuration_identifier": "mandatory",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "held_out.confidence_interval_upper",
+      "reported_value": 0.16538222600345934,
+      "rounding_policy": "9 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 0.16538222600345934,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-reservation",
+      "configuration_identifier": "reservation",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "held_out.empirical_estimate",
+      "reported_value": 0.0089661625,
+      "rounding_policy": "7\u201310 decimals as saved",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 0.0089661625,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-reservation-selected_spread",
+      "configuration_identifier": "reservation",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "selected_spread",
+      "reported_value": "0.10",
+      "rounding_policy": "Spreads: 2 decimals; regret: 9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": "0.10",
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-reservation-regret",
+      "configuration_identifier": "reservation",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "regret",
+      "reported_value": "0E-62",
+      "rounding_policy": "Spreads: 2 decimals; regret: 9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": "0E-62",
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-reservation-analytical_g_optimum",
+      "configuration_identifier": "reservation",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "analytical_g_optimum",
+      "reported_value": {
+        "all_zero_volume": false,
+        "positive_profit": true,
+        "spreads": [
+          "0.10"
+        ],
+        "value": "0.00899979633523474401095096641567021282660749780298679611763257"
+      },
+      "rounding_policy": "Spreads: 2 decimals; regret: 9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": {
+        "all_zero_volume": false,
+        "positive_profit": true,
+        "spreads": [
+          "0.10"
+        ],
+        "value": "0.00899979633523474401095096641567021282660749780298679611763257"
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-reservation-confidence_interval_lower",
+      "configuration_identifier": "reservation",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "held_out.confidence_interval_lower",
+      "reported_value": 0.008837920447383605,
+      "rounding_policy": "9 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 0.008837920447383605,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-reservation-confidence_interval_upper",
+      "configuration_identifier": "reservation",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "held_out.confidence_interval_upper",
+      "reported_value": 0.009094404552616394,
+      "rounding_policy": "9 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 0.009094404552616394,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-smooth",
+      "configuration_identifier": "smooth",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "held_out.empirical_estimate",
+      "reported_value": 0.0006612125,
+      "rounding_policy": "7\u201310 decimals as saved",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 0.0006612125,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-smooth-selected_spread",
+      "configuration_identifier": "smooth",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "selected_spread",
+      "reported_value": "0.15",
+      "rounding_policy": "Spreads: 2 decimals; regret: 9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": "0.15",
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-smooth-regret",
+      "configuration_identifier": "smooth",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "regret",
+      "reported_value": "1.268489470825430147178365389E-7",
+      "rounding_policy": "Spreads: 2 decimals; regret: 9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": "1.268489470825430147178365389E-7",
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-smooth-analytical_g_optimum",
+      "configuration_identifier": "smooth",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "analytical_g_optimum",
+      "reported_value": {
+        "all_zero_volume": false,
+        "positive_profit": true,
+        "spreads": [
+          "0.16"
+        ],
+        "value": "0.000672875909467108586526346702094919951103677233233896819808735"
+      },
+      "rounding_policy": "Spreads: 2 decimals; regret: 9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": {
+        "all_zero_volume": false,
+        "positive_profit": true,
+        "spreads": [
+          "0.16"
+        ],
+        "value": "0.000672875909467108586526346702094919951103677233233896819808735"
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-smooth-confidence_interval_lower",
+      "configuration_identifier": "smooth",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "held_out.confidence_interval_lower",
+      "reported_value": 0.00064429515636324,
+      "rounding_policy": "9 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 0.00064429515636324,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-smooth-confidence_interval_upper",
+      "configuration_identifier": "smooth",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "held_out.confidence_interval_upper",
+      "reported_value": 0.0006781298436367599,
+      "rounding_policy": "9 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 0.0006781298436367599,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E4-smooth-regret",
+      "configuration_identifier": "smooth",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "regret",
+      "reported_value": 1.26848947082543e-07,
+      "rounding_policy": "9 significant figures",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/spread-optimization.json",
+      "unrounded_value": 1.26848947082543e-07,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "workload-experiments",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "workload",
+      "relevant_metric": "experiments",
+      "reported_value": 7,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 7,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "workload-partitioned_cells",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "workload",
+      "relevant_metric": "partitioned_cells",
+      "reported_value": 233,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 233,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "workload-arm_replications",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "workload",
+      "relevant_metric": "arm_replications",
+      "reported_value": 748000,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 748000,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "workload-arm_arrivals",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "workload",
+      "relevant_metric": "arm_arrivals",
+      "reported_value": 178480000,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 178480000,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "workload-independent_replication_addresses",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "workload",
+      "relevant_metric": "independent_replication_addresses",
+      "reported_value": 93000,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 93000,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "workload-paired_groups",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "workload",
+      "relevant_metric": "paired_groups",
+      "reported_value": 34,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 34,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "workload-mean_precision_met",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "workload",
+      "relevant_metric": "mean_precision_met",
+      "reported_value": 233,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 233,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "workload-E6_variance_precision_met",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "workload",
+      "relevant_metric": "E6_variance_precision_met",
+      "reported_value": 18,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 18,
+      "verified": true
+    },
+    {
+      "calculation_method": "Count saved cell classifications",
+      "claim_identifier": "precision-h",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "precision",
+      "relevant_metric": "count conditional.h_status",
+      "reported_value": {
+        "adequate": 171,
+        "inconclusive": 2,
+        "low_precision": 60
+      },
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": {
+        "adequate": 171,
+        "inconclusive": 2,
+        "low_precision": 60
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Count",
+      "claim_identifier": "precision-fill",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "precision",
+      "relevant_metric": "count achieved fill_precision_status",
+      "reported_value": 231,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 231,
+      "verified": true
+    },
+    {
+      "calculation_method": "Count",
+      "claim_identifier": "exclusions-mean",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "exclusions",
+      "relevant_metric": "not theory_in_interval",
+      "reported_value": 8,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 8,
+      "verified": true
+    },
+    {
+      "calculation_method": "Count with original 1e-14 boundary tolerance",
+      "claim_identifier": "exclusions-beta",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "exclusions",
+      "relevant_metric": "theory outside beta interval",
+      "reported_value": 9,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 9,
+      "verified": true
+    },
+    {
+      "calculation_method": "54 interval/reference comparisons",
+      "claim_identifier": "E6-exclusions",
+      "configuration_identifier": "all E6",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E6",
+      "relevant_metric": "marginal exclusions",
+      "reported_value": 9,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/inventory-risk.json",
+      "unrounded_value": 9,
+      "verified": true
+    },
+    {
+      "calculation_method": "18 interval/reference comparisons",
+      "claim_identifier": "E6-wealth-exclusions",
+      "configuration_identifier": "all E6",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E6",
+      "relevant_metric": "wealth exclusions",
+      "reported_value": 4,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/inventory-risk.json",
+      "unrounded_value": 4,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E6-wealth-A",
+      "configuration_identifier": "E6-0096",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E6",
+      "relevant_metric": "wealth_variance.estimate",
+      "reported_value": 44176.56076591177,
+      "rounding_policy": "2 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/inventory-risk.json",
+      "unrounded_value": 44176.56076591177,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E6-wealth-B",
+      "configuration_identifier": "E6-0097",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E6",
+      "relevant_metric": "wealth_variance.estimate",
+      "reported_value": 23934.008105308676,
+      "rounding_policy": "2 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/inventory-risk.json",
+      "unrounded_value": 23934.008105308676,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E6-wealth-C",
+      "configuration_identifier": "E6-0098",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E6",
+      "relevant_metric": "wealth_variance.estimate",
+      "reported_value": 23740.3283920506,
+      "rounding_policy": "2 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/inventory-risk.json",
+      "unrounded_value": 23740.3283920506,
+      "verified": true
+    },
+    {
+      "calculation_method": "min",
+      "claim_identifier": "E6-relative-SE-min",
+      "configuration_identifier": "all E6",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E6",
+      "relevant_metric": "wealth_variance.relative_se",
+      "reported_value": 0.022852011699131085,
+      "rounding_policy": "Percent to 3 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/inventory-risk.json",
+      "unrounded_value": 0.022852011699131085,
+      "verified": true
+    },
+    {
+      "calculation_method": "max",
+      "claim_identifier": "E6-relative-SE-max",
+      "configuration_identifier": "all E6",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E6",
+      "relevant_metric": "wealth_variance.relative_se",
+      "reported_value": 0.03132192714577277,
+      "rounding_policy": "Percent to 3 decimals",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/inventory-risk.json",
+      "unrounded_value": 0.03132192714577277,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E5-sparse-E5-0071",
+      "configuration_identifier": "E5-0071",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E5",
+      "relevant_metric": "total_executions",
+      "reported_value": 513,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 513,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E5-sparse-E5-0074",
+      "configuration_identifier": "E5-0074",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E5",
+      "relevant_metric": "total_executions",
+      "reported_value": 587,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": 587,
+      "verified": true
+    },
+    {
+      "calculation_method": "Count analytical grid rows",
+      "claim_identifier": "E5-surface-total",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E5",
+      "relevant_metric": "total",
+      "reported_value": 1260,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/analytical-surfaces.json",
+      "unrounded_value": 1260,
+      "verified": true
+    },
+    {
+      "calculation_method": "Count analytical grid rows",
+      "claim_identifier": "E5-surface-positive",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E5",
+      "relevant_metric": "positive",
+      "reported_value": 800,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/analytical-surfaces.json",
+      "unrounded_value": 800,
+      "verified": true
+    },
+    {
+      "calculation_method": "Count analytical grid rows",
+      "claim_identifier": "E5-surface-negative",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E5",
+      "relevant_metric": "negative",
+      "reported_value": 439,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/analytical-surfaces.json",
+      "unrounded_value": 439,
+      "verified": true
+    },
+    {
+      "calculation_method": "Count analytical grid rows",
+      "claim_identifier": "E5-surface-zero",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E5",
+      "relevant_metric": "zero",
+      "reported_value": 21,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/analytical-surfaces.json",
+      "unrounded_value": 21,
+      "verified": true
+    },
+    {
+      "calculation_method": "Count analytical grid rows",
+      "claim_identifier": "E5-surface-zero-volume",
+      "configuration_identifier": "all",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E5",
+      "relevant_metric": "zero-volume",
+      "reported_value": 11,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/analytical-surfaces.json",
+      "unrounded_value": 11,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "runtime-wall",
+      "configuration_identifier": "retained original run",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "runtime",
+      "relevant_metric": "retained_run_wall_seconds",
+      "reported_value": 5197.904329,
+      "rounding_policy": "2 decimals seconds; 1 decimal minutes",
+      "section": "Results",
+      "source_file": "research/results/phase7/validation/final-audit.json",
+      "unrounded_value": 5197.904329,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "runtime-sections",
+      "configuration_identifier": "retained original run",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "runtime",
+      "relevant_metric": "simulation_compute_seconds",
+      "reported_value": 5140.19120760262,
+      "rounding_policy": "2 decimals; elapsed, not CPU",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 5140.19120760262,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "memory-simulation",
+      "configuration_identifier": "simulation",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "memory",
+      "relevant_metric": "simulation_peak_rss_bytes",
+      "reported_value": 46833664,
+      "rounding_policy": "Divide by 2**20; 1 decimal MiB",
+      "section": "Results",
+      "source_file": "research/results/phase7/metadata/statistical-summary.json",
+      "unrounded_value": 46833664,
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "E6-stream-map",
+      "configuration_identifier": "E6",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E6",
+      "relevant_metric": "seed,group,replications,horizons",
+      "reported_value": {
+        "R": [
+          9000
+        ],
+        "T": [
+          10,
+          30,
+          100,
+          300,
+          1000,
+          3000
+        ],
+        "groups": [
+          40
+        ],
+        "seed": 620001
+      },
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/configs/phase6-full.json",
+      "unrounded_value": {
+        "R": [
+          9000
+        ],
+        "T": [
+          10,
+          30,
+          100,
+          300,
+          1000,
+          3000
+        ],
+        "groups": [
+          40
+        ],
+        "seed": 620001
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Group saved cells by experiment; retain development/evaluation cells",
+      "claim_identifier": "E1-design",
+      "configuration_identifier": "E1",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E1",
+      "relevant_metric": "cells, R, T",
+      "reported_value": {
+        "cells": 21,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000
+        ]
+      },
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": {
+        "cells": 21,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000
+        ]
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Group saved cells by experiment; retain development/evaluation cells",
+      "claim_identifier": "E2-design",
+      "configuration_identifier": "E2",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E2",
+      "relevant_metric": "cells, R, T",
+      "reported_value": {
+        "cells": 24,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000
+        ]
+      },
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": {
+        "cells": 24,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000
+        ]
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Group saved cells by experiment; retain development/evaluation cells",
+      "claim_identifier": "E3-design",
+      "configuration_identifier": "E3",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E3",
+      "relevant_metric": "cells, R, T",
+      "reported_value": {
+        "cells": 18,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          4000
+        ]
+      },
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": {
+        "cells": 18,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          4000
+        ]
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Group saved cells by experiment; retain development/evaluation cells",
+      "claim_identifier": "E4-design",
+      "configuration_identifier": "E4",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E4",
+      "relevant_metric": "cells, R, T",
+      "reported_value": {
+        "cells": 120,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000,
+          4000
+        ]
+      },
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": {
+        "cells": 120,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000,
+          4000
+        ]
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Group saved cells by experiment; retain development/evaluation cells",
+      "claim_identifier": "E5-design",
+      "configuration_identifier": "E5",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E5",
+      "relevant_metric": "cells, R, T",
+      "reported_value": {
+        "cells": 18,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000
+        ]
+      },
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": {
+        "cells": 18,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000
+        ]
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Group saved cells by experiment; retain development/evaluation cells",
+      "claim_identifier": "E6-design",
+      "configuration_identifier": "E6",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E6",
+      "relevant_metric": "cells, R, T",
+      "reported_value": {
+        "cells": 18,
+        "horizons": [
+          10,
+          30,
+          100,
+          300,
+          1000,
+          3000
+        ],
+        "replications": [
+          9000
+        ]
+      },
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": {
+        "cells": 18,
+        "horizons": [
+          10,
+          30,
+          100,
+          300,
+          1000,
+          3000
+        ],
+        "replications": [
+          9000
+        ]
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Group saved cells by experiment; retain development/evaluation cells",
+      "claim_identifier": "E7-design",
+      "configuration_identifier": "E7",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "E7",
+      "relevant_metric": "cells, R, T",
+      "reported_value": {
+        "cells": 14,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000
+        ]
+      },
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "research/results/phase7/tables/all-cells.json",
+      "unrounded_value": {
+        "cells": 14,
+        "horizons": [
+          100
+        ],
+        "replications": [
+          2000
+        ]
+      },
+      "verified": true
+    },
+    {
+      "calculation_method": "Select saved field; no refitting",
+      "claim_identifier": "software-tests",
+      "configuration_identifier": "complete existing suite",
+      "document": [
+        "README.md",
+        "report/main.tex"
+      ],
+      "experiment_identifier": "software",
+      "relevant_metric": "passed count",
+      "reported_value": 183,
+      "rounding_policy": "exact",
+      "section": "Results",
+      "source_file": "qa/tests.txt",
+      "unrounded_value": 183,
+      "verified": true
+    }
+  ],
+  "scope": "Computational checks of listed claims; equations and narrative interpretation additionally reviewed manually.",
+  "source_sha256": {
+    "qa/tests.txt": "55bc654e20a09ffbbe96c130f0f719fd46d374d6f3dca8b6dbd58193b609aa6e",
+    "research/configs/phase6-full.json": "43cbb39485280c917b789563419d45e41620afb0bd2b4e9d14048f3b5e5ebda9",
+    "research/results/phase7/metadata/statistical-summary.json": "235b4f1498ddc5b13dee7bc05b7869882378fae57d2885c37a2843e399272df9",
+    "research/results/phase7/tables/all-cells.json": "07bfe5580d9efbb9905687da20838c88d5dbf41a434c06e97135590e7b06ee1b",
+    "research/results/phase7/tables/analytical-surfaces.json": "03f065710f46a756f51976f08a80c0ad3f8117d496b3753fb0d5801624d1e5d6",
+    "research/results/phase7/tables/break-even-bootstrap.json": "afc60532ddc63a35128bcd31ffdb137889dfc56968c47a564c5a72c03f0e37af",
+    "research/results/phase7/tables/controlled-attribution.json": "d67391f99fad994da578d99d14238f8f248443df5ec347cb0decf5f50d2f1540",
+    "research/results/phase7/tables/inventory-risk.json": "2dcca0a6349bc1d626cd345feccfb5ec2073d9bc5e3456f58fdfc724f501e211",
+    "research/results/phase7/tables/spread-optimization.json": "5b9c5ea0176c96228f6e3304e3ed2be753a1408a31501bcbc7d02eda0939f494",
+    "research/results/phase7/validation/final-audit.json": "a3098336fdd1cea4828f1dd9e0c4a9d6aaa327e11645bf3853efef64fbd49983"
+  },
+  "status": "passed",
+  "variance_exclusion_cells": [
+    [
+      "E6-0085",
+      "inventory_variance"
+    ],
+    [
+      "E6-0087",
+      "markout_variance"
+    ],
+    [
+      "E6-0088",
+      "wealth_variance"
+    ],
+    [
+      "E6-0088",
+      "markout_variance"
+    ],
+    [
+      "E6-0089",
+      "markout_variance"
+    ],
+    [
+      "E6-0092",
+      "markout_variance"
+    ],
+    [
+      "E6-0095",
+      "wealth_variance"
+    ],
+    [
+      "E6-0097",
+      "wealth_variance"
+    ],
+    [
+      "E6-0098",
+      "wealth_variance"
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+# Changelog
+
+## 1.0.0 — stable public release
+
+- Addresses deterministic serialization, frozen-evidence Git tracking,
+  historical QA counts, optimized-Python verification and packaging recursion.
+- Adds publication regression tests and Ubuntu/Windows/macOS Python 3.11–3.13 CI.
+- Preserves all scientific source, configurations, raw arrays and results.
+- Carries forward the approved 2,305-check numerical audit without rerunning it.
+- Retains copyright status; no license grant is added.
+
+## 1.0.0rc1 — unpublished publication candidate
+
+- Presents the completed seven-experiment synthetic microstructure study.
+- Preserves frozen analytical models, configurations, source snapshots,
+  development/evaluation separation and 183 regression tests.
+- Adds a research report, saved-data publication figures, evidence index,
+  reproducibility tooling and proposed CI.
+- Preserves the recorded Windows checkpoint correction, rendering corrections,
+  interval exclusions, sparse estimates and elapsed-runtime overrun.
+- Adaptive market making remains a future extension.
+
+This is the first proposed publication release. Earlier research stages are
+checksum-provenanced artifacts, not invented Git commits or historical releases.

@@ -1,0 +1,12 @@
+{
+  "start": "2026-12-26T21:56:14.959339+00:00",
+  "finish": "2026-12-26T21:56:17.047865+00:00",
+  "status": "complete",
+  "snapshot": "b09ba8e79ae63664947dafa0604fde8d4def29f2ac7e3d7bd05711f99b3280ce",
+  "cells": 24,
+  "arm_arrivals": 2160,
+  "arm_replications": 72,
+  "compute_seconds": 0.9123728000558913,
+  "peak_rss_bytes": 45244416,
+  "includes_previously_completed_cells": true
+}

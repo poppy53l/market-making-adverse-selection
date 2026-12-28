@@ -1,0 +1,1556 @@
+[
+  {
+    "model": "mandatory",
+    "alpha": 0.0,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "no_grid_root_or_bracket"
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.05,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.01
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.1,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.01,
+          0.02
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.15,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.02
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.2,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.02,
+          0.03
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.25,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.03
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.3,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.03,
+          0.04
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.35,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.04
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.4,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.04,
+          0.05
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.45,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.05
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.5,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.05,
+          0.06
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.55,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.06
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.6,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.06,
+          0.07
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.65,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.07
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.7,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.07,
+          0.08
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.75,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.08
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.8,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.08,
+          0.09
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.85,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.09
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.9,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 0.95,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "exact_grid_zero",
+        "spread": 0.1
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "alpha": 1.0,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.01",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.05",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.02",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.15",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.03",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.25",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.04",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.35",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.05",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.45",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.06",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.55",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.07",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.65",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.08",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.75",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.09",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.85",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.10",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.95",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.11",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.05",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.12",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.15",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.13",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.25",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.14",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.35",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.15",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.45",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.16",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.55",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.17",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.65",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.18",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.75",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.19",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.85",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "mandatory",
+    "spread": "0.20",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1.95",
+    "classification": "positive_below_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.0,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "no_grid_root_or_bracket"
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.05,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.01,
+          0.02
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.1,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.01,
+          0.02
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.15,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.02,
+          0.03
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.2,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.04,
+          0.05
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.25,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.05,
+          0.06
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.3,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.06,
+          0.07
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.35,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.07,
+          0.08
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.4,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.08,
+          0.09
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.45,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.08,
+          0.09
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.5,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.55,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.6,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.65,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.7,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.75,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.8,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.85,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.9,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 0.95,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "discontinuity_bracket",
+        "bracket": [
+          0.09,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "alpha": 1.0,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.1
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.11
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.12
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.13
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.14
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.15
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.16
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.17
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.18
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.19
+      },
+      {
+        "kind": "zero_volume_boundary",
+        "spread": 0.2
+      }
+    ]
+  },
+  {
+    "model": "reservation",
+    "spread": "0.01",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0413109579659044250089832532914873746097397178583486921029079",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "reservation",
+    "spread": "0.02",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.105778988725351470444413197026591575217915064761905930814832",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "reservation",
+    "spread": "0.03",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.154646595077689709472978621441681628724192022351406378712778",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "reservation",
+    "spread": "0.04",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.194812249590694248561081256262011772526468212493883571138993",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "reservation",
+    "spread": "0.05",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.231355924995574133251257672254338551938339558623637835154518",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "reservation",
+    "spread": "0.06",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.269073308535027098310753311045320487773687048263907084345707",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "reservation",
+    "spread": "0.07",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.314112850426748796842300793622668485799158799573128711038918",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "reservation",
+    "spread": "0.08",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.377214606946377630490703152223966817953176357446783761111672",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "reservation",
+    "spread": "0.09",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.483656088704110683185841851958975905102761119816537606343092",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "reservation",
+    "spread": "0.10",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.11",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.12",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.13",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.14",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.15",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.16",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.17",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.18",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.19",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "reservation",
+    "spread": "0.20",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "1",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": false
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.0,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "no_grid_root_or_bracket"
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.05,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.01,
+          0.02
+        ]
+      },
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.03,
+          0.04
+        ]
+      },
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.1,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.15,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.2,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.25,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.3,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.35,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.4,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.45,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.5,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.55,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.6,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.65,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.7,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.75,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.8,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.85,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.9,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 0.95,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "alpha": 1.0,
+    "axis": "spread",
+    "source": "analytical",
+    "classifications": [
+      {
+        "kind": "sign_change_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ]
+      }
+    ]
+  },
+  {
+    "model": "smooth",
+    "spread": "0.01",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0280739129472569000891521223002125396063630970496120453686415",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.02",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0504693755501763142198932653719459622820610186281294048287779",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.03",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0522222052510368811063766563354148353168807449194524283878205",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.04",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0465731189844516445237315444854257142980667050401715945013686",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.05",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0391404911396265672388716250124707902340347038742546900752156",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.06",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0323164321631315936316570286805920104965428731963980792897318",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.07",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0270943789616593027079232654725387447993416948118225303589297",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.08",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0240943694494365892030563822387808603643262252387713512496515",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.09",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0249552549118714531400452242903746832300591807805720098849425",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.10",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "0.0449779946175159568430717655558485380990353501211951627445979",
+    "classification": "positive_below_root",
+    "feasible": true,
+    "root_has_volume": true
+  },
+  {
+    "model": "smooth",
+    "spread": "0.11",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.0294078441030977157716108148353116022607548912248182333227631",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "smooth",
+    "spread": "0.12",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.00575677530258361270792141469480731855157361887944112484164563",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "smooth",
+    "spread": "0.13",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.00205288057980500562395871542010331175797611257928880647013804",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "smooth",
+    "spread": "0.14",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.000868098334352470307835161988528507752740406413208975853239542",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "smooth",
+    "spread": "0.15",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.000397812004628754365180739901247573662891067899012122049501130",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "smooth",
+    "spread": "0.16",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.000190908332781961990269873751275302680794420241316106942942510",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "smooth",
+    "spread": "0.17",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.0000943643281382391185742182263949746057697700093260381626518244",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "smooth",
+    "spread": "0.18",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.0000476011070502743627976389499752939142443396925024077428713211",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "smooth",
+    "spread": "0.19",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.0000243672372287153977050089536099134724039554919045678208755404",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  },
+  {
+    "model": "smooth",
+    "spread": "0.20",
+    "axis": "alpha",
+    "source": "analytical",
+    "root": "-0.0000126119633638138456649528424860803306488362012236827825795473",
+    "classification": "positive_above_root",
+    "feasible": false,
+    "root_has_volume": null
+  }
+]

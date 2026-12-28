@@ -1,0 +1,6 @@
+{
+  "paths": 3,
+  "horizon": 30,
+  "mean_markout_accounting_units": 283.3333333333333,
+  "engine_trace_agreement": true
+}

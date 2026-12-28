@@ -1,0 +1,8 @@
+{
+  "file": "phase7-review-package.zip",
+  "bytes": 4877614,
+  "sha256": "b5dbe5c1d4f9ee53565ae4eb444c3a628ed0f93668ecd45a44ea9143b9457bf0",
+  "excludes": "virtual environments, caches, event traces, duplicated raw checkpoints",
+  "source_and_protocol_archives_included": true,
+  "generated": "2026-12-26T23:31:07.607970+00:00"
+}

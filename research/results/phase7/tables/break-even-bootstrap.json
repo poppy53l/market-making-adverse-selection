@@ -1,0 +1,229 @@
+[
+  {
+    "curve": "E1-group1-sNone",
+    "bootstrap_seed": 661002,
+    "draws": 2000,
+    "topology_counts": {
+      "continuous_bracket": 2000
+    },
+    "bracket_counts": {
+      "[0.45, 0.5]": 1114,
+      "[0.4, 0.45]": 886
+    },
+    "observed": [
+      {
+        "kind": "continuous_bracket",
+        "bracket": [
+          0.45,
+          0.5
+        ],
+        "root": 0.4502429149797571
+      }
+    ],
+    "unique_branch_fraction": 1.0,
+    "root_percentile_interval": [
+      0.44643317715773434,
+      0.45396412723496393
+    ],
+    "bracket_endpoint_percentile_envelope": [
+      0.4,
+      0.5
+    ],
+    "zero_volume_grid_points": [],
+    "interpolation": "affine alpha only"
+  },
+  {
+    "curve": "E4-group70-sNone",
+    "bootstrap_seed": 664071,
+    "draws": 2000,
+    "topology_counts": {
+      "continuous_bracket": 2000
+    },
+    "bracket_counts": {
+      "[0.03, 0.04]": 2000
+    },
+    "observed": [
+      {
+        "kind": "continuous_bracket",
+        "bracket": [
+          0.03,
+          0.04
+        ],
+        "root": null
+      }
+    ],
+    "unique_branch_fraction": 1.0,
+    "root_percentile_interval": null,
+    "bracket_endpoint_percentile_envelope": [
+      0.03,
+      0.04
+    ],
+    "zero_volume_grid_points": [],
+    "interpolation": "none; spread brackets"
+  },
+  {
+    "curve": "E4-group71-sNone",
+    "bootstrap_seed": 664072,
+    "draws": 2000,
+    "topology_counts": {
+      "continuous_bracket": 2000
+    },
+    "bracket_counts": {
+      "[0.06, 0.07]": 2000
+    },
+    "observed": [
+      {
+        "kind": "continuous_bracket",
+        "bracket": [
+          0.06,
+          0.07
+        ],
+        "root": null
+      }
+    ],
+    "unique_branch_fraction": 1.0,
+    "root_percentile_interval": null,
+    "bracket_endpoint_percentile_envelope": [
+      0.06,
+      0.07
+    ],
+    "zero_volume_grid_points": [],
+    "interpolation": "none; spread brackets"
+  },
+  {
+    "curve": "E4-group72-sNone",
+    "bootstrap_seed": 664073,
+    "draws": 2000,
+    "topology_counts": {
+      "continuous_bracket": 2000
+    },
+    "bracket_counts": {
+      "[0.1, 0.11]": 2000
+    },
+    "observed": [
+      {
+        "kind": "continuous_bracket",
+        "bracket": [
+          0.1,
+          0.11
+        ],
+        "root": null
+      }
+    ],
+    "unique_branch_fraction": 1.0,
+    "root_percentile_interval": null,
+    "bracket_endpoint_percentile_envelope": [
+      0.1,
+      0.11
+    ],
+    "zero_volume_grid_points": [],
+    "interpolation": "none; spread brackets"
+  },
+  {
+    "curve": "E5-group30-s.03",
+    "bootstrap_seed": 665031,
+    "draws": 2000,
+    "topology_counts": {
+      "continuous_bracket": 2000
+    },
+    "bracket_counts": {
+      "[0.1, 0.5]": 2000
+    },
+    "observed": [
+      {
+        "kind": "continuous_bracket",
+        "bracket": [
+          0.1,
+          0.5
+        ],
+        "root": 0.15189394341713486
+      }
+    ],
+    "unique_branch_fraction": 1.0,
+    "root_percentile_interval": [
+      0.14817145294629414,
+      0.15547426498903555
+    ],
+    "bracket_endpoint_percentile_envelope": [
+      0.1,
+      0.5
+    ],
+    "zero_volume_grid_points": [],
+    "interpolation": "affine alpha only"
+  },
+  {
+    "curve": "E5-group30-s.10",
+    "bootstrap_seed": 765031,
+    "draws": 2000,
+    "topology_counts": {
+      "no_root": 2000
+    },
+    "bracket_counts": {},
+    "observed": [],
+    "unique_branch_fraction": 0.0,
+    "root_percentile_interval": null,
+    "bracket_endpoint_percentile_envelope": null,
+    "zero_volume_grid_points": [],
+    "interpolation": "affine alpha only"
+  },
+  {
+    "curve": "E5-group30-s.18",
+    "bootstrap_seed": 865031,
+    "draws": 2000,
+    "topology_counts": {
+      "no_root": 2000
+    },
+    "bracket_counts": {},
+    "observed": [],
+    "unique_branch_fraction": 0.0,
+    "root_percentile_interval": null,
+    "bracket_endpoint_percentile_envelope": null,
+    "zero_volume_grid_points": [],
+    "interpolation": "affine alpha only"
+  },
+  {
+    "curve": "E5-group31-s.03",
+    "bootstrap_seed": 665032,
+    "draws": 2000,
+    "topology_counts": {
+      "no_root": 2000
+    },
+    "bracket_counts": {},
+    "observed": [],
+    "unique_branch_fraction": 0.0,
+    "root_percentile_interval": null,
+    "bracket_endpoint_percentile_envelope": null,
+    "zero_volume_grid_points": [],
+    "interpolation": "affine alpha only"
+  },
+  {
+    "curve": "E5-group31-s.10",
+    "bootstrap_seed": 765032,
+    "draws": 2000,
+    "topology_counts": {
+      "no_root": 2000
+    },
+    "bracket_counts": {},
+    "observed": [],
+    "unique_branch_fraction": 0.0,
+    "root_percentile_interval": null,
+    "bracket_endpoint_percentile_envelope": null,
+    "zero_volume_grid_points": [],
+    "interpolation": "affine alpha only"
+  },
+  {
+    "curve": "E5-group31-s.18",
+    "bootstrap_seed": 865032,
+    "draws": 2000,
+    "topology_counts": {
+      "no_root": 2000
+    },
+    "bracket_counts": {},
+    "observed": [],
+    "unique_branch_fraction": 0.0,
+    "root_percentile_interval": null,
+    "bracket_endpoint_percentile_envelope": null,
+    "zero_volume_grid_points": [],
+    "interpolation": "affine alpha only"
+  }
+]

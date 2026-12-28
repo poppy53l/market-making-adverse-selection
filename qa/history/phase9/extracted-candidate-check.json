@@ -1,0 +1,46 @@
+{
+  "archive": "market-making-adverse-selection-v1.0.0.zip",
+  "archive_sha256": "e84453aacaa416a6903d9327b50880279410bba4fa9b70bdf89410209bc09a0e",
+  "independent_extraction": true,
+  "fresh_environment": true,
+  "original_directory_required": false,
+  "checks": [
+    {
+      "check": "install",
+      "returncode": 0,
+      "elapsed_seconds": 72.625,
+      "summary": "Fresh editable source install with declared extras"
+    },
+    {
+      "check": "tests",
+      "returncode": 0,
+      "elapsed_seconds": 10.176,
+      "summary": "........................................................................ [ 39%]\n........................................................................ [ 78%]\n.......................................                                  [100%]\n183 passed in 9.53s\n"
+    },
+    {
+      "check": "demo",
+      "returncode": 0,
+      "elapsed_seconds": 0.407,
+      "summary": "{\n  \"paths\": 3,\n  \"horizon\": 30,\n  \"mean_markout_accounting_units\": 283.3333333333333,\n  \"engine_trace_agreement\": true\n}\n"
+    },
+    {
+      "check": "verify",
+      "returncode": 0,
+      "elapsed_seconds": 15.745,
+      "summary": "Verified 233 cells; 748000 arm replications; 178480000 arm-arrivals; 93000 addresses; 34 groups.\n"
+    },
+    {
+      "check": "claims",
+      "returncode": 0,
+      "elapsed_seconds": 0.155,
+      "summary": "Verified 81 evidence-index entries.\n"
+    },
+    {
+      "check": "citation",
+      "returncode": 0,
+      "elapsed_seconds": 0.519,
+      "summary": ""
+    }
+  ],
+  "status": "passed"
+}

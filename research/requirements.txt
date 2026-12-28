@@ -1,0 +1,2 @@
+# Runtime dependencies are declared in pyproject.toml. Install tests with:
+# python -m pip install -e ".[dev]"

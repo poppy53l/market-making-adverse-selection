@@ -1,0 +1,60 @@
+{
+  "identity": "39a863b26fd50a4c42312600f52c4f7bea7b7f87883f0b153c6547a897e786a9",
+  "cell": {
+    "alpha": 0.3,
+    "spread": ".09",
+    "movement": ".10",
+    "cost": ".005",
+    "k_u": 20,
+    "k_i": 20,
+    "model": "reservation",
+    "arm": "C",
+    "id": "E2-0023",
+    "experiment": "E2",
+    "group": 10,
+    "replications": 2000,
+    "horizon": 100,
+    "reference": 100.0,
+    "engine": "vectorized"
+  },
+  "profile": "full",
+  "config_checksum": "9e2b7ec26ef31182a7009149ea0b3909aa3ad62cda76c62bf22fdaef4ee13b9e",
+  "snapshot": "b09ba8e79ae63664947dafa0604fde8d4def29f2ac7e3d7bd05711f99b3280ce",
+  "seed": 620001,
+  "start": "2026-12-26T21:58:35.355982+00:00",
+  "completed": 2000,
+  "chunks": [
+    {
+      "start": 0,
+      "stop": 500,
+      "file": "000000-000500.npz",
+      "sha256": "3dbf43fe843e0b92e39b98f257633ef4ee6874bbb1ba4ff28f059d860ba28912"
+    },
+    {
+      "start": 500,
+      "stop": 1000,
+      "file": "000500-001000.npz",
+      "sha256": "b6aeb91978f1b9be59b12064fcefc5c0dc3fe788a6528b3c322c5c738acab64f"
+    },
+    {
+      "start": 1000,
+      "stop": 1500,
+      "file": "001000-001500.npz",
+      "sha256": "73667d2d450d0ff4121b3d70d92f7bb0f0d58ecfbbd675afdcd3242a92361a7f"
+    },
+    {
+      "start": 1500,
+      "stop": 2000,
+      "file": "001500-002000.npz",
+      "sha256": "bce29f369a9aad75ab57db7879af3925e989c8651eaeec1d3d4b4a1fa74ff449"
+    }
+  ],
+  "compute_seconds": 0.9394063998479396,
+  "peak_rss_bytes": 42311680,
+  "status": "complete",
+  "memory_method": "Windows process peak working set",
+  "finish": "2026-12-26T21:58:36.452204+00:00",
+  "output": "full\\E2-0023.npz",
+  "output_sha256": "2593ebec1cad19ff176ad8a230161b2f480bef4dfc0fef06aa728f280e3dfe4b",
+  "arrivals": 200000
+}

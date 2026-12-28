@@ -1,0 +1,144 @@
+{
+  "identity": "2a80b4e51eb2ea92b31abf76c3d8c6d670d4c3434d93462f785412dcf65296e7",
+  "cell": {
+    "alpha": 0.3,
+    "spread": ".05",
+    "movement": ".10",
+    "cost": ".005",
+    "k_u": 20,
+    "k_i": 20,
+    "model": "reservation",
+    "arm": "B",
+    "id": "E6-0091",
+    "experiment": "E6",
+    "group": 40,
+    "replications": 9000,
+    "horizon": 300,
+    "reference": 100.0,
+    "engine": "vectorized"
+  },
+  "profile": "full",
+  "config_checksum": "9e2b7ec26ef31182a7009149ea0b3909aa3ad62cda76c62bf22fdaef4ee13b9e",
+  "snapshot": "b09ba8e79ae63664947dafa0604fde8d4def29f2ac7e3d7bd05711f99b3280ce",
+  "seed": 620001,
+  "start": "2026-12-26T22:00:40.993770+00:00",
+  "completed": 9000,
+  "chunks": [
+    {
+      "start": 0,
+      "stop": 500,
+      "file": "000000-000500.npz",
+      "sha256": "cbf9164c967a30c7db821f01367fb8dafc4bb944bb5a79d663708a166e6e257c"
+    },
+    {
+      "start": 500,
+      "stop": 1000,
+      "file": "000500-001000.npz",
+      "sha256": "3439ed5a7024b8f15d206dbe8eb8d18199a70def2898f54774a4de5f0cd98c8d"
+    },
+    {
+      "start": 1000,
+      "stop": 1500,
+      "file": "001000-001500.npz",
+      "sha256": "d8f372097619c6f159820d0a1ecd76c9d171591976530a4017afd5cca33bcede"
+    },
+    {
+      "start": 1500,
+      "stop": 2000,
+      "file": "001500-002000.npz",
+      "sha256": "0930eae987eafe88421653c9168f1b21fd0c8d89678da282a4c0f93f9181d6b8"
+    },
+    {
+      "start": 2000,
+      "stop": 2500,
+      "file": "002000-002500.npz",
+      "sha256": "cfb0d7fcc2431372d2a78fe8840f9c1ab25eb99659d7da024190b2387c84611f"
+    },
+    {
+      "start": 2500,
+      "stop": 3000,
+      "file": "002500-003000.npz",
+      "sha256": "8783728ece90ad51eb4a31121ab6c716b8661542662e3845092ee766d9b56b46"
+    },
+    {
+      "start": 3000,
+      "stop": 3500,
+      "file": "003000-003500.npz",
+      "sha256": "8cc03de89f2fc9f635bef2167e98ba3e1960fd7e76a5314e7ddd7a94084a54e1"
+    },
+    {
+      "start": 3500,
+      "stop": 4000,
+      "file": "003500-004000.npz",
+      "sha256": "3b78787a518f0aade8767b5a54bcbd7f2c24d03fcb6453954f515d578a164aa1"
+    },
+    {
+      "start": 4000,
+      "stop": 4500,
+      "file": "004000-004500.npz",
+      "sha256": "7e90e854f1d2afe49ccbfeda7001187b29f58d3da815b7921da26101dc2cf78b"
+    },
+    {
+      "start": 4500,
+      "stop": 5000,
+      "file": "004500-005000.npz",
+      "sha256": "66f7a849f1277a5867b8b734defbd9a8fe8ebc8694028aeb9513e5806036818b"
+    },
+    {
+      "start": 5000,
+      "stop": 5500,
+      "file": "005000-005500.npz",
+      "sha256": "bd62c7f124dc8ba41ce6576a37de96b219adc2b01463dcbca965712a945513c4"
+    },
+    {
+      "start": 5500,
+      "stop": 6000,
+      "file": "005500-006000.npz",
+      "sha256": "87813e2a323119cc393fa51e3b7c7be9f323ae00e9225a0e5ddfaf1c0d33bf69"
+    },
+    {
+      "start": 6000,
+      "stop": 6500,
+      "file": "006000-006500.npz",
+      "sha256": "729460f0334780991d3c4b622816afd506876e330710db03d9c063170701c7f8"
+    },
+    {
+      "start": 6500,
+      "stop": 7000,
+      "file": "006500-007000.npz",
+      "sha256": "b1507aae4a2aee9e57c18343c1d490a3dcb1810e9cbcba6e2e8fbe20edbb0ede"
+    },
+    {
+      "start": 7000,
+      "stop": 7500,
+      "file": "007000-007500.npz",
+      "sha256": "351ecc6110c5df1845ff1b71fbd3e9f2a26938cfc74b5a793297057f5bb49d83"
+    },
+    {
+      "start": 7500,
+      "stop": 8000,
+      "file": "007500-008000.npz",
+      "sha256": "fef1411bf400257815cc2286dd43248ab0581d523d085ff804567da4112ee0d0"
+    },
+    {
+      "start": 8000,
+      "stop": 8500,
+      "file": "008000-008500.npz",
+      "sha256": "8b7b0ff95aa8dcafdf8f44f46564d1dc608e12804b322600fa11d582db36273f"
+    },
+    {
+      "start": 8500,
+      "stop": 9000,
+      "file": "008500-009000.npz",
+      "sha256": "eee7e68c0d27c6752f85ecd3a50af400dde26e4aa170baadf7d0e51c054b5e0d"
+    }
+  ],
+  "compute_seconds": 9.126860400196165,
+  "peak_rss_bytes": 45420544,
+  "status": "complete",
+  "memory_method": "Windows process peak working set",
+  "finish": "2026-12-26T22:00:50.805374+00:00",
+  "output": "full\\E6-0091.npz",
+  "output_sha256": "0813732f1d1907897b1cd37653f061815e82730b88d32b8a1d20a926844b45de",
+  "arrivals": 2700000
+}

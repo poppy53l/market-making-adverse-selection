@@ -1,0 +1,7 @@
+{
+  "files_scanned": 779,
+  "findings": [],
+  "nested_archives_scanned": true,
+  "scope": "Credential signatures and personal machine paths; contextual review separately recorded.",
+  "status": "passed"
+}

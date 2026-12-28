@@ -1,0 +1,1 @@
+Verified 233 cells; 748000 arm replications; 178480000 arm-arrivals; 93000 addresses; 34 groups.

@@ -1,0 +1,2 @@
+# Editable source installation preserves the frozen research-data layout.
+-e .[research,dev]
