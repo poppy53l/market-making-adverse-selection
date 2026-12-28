@@ -6,9 +6,11 @@ import io
 import json
 import re
 import zipfile
+import tomllib
 from publication_io import require, verify_manifest, write_json, write_text
 
 ROOT = Path(__file__).resolve().parents[1]
+VERSION = tomllib.loads((ROOT/"pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
 FROZEN_EGG = {p for p in json.loads((ROOT/"research/results/metadata/phase6-protocol/source-checksums.json").read_text(encoding="utf-8"))["files"] if ".egg-info/" in p}
 FROZEN_ARCHIVES = {
     "research/results/phase7/metadata/"+name for name in
@@ -49,7 +51,7 @@ def scan(name, data, findings):
             for entry in z.infolist():
                 if not entry.is_dir():
                     scan(name+"!"+entry.filename, z.read(entry), findings)
-    elif name.endswith((".md", ".json", ".txt", ".py", ".toml", ".cfg", ".cff", ".tex", ".bib", ".yml", ".yaml", ".svg")):
+    elif name == "LICENSE" or name.endswith((".md", ".json", ".txt", ".py", ".toml", ".cfg", ".cff", ".tex", ".bib", ".yml", ".yaml", ".svg")):
         for pattern in PATTERNS:
             if re.search(pattern, data):
                 findings.append({"file": name, "category": "credential-or-machine-path pattern"})
@@ -89,17 +91,17 @@ def main():
                    "scope": "Credential signatures and personal machine paths; contextual review separately recorded."})
         write_text(qa/"repository-tree.txt", "\n".join(p.relative_to(ROOT).as_posix() for p in files)+"\n")
         write_json(qa/"publication-manifest.json", {
-            "version": "1.0.0", "release_status": "stable release",
+            "version": VERSION, "release_status": "stable release",
             "files": {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in files}})
     manifest = verify_manifest(ROOT)
     require(set(manifest["files"]) == {p.relative_to(ROOT).as_posix() for p in files},
             "Distribution member set changed; review and reseal explicitly")
     files.append(qa/"publication-manifest.json")
     records = []
-    for name, review in (("market-making-adverse-selection-v1.0.0.zip", False), ("phase10-review-package.zip", True)):
+    for name, review in ((f"market-making-adverse-selection-v{VERSION}.zip", False), (f"review-package-v{VERSION}.zip", True)):
         target = output/name
-        selected = [p for p in files if not review or p.relative_to(ROOT).parts[0] in ("report", "docs", "qa", "tools", "tests")
-                    or p.name in ("README.md", "CITATION.cff", "CHANGELOG.md")
+        selected = [p for p in files if not review or p.relative_to(ROOT).parts[0] in ("report", "docs", "qa", "tools", "tests", "third-party")
+                    or p.name in ("README.md", "CITATION.cff", "CHANGELOG.md", "LICENSE", "LICENSE-RESEARCH.md", "THIRD-PARTY-NOTICES.md")
                     or "research/results/phase7/tables/" in p.as_posix()
                     or p.relative_to(ROOT).as_posix() == ".github/workflows/tests.yml"]
         write_archive(target, selected)

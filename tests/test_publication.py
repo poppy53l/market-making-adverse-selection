@@ -81,7 +81,7 @@ def test_repeated_packaging_is_byte_identical(tmp_path, monkeypatch):
     os.utime(tmp_path/"README.md", (1000000000, 1000000000))
     package.main()
     assert first == {p.name: p.read_bytes() for p in out.iterdir()}
-    with zipfile.ZipFile(out/"market-making-adverse-selection-v1.0.0.zip") as archive:
+    with zipfile.ZipFile(out/f"market-making-adverse-selection-v{package.VERSION}.zip") as archive:
         assert not any("custom/" in n for n in archive.namelist())
     verify_manifest(tmp_path)
 

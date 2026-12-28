@@ -230,7 +230,18 @@ Independent undergraduate research, developed with AI assistance; no
 institutional endorsement or peer-review claim.
 
 [Citation metadata](CITATION.cff) · [Licensing status](docs/licensing.md) ·
-[Stable release](https://github.com/poppy53l/market-making-adverse-selection/releases/tag/v1.0.0)
+[Stable release](https://github.com/poppy53l/market-making-adverse-selection/releases/latest)
 
-Stable version **1.0.0**. Copyright remains with the rights holder; no license
-grant is provided. Public availability is not an open-source license.
+Stable version **1.0.1**.
+
+## License
+
+The original software and simulation code are licensed under the
+[MIT License](LICENSE).
+
+The original research report, scientific figures and research exposition are
+licensed under [Creative Commons Attribution 4.0 International](LICENSE-RESEARCH.md).
+Visualization scripts use MIT; original figures use CC BY 4.0. Third-party
+material retains its own terms; see [licensing scope](docs/licensing.md).
+
+Copyright © 2026 Hamza Berrahou El Badmoussi.

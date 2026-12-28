@@ -1,5 +1,10 @@
 # Stable publication engineering
 
+The original v1.0.0 evidence below remains historical. Patch v1.0.1 adds
+authorized licensing and report notices without changing scientific evidence.
+Current checks are in `qa/licensing-checks.json`; final CI and public release
+verification accompany the patch release.
+
 The numerical portion of Phase 10 was approved by the author, who also reports
 independently re-executing all 2,305 checks with identical results. Engineering
 corrections do not change the scientific implementation or results.
@@ -47,7 +52,7 @@ CI runs the same scientific and publication tests on fresh checkouts for
 Ubuntu, Windows and macOS with Python 3.11–3.13:
 https://github.com/poppy53l/market-making-adverse-selection/actions/workflows/tests.yml
 
-The release is attached to the exact final commit:
+The original release is attached to its exact final commit:
 https://github.com/poppy53l/market-making-adverse-selection/releases/tag/v1.0.0
 
 Final run IDs, public-clone checks, commit identifier and asset checksums are

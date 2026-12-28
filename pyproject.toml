@@ -1,14 +1,16 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "market-making-adverse-selection"
-version = "1.0.0"
+version = "1.0.1"
 description = "Analytical and Monte Carlo study of execution selection and inventory risk."
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [{name = "Hamza Berrahou El Badmoussi"}]
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-RESEARCH.md", "THIRD-PARTY-NOTICES.md", "third-party/*.txt"]
 dependencies = ["numpy>=1.26,<3"]
 
 [project.optional-dependencies]

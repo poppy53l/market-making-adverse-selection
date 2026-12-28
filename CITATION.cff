@@ -1,12 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite this independent research project using this metadata."
+message: "Please cite this independent research project using this metadata. MIT applies to the software; original research text and figures use CC BY 4.0 as scoped in LICENSE-RESEARCH.md."
 type: software
 title: "Market Making Under Adverse Selection: Disentangling Execution Volume, Information Asymmetry and Inventory Risk"
 authors:
   - given-names: Hamza
     family-names: Berrahou El Badmoussi
     affiliation: "Telematics Engineering Student, Universidad Politécnica de Cartagena (UPCT), Spain"
-version: 1.0.0
+version: 1.0.1
+license: MIT
 repository-code: "https://github.com/poppy53l/market-making-adverse-selection"
 url: "https://github.com/poppy53l/market-making-adverse-selection"
 keywords:

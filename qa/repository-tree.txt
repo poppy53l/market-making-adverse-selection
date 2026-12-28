@@ -3,7 +3,10 @@
 .gitignore
 CHANGELOG.md
 CITATION.cff
+LICENSE
+LICENSE-RESEARCH.md
 README.md
+THIRD-PARTY-NOTICES.md
 docs/github-preparation.md
 docs/licensing.md
 docs/publication-verification.md
@@ -28,6 +31,7 @@ qa/history/phase9/claims.txt
 qa/history/phase9/extracted-candidate-check.json
 qa/history/phase9/tests.txt
 qa/integration.txt
+qa/licensing-checks.json
 qa/numerical-audit.json
 qa/phase9-baseline.json
 qa/privacy-scan.json
@@ -767,6 +771,10 @@ research/tests/test_risk_metrics.py
 research/tests/test_stochastic_validation.py
 setup.cfg
 tests/test_publication.py
+third-party/AMS-OFL.txt
+third-party/DEJAVU-LICENSE.txt
+third-party/GUST-FONT-LICENSE.txt
+third-party/LPPL-1.3c.txt
 tools/analyze_saved.py
 tools/build_report.py
 tools/check_publication.py

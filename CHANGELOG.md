@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.1 — Software and Research Licensing
+
+- Adds the author-authorized MIT license for original software and
+  CC BY 4.0 for original research text, exposition and scientific figures.
+- Defines licensing boundaries, generated-data status and third-party exclusions;
+  retains notices for embedded DejaVu, Latin Modern and AMS fonts.
+- Updates package SPDX metadata, citation metadata and report licensing notice.
+- Includes license files in software distributions and publication archives.
+- Preserves all scientific methods, configurations, results, uncertainties,
+  frozen evidence and the existing v1.0.0 tag and assets.
+
 ## 1.0.0 — stable public release
 
 - Addresses deterministic serialization, frozen-evidence Git tracking,
