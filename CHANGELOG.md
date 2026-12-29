@@ -8,6 +8,8 @@
   retains notices for embedded DejaVu, Latin Modern and AMS fonts.
 - Updates package SPDX metadata, citation metadata and report licensing notice.
 - Corrects GitHub's rendering of variance notation without changing the formula.
+- Adds GitHub-compatible reading editions of 12 frozen research documents and a
+  documentation index; original sources, scientific text and evidence are preserved.
 - Includes license files in software distributions and publication archives.
 - Preserves all scientific methods, configurations, results, uncertainties,
   frozen evidence and the existing v1.0.0 tag and assets.

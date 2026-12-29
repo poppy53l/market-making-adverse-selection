@@ -3,7 +3,8 @@
 An independent quantitative market microstructure study using analytical models and Monte Carlo simulation.
 
 [Research report](report/market-making-adverse-selection.pdf) ·
-[Mathematical model](research/docs/mathematical-model.md) ·
+[Mathematical model](docs/research/mathematical-model.md) ·
+[Documentation](docs/README.md) ·
 [Methodology](research/docs/statistical-methodology.md) ·
 [Findings](docs/results.md) ·
 [Reproduce](docs/reproducibility.md) ·

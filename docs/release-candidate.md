@@ -9,6 +9,8 @@ Information Asymmetry and Inventory Risk**
   figures and mathematical/scientific exposition, where copyright applies.
 - Updated citation and SPDX package metadata, documentation and report notice.
 - GitHub-compatible rendering of the existing variance formula (notation only).
+- GitHub-compatible reading editions of 12 research documents, with corrected
+  math delimiters and notation; frozen originals and scientific evidence retained.
 - Explicit third-party exclusions and retained embedded-font notices.
 - Versioned publication archives include both licenses and third-party notices.
 
