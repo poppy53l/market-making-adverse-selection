@@ -39,25 +39,25 @@ and 10 limited diagnostic cells. The sparse case has only 10 fills and
 inconclusive conditional estimates. The earlier variance-precision shortfall
 is retained; [uncertainty and corrections are reported explicitly](inventory-risk.md).
 
-For execution probabilities $p_U,p_I$:
+For execution probabilities $`p_U,p_I`$:
 
-$$
+```math
 f=(1-\alpha)p_U+\alpha p_I,\quad
 \beta=\frac{\alpha p_I}{f},\quad
 g=f(s-c-\beta\Delta).
-$$
+```
 
 Here beta is the informed share **among executions**, defined only when
 f>0; g is expected net markout per arrival. At zero volume g=0, while
 conditional profit and composition are undefined.
 
-For mandatory one-unit execution with half-spread $s$, informed arrival
-fraction $\alpha$, fixed price movement $\Delta$, and per-unit cost $c$:
+For mandatory one-unit execution with half-spread $`s`$, informed arrival
+fraction $`\alpha`$, fixed price movement $`\Delta`$, and per-unit cost $`c`$:
 
-$$
+```math
 E[\pi]=s-\alpha\Delta-c,\qquad
 \mathrm{Var}(\pi)=\Delta^2(1-\alpha^2).
-$$
+```
 
 These describe the next-price markout of a new trade, **not the variance
 of a portfolio carrying inventory**. Mandatory execution cannot establish
@@ -65,11 +65,11 @@ a meaningful unconstrained optimal spread.
 
 With zero initial inventory and the stated IID assumptions:
 
-$$
+```math
 \mathrm{Var}(Q_T)=T,\qquad
 \mathrm{Var}(W_T-W_0)=
 \Delta^2\left[T(1-\alpha^2)+\frac{T(T-1)}2\right].
-$$
+```
 
 Expected signed inventory can be zero while exposure grows. Unrestricted
 inventory makes terminal wealth variance grow quadratically with horizon,

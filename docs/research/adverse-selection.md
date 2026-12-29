@@ -8,22 +8,28 @@
 
 The arrival fraction alpha is the prior probability of an informed customer.
 Observing an execution selects a subset of arrivals:
-$$
+
+```math
 \beta=\frac{\alpha p_I}{(1-\alpha)p_U+\alpha p_I}.
-$$
+```
+
 Subtracting alpha and simplifying gives
-$$
+
+```math
 \boxed{\beta-\alpha=\frac{\alpha(1-\alpha)(p_I-p_U)}{f}.}
-$$
+```
+
 For interior alpha and positive f, beta is above/equal/below alpha exactly
 when pI is above/equal/below pU. At alpha=0 or 1 there is no interior
 composition change; if the sole type never executes, beta is undefined.
 
-When both types have positive execution probability and $0<\alpha<1$:
-$$
+When both types have positive execution probability and $`0<\alpha<1`$:
+
+```math
 \frac{\beta}{1-\beta}
 =\frac{\alpha}{1-\alpha}\frac{p_I}{p_U}.
-$$
+```
+
 The likelihood ratio of observing a fill multiplies prior odds. At pU=0
 and alpha*pI>0, posterior beta=1; odds are infinite, not a finite division.
 At pI=0 and (1-alpha)*pU>0, beta=0. If f=0, no posterior exists.
@@ -35,19 +41,25 @@ large with a tiny prior; it is not the same quantity.
 ## Derivative, independently obtained by the quotient rule
 
 At differentiable probabilities with f>0:
-$$
+
+```math
 \beta'=\frac{\alpha p_I'f-\alpha p_If'}{f^2}
 =\boxed{\frac{\alpha(1-\alpha)(p_I'p_U-p_Ip_U')}{f^2}}.
-$$
+```
+
 For interior alpha and strictly positive probabilities:
-$$
+
+```math
 \beta'>0\iff\frac{p_I'}{p_I}>\frac{p_U'}{p_U}.
-$$
+```
+
 Writing the execution semi-elasticity
-$\eta_j=-d\log p_j/ds$ gives
-$$
+$`\eta_j=-d\log p_j/ds`$ gives
+
+```math
 \boxed{\beta'=\beta(1-\beta)(\eta_U-\eta_I).}
-$$
+```
+
 These formulas require differentiability; they must not be evaluated at
 the reservation discontinuity. Semi-elasticities are per currency unit,
 not ordinary elasticities (which would multiply by spread).
@@ -65,26 +77,28 @@ withdraw proportionally faster. This is not universal:
 
 ## Profitability mechanisms
 
-Per execution $h=s-c-\Delta\beta$, so
-$$
+Per execution $`h=s-c-\Delta\beta`$, so
+
+```math
 h'=1-\Delta\beta',\quad
 g'=f'h+fh'= \underbrace{f}_{\text{direct spread}}
 +\underbrace{f'h}_{\text{volume effect}}
 -\underbrace{f\Delta\beta'}_{\text{selection effect}}.
-$$
-Profit per trade decreases exactly when $\Delta\beta'>1$.
+```
+
+Profit per trade decreases exactly when $`\Delta\beta'>1`$.
 Profit per arrival increases exactly when the sum of these three terms is
 positive. If h is negative, reducing volume can improve g by avoiding
 losses. Thus lower volume need not harm an already loss-making strategy.
 
 For smooth exponentials, let d=kU-kI. Then
-$\beta'=d\beta(1-\beta)$. A decline in h requires d>0 and
-$\Delta d\beta(1-\beta)>1$. Since beta(1-beta)<=1/4,
-$\Delta d>4$ is necessary, but not generally sufficient on a constrained
+$`\beta'=d\beta(1-\beta)`$. A decline in h requires d>0 and
+$`\Delta d\beta(1-\beta)>1`$. Since beta(1-beta)<=1/4,
+$`\Delta d>4`$ is necessary, but not generally sufficient on a constrained
 spread domain. It is sufficient somewhere on continuous s>=0 when
 0<alpha<=1/2 because beta can reach 1/2. For alpha>1/2, beta already
 exceeds 1/2 and increases, so the necessary/sufficient condition somewhere
-on s>=0 is the stricter $\Delta d\alpha(1-\alpha)>1$.
+on s>=0 is the stricter $`\Delta d\alpha(1-\alpha)>1`$.
 Finite quote grids may miss the relevant region entirely.
 
 For example, alpha=0.3, Delta=0.1, kU=80, kI=20 gives Delta*d=6.
@@ -95,13 +109,15 @@ These are mathematical examples under the reduced-form model.
 
 ## General break-even analysis
 
-Let $A=p_U(s)(s-c)$, $B=p_I(s)(s-\Delta-c)$.
-Then $g=A+\alpha(B-A)=A-\alpha D$, where
-$D=A-B=A+p_I(\Delta+c-s)$.
+Let $`A=p_U(s)(s-c)`$, $`B=p_I(s)(s-\Delta-c)`$.
+Then $`g=A+\alpha(B-A)=A-\alpha D`$, where
+$`D=A-B=A+p_I(\Delta+c-s)`$.
 For D!=0:
-$$
+
+```math
 \boxed{\alpha^*=\frac{A}{D}.}
-$$
+```
+
 The candidate expression is correct. If D>0, positive g means alpha<root;
 if D<0 the inequality reverses. A root outside [0,1] is algebraic but not a
 feasible participation threshold. With D=0, g is constant in alpha:

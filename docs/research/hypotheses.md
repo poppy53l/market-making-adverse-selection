@@ -11,7 +11,7 @@ The primary estimand is net markout per potential arrival, in currency.
 
 ## H1 — information asymmetry
 
-- Question/prediction: does mandatory markout follow $s-c-\alpha\Delta$?
+- Question/prediction: does mandatory markout follow $`s-c-\alpha\Delta`$?
 - IV: alpha; DV/primary metric: replication mean markout per arrival.
 - Controls: fixed spread, movement, cost, horizon, mandatory fills.
 - Method/evidence: analytical curve plus independent-replication means/CIs,

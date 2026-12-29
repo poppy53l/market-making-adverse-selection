@@ -7,138 +7,161 @@
 ## Assumptions and filtration
 
 Use the Phase 1 IID primitive model, mandatory one-unit execution, constant
-half-spread $s$, cost $c$, movement magnitude $\Delta$, informed
-fraction $\alpha$, zero initial inventory, no inventory limits, and terminal
-marking at the reference price. The filtration $\mathcal F_t$ contains
-all revealed history strictly before arrival $t$. Inventory $Q_t$ is
-$\mathcal F_t$-measurable; the current primitive draw is independent of it.
-Customer sign $X_t$ and movement $D_t=\Delta\epsilon_t$ are not independent.
+half-spread $`s`$, cost $`c`$, movement magnitude $`\Delta`$, informed
+fraction $`\alpha`$, zero initial inventory, no inventory limits, and terminal
+marking at the reference price. The filtration $`\mathcal F_t`$ contains
+all revealed history strictly before arrival $`t`$. Inventory $`Q_t`$ is
+$`\mathcal F_t`$-measurable; the current primitive draw is independent of it.
+Customer sign $`X_t`$ and movement $`D_t=\Delta\epsilon_t`$ are not independent.
 
 ## Inventory distribution
 
-By cash/position conventions, $Q_{t+1}=Q_t-X_t$. Each customer sign is
-marginally symmetric: $P(X_t=1)=\alpha/2+(1-\alpha)/2=1/2$.
+By cash/position conventions, $`Q_{t+1}=Q_t-X_t`$. Each customer sign is
+marginally symmetric: $`P(X_t=1)=\alpha/2+(1-\alpha)/2=1/2`$.
 Signs are independent across time because the primitive triples are IID.
-Thus, for $B_T$, the number of customer buys,
-$$
+Thus, for $`B_T`$, the number of customer buys,
+
+```math
 B_T\sim\mathrm{Binomial}(T,1/2),\quad Q_T=T-2B_T,
 \quad P(Q_T=T-2k)=2^{-T}{T\choose k}.
-$$
+```
+
 Consequently
-$$
+
+```math
 E[Q_T]=0,\quad\mathrm{Var}(Q_T)=E[Q_T^2]=T,\quad
 \mathrm{RMS}(Q_T)=\sqrt{E[Q_T^2]}=\sqrt T.
-$$
-This distribution is independent of $\alpha$, but the dependence between
+```
+
+This distribution is independent of $`\alpha`$, but the dependence between
 inventory and price histories is not.
 
 Expected signed inventory can be zero even when almost every path holds
 a risky position. Distinguish:
 
-- Expected inventory: $E[Q_T]$, a signed average across replications.
+- Expected inventory: $`E[Q_T]`$, a signed average across replications.
 - Expected absolute inventory:
-  $E|Q_T|=2^{-T}\sum_{k=0}^T {T\choose k}|T-2k|$.
-- Terminal RMS inventory: $\sqrt{E[Q_T^2]}$, not $E|Q_T|$.
-- Inventory variance: $E[(Q_T-EQ_T)^2]$.
-- Maximum absolute inventory: $\max_{0\leq t\leq T}|Q_t|$, a path statistic.
+  $`E|Q_T|=2^{-T}\sum_{k=0}^T {T\choose k}|T-2k|`$.
+- Terminal RMS inventory: $`\sqrt{E[Q_T^2]}`$, not $`E|Q_T|`$.
+- Inventory variance: $`E[(Q_T-EQ_T)^2]`$.
+- Maximum absolute inventory: $`\max_{0\leq t\leq T}|Q_t|`$, a path statistic.
 
-Jensen's inequality gives $E|Q_T|\leq\sqrt{E[Q_T^2]}$.
-For large $T$, $E|Q_T|\approx\sqrt{2T/\pi}$; this is an asymptotic
+Jensen's inequality gives $`E|Q_T|\leq\sqrt{E[Q_T^2]}`$.
+For large $`T`$, $`E|Q_T|\approx\sqrt{2T/\pi}`$; this is an asymptotic
 approximation, not an exact formula. Time-averaged absolute/RMS inventory
 along one path is different again; the software labels the sampling axis.
 
 ## Wealth identity from executions
 
-With execution price $P_t=M_t+X_ts$,
-$$
+With execution price $`P_t=M_t+X_ts`$,
+
+```math
 C_{t+1}=C_t+X_tP_t-c,\quad Q_{t+1}=Q_t-X_t.
-$$
-Substituting in $W_t=C_t+Q_tM_t$ yields
-$$
+```
+
+Substituting in $`W_t=C_t+Q_tM_t`$ yields
+
+```math
 \pi_t=s-X_tD_t-c,\qquad
 G_t=W_{t+1}-W_t=Q_tD_t+\pi_t.
-$$
-The previous position revalues by $Q_tD_t$; the newly executed position's
-revaluation is already included in $\pi_t$.
+```
+
+The previous position revalues by $`Q_tD_t`$; the newly executed position's
+revaluation is already included in $`\pi_t`$.
 
 ## First-principles variance derivation
 
-Let $\mu=s-c-\alpha\Delta$, $R_t=Q_tD_t$,
-and $A_t=\pi_t-\mu=-\Delta(X_t\epsilon_t-\alpha)$.
-Then $G_t-\mu=R_t+A_t$.
+Let $`\mu=s-c-\alpha\Delta`$, $`R_t=Q_tD_t`$,
+and $`A_t=\pi_t-\mu=-\Delta(X_t\epsilon_t-\alpha)`$.
+Then $`G_t-\mu=R_t+A_t`$.
 
 Conditional on history:
-$$
+
+```math
 E[R_t\mid\mathcal F_t]=0,\quad E[A_t\mid\mathcal F_t]=0,
-$$
-$$
+```
+
+```math
 \mathrm{Var}(R_t\mid\mathcal F_t)=Q_t^2\Delta^2,\quad
 \mathrm{Var}(A_t\mid\mathcal F_t)=\Delta^2(1-\alpha^2).
-$$
+```
+
 The within-step conditional covariance is **not assumed zero**:
-$$
+
+```math
 E[R_tA_t\mid\mathcal F_t]
 =-Q_t\Delta^2 E[\epsilon_t(X_t\epsilon_t-\alpha)]
 =-Q_t\Delta^2(E[X_t]-\alpha E[\epsilon_t])=0.
-$$
+```
+
 This uses sign symmetry and fixed magnitude. It does not assert independence
-of $X_t$ and $\epsilon_t$.
+of $`X_t`$ and $`\epsilon_t`$.
 
 Therefore centered wealth increments are martingale differences:
-$$
+
+```math
 E[G_t-\mu\mid\mathcal F_t]=0,\quad
 \mathrm{Var}(G_t\mid\mathcal F_t)
 =\Delta^2(Q_t^2+1-\alpha^2).
-$$
-For $u<t$, $G_u-\mu$ is known at time $t$, so
-$$
+```
+
+For $`u<t`$, $`G_u-\mu`$ is known at time $`t`$, so
+
+```math
 E[(G_u-\mu)(G_t-\mu)]
 =E[(G_u-\mu)E[G_t-\mu\mid\mathcal F_t]]=0.
-$$
+```
+
 Likewise the cross-time covariances between centered markout and inventory
 revaluation vanish in either time ordering. The within-step covariance
 vanishes by the direct calculation above. The two cumulative components
 are uncorrelated under these assumptions, not necessarily independent.
 
 The law of total variance gives
-$\mathrm{Var}(G_t)=\Delta^2(t+1-\alpha^2)$, since $E[Q_t^2]=t$
-and the conditional mean is the constant $\mu$. Summing:
-$$
+$`\mathrm{Var}(G_t)=\Delta^2(t+1-\alpha^2)`$, since $`E[Q_t^2]=t`$
+and the conditional mean is the constant $`\mu`$. Summing:
+
+```math
 \boxed{E[W_T-W_0]=T(s-\alpha\Delta-c)}
-$$
-$$
+```
+
+```math
 \boxed{\mathrm{Var}(W_T-W_0)
 =\Delta^2\left[T(1-\alpha^2)+\frac{T(T-1)}2\right].}
-$$
+```
+
 The candidate formula is correct under the stated assumptions.
 Uncorrelated increments need not be independent: their conditional
 variance depends on the random inventory accumulated from earlier events.
 
-For deterministic initial inventory $q$, replace $t$ by $q^2+t$
-inside the variance sum, adding $Tq^2\Delta^2$. The mean is unchanged.
+For deterministic initial inventory $`q`$, replace $`t`$ by $`q^2+t`$
+inside the variance sum, adding $`Tq^2\Delta^2`$. The mean is unchanged.
 Initial cash shifts wealth levels, not P&L or variance.
 
 ## Risk scaling and interpretation
 
-Cumulative one-step markout has variance $T\Delta^2(1-\alpha^2)=O(T)$.
+Cumulative one-step markout has variance $`T\Delta^2(1-\alpha^2)=O(T)`$.
 Terminal wealth has an additional inventory variance of
-$\Delta^2 T(T-1)/2=O(T^2)$. For fixed $\Delta>0$,
-$$
+$`\Delta^2 T(T-1)/2=O(T^2)`$. For fixed $`\Delta>0`$,
+
+```math
 \mathrm{SD}(W_T-W_0)\sim \Delta T/\sqrt2.
-$$
+```
+
 Increasing the horizon does not diversify unrestricted inventory risk
 like a sum of independent, identically distributed trade markouts.
 
-$$
+```math
 \frac{E[W_T-W_0]}{\mathrm{SD}(W_T-W_0)}
 \longrightarrow\frac{\sqrt2(s-\alpha\Delta-c)}{\Delta}.
-$$
+```
+
 This is a dimensionless mean-to-standard-deviation ratio for a specified
 synthetic horizon, **not an annualized Sharpe ratio**. At a zero variance
 boundary it is undefined, rather than automatically infinite performance.
-At $\Delta=0$ wealth is deterministic; at $\alpha=1$ individual
+At $`\Delta=0`$ wealth is deterministic; at $`\alpha=1`$ individual
 markouts are deterministic but inventory still creates wealth risk for
-$T>1$.
+$`T>1`$.
 
 Adaptive quotes, inventory limits, asymmetric or dependent arrivals,
 random movement magnitudes, spread-dependent execution and liquidation
@@ -149,31 +172,31 @@ and starting prices for which all diagnostic paths are feasible.
 ## Prespecified Phase 4 validation plan
 
 1. Enumerate six primitive outcomes independently, preserving the dependence
-   of $X$ on $\epsilon$, for horizons 1–4. Use rational probabilities and
+   of $`X`$ on $`\epsilon`$, for horizons 1–4. Use rational probabilities and
    cash flows; compare the exact distribution moments to formulas and to
    actual event-driven paths. No sampling uncertainty applies.
-2. Pilot: seed 20261224, 200 replications, $T=1000,\alpha=0.3$.
+2. Pilot: seed 20261224, 200 replications, $`T=1000,\alpha=0.3`$.
    Measure runtime and the standard error of squared centered terminal
    wealth. Select production replication count from a relative variance
    standard-error target of 5%, with a floor of 2,000 and cap of 20,000.
    The cap is a workload bound; report if precision is not achieved.
-3. Diagnostics: seed 20261225, $T\in\{10,100,1000\}$,
-   $\alpha\in\{0,0.3,0.45,0.8,1\}$. Use $M_0=200$ for the pilot and
+3. Diagnostics: seed 20261225, $`T\in\{10,100,1000\}`$,
+   $`\alpha\in\{0,0.3,0.45,0.8,1\}`$. Use $`M_0=200`$ for the pilot and
    diagnostics, guaranteeing positive quotes even on the all-down path at
-   $T=1000$; this changes no translation-invariant P&L prediction.
+   $`T=1000`$; this changes no translation-invariant P&L prediction.
    Reuse primitive seeds across alpha
    for controlled comparisons; use distinct replication addresses across
    horizons. No inference treats the parameter cells as independent.
 4. For each cell, report replication-level means and sample variances of
    inventory, cumulative markout and terminal wealth, with 95% intervals.
    Variance standard errors use empirical influence values
-   $(Z_i-\bar Z)^2$; the large-replication CLT is applied across independent
+   $`(Z_i-\bar Z)^2`$; the large-replication CLT is applied across independent
    replications, **not to individual wealth paths or time steps**. Terminal
    wealth need not be normally distributed. RMS uncertainty uses the delta
-   method applied to the replication average of $Q_T^2$.
+   method applied to the replication average of $`Q_T^2`$.
 5. Implementation acceptance: six primary discrepancies per cell
    (three means and three variances), seven-standard-error tolerance,
-   plus a $10^{-10}$ absolute numerical floor. This is a conservative
+   plus a $`10^{-10}`$ absolute numerical floor. This is a conservative
    diagnostic threshold across 90 comparisons, not a finite-sample
    family-wise guarantee. Marginal 95% intervals are not simultaneous.
    Degenerate theoretical variance requires deterministic observed values.
@@ -187,13 +210,13 @@ actual observations are recorded below and in the generated metadata.
 
 The initial diagnostic aggregation used `np.mean`/`np.var` even on identical
 floating values. For deterministic markouts this produced an approximately
-$10^{-32}$ variance and a numerically displaced zero-width mean interval.
+$`10^{-32}`$ variance and a numerically displaced zero-width mean interval.
 The exact integer ledger and vectorized paths were unaffected.
 
 The corrected estimator detects a constant replication vector and uses its
 first observed value and exactly zero variance/standard errors. It does not
 replace observations with theoretical values. CI-exclusion counting uses
-the same $10^{-10}$ numerical scale already used in acceptance checks,
+the same $`10^{-10}`$ numerical scale already used in acceptance checks,
 while displayed interval endpoints remain unmodified. Acceptance rules,
 sample sizes and seeds are unchanged. The original artifact is retained as
 `phase4-diagnostics-before-constant-fix.json`; it is historical, not the
@@ -260,12 +283,14 @@ observations as IID, and make no Gaussian terminal-wealth assumption.
 ## Phase 5 optional-execution extension and prospective budget
 
 With type-conditional symmetric willingness independent of current signs,
-$f=P(F=1)$, $Y=F(s-c-XD)$, $g=E[Y]$, and $v=\mathrm{Var}(Y)$:
-$$
+$`f=P(F=1)`$, $`Y=F(s-c-XD)`$, $`g=E[Y]`$, and $`v=\mathrm{Var}(Y)`$:
+
+```math
 E[Q_T]=0,\quad\mathrm{Var}(Q_T)=Tf,\quad
 E[\Delta W_T]=Tg,\quad
 \mathrm{Var}(\Delta W_T)=Tv+\Delta^2 fT(T-1)/2.
-$$
+```
+
 The full derivation and conditions are in `execution-models.md`. The
 covariance calculation uses both E[FD]=0 and E[FX]=0; merely assuming
 independence from movement direction without sign-symmetric customer

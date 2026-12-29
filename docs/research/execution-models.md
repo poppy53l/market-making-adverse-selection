@@ -14,8 +14,8 @@ Earlier validation artifacts and acceptance criteria remain unchanged.
 
 Phase 4's wealth-variance precision target was exceeded in 10/15 cells:
 relative SEs reached 7.98% at 2,622 replications. Under the prospective
-approximation SE proportional to $R^{-1/2}$, that worst observed value
-suggests $2622(0.0798/0.05)^2\approx6680$ replications for 5%.
+approximation SE proportional to $`R^{-1/2}`$, that worst observed value
+suggests $`2622(0.0798/0.05)^2\approx6680`$ replications for 5%.
 8,000 and 10,000 would predict approximately 4.57% and 4.09%, respectively,
 if the distribution and fourth-moment stability are comparable.
 Recommend an 8,000–10,000 budget for relevant final inventory-risk cells,
@@ -24,10 +24,10 @@ not guarantees or retroactive replacements for the Phase 4 results.
 
 ## Timing and probabilistic assumptions
 
-There is one potential arrival per step. $I$ is informed with probability
-$\alpha$; $X=+1$ means a customer buy. Price movement remains
-$D=\Delta\epsilon$, with symmetric IID directions and perfect informed
-predictions. $F$ indicates willingness to submit a one-unit market order.
+There is one potential arrival per step. $`I`$ is informed with probability
+$`\alpha`$; $`X=+1`$ means a customer buy. Price movement remains
+$`D=\Delta\epsilon`$, with symmetric IID directions and perfect informed
+predictions. $`F`$ indicates willingness to submit a one-unit market order.
 The committed symmetric quote's half-spread determines willingness.
 
 Conditional on trader type, spread and fixed magnitude, willingness uses
@@ -44,45 +44,51 @@ The reference price still moves; pre-existing inventory still revalues.
 
 ## A — mandatory execution
 
-$$
+```math
 p_U(s)=p_I(s)=1.
-$$
+```
+
 This reproduces the earlier analytical/control model. It is not a rational
 voluntary-trade rule for unfavorable informed trades.
 
 ## B — reservation value (primary economic model)
 
 For uninformed customers, let an independent private liquidity benefit
-$L\sim\mathrm{Exponential}(k_U)$ be measured in currency per unit.
-The customer executes if $L>s$, giving
-$$
+$`L\sim\mathrm{Exponential}(k_U)`$ be measured in currency per unit.
+The customer executes if $`L>s`$, giving
+
+```math
 p_U(s)=e^{-k_Us},\quad k_U>0.
-$$
-The rate $k_U$ has units reciprocal to currency per unit. It describes
+```
+
+The rate $`k_U`$ has units reciprocal to currency per unit. It describes
 a distribution of liquidity needs, not a calibrated real-market parameter.
 
-The perfectly informed customer's next-price advantage is $\Delta-s$.
+The perfectly informed customer's next-price advantage is $`\Delta-s`$.
 With zero **customer** fees and no extra private benefit,
-$$
+
+```math
 p_I(s)=\mathbf1_{\{\Delta>s\}}.
-$$
-At equality the customer declines. The maker fee $c$ affects maker
+```
+
+At equality the customer declines. The maker fee $`c`$ affects maker
 profitability, not this customer's decision. No customer fee is silently
 added to or subtracted from the maker fee.
 
 Perfect next-step knowledge, fixed magnitude and a binary reservation rule
 are deliberately strong assumptions. They create a genuine threshold:
-just below $\Delta$, informed traders execute; at and above it, they stop.
-At $\Delta=0$ no informed trader executes at any nonnegative spread.
+just below $`\Delta`$, informed traders execute; at and above it, they stop.
+At $`\Delta=0`$ no informed trader executes at any nonnegative spread.
 
 ## C — smooth reduced-form sensitivity model
 
-$$
+```math
 p_U(s)=e^{-k_Us},\qquad p_I(s)=e^{-k_Is},\quad k_U,k_I>0.
-$$
+```
+
 This is explicitly a **reduced-form willingness sensitivity**, not a
 microfoundation of purely profit-maximizing perfectly informed traders.
-In particular, it permits informed execution even at $s\geq\Delta$.
+In particular, it permits informed execution even at $`s\geq\Delta`$.
 One could interpret non-informational motives or pressure to trade as
 missing influences, but this implementation does not model or claim to
 identify their distributions. Use C to check dependence on the execution
@@ -92,71 +98,87 @@ Only one smooth alternative is introduced.
 ## Arrival volume and conditional composition
 
 Total probability gives
-$$
+
+```math
 f=(1-\alpha)p_U+\alpha p_I,\quad E[V_T]=Tf.
-$$
+```
+
 For fixed probabilities and IID arrivals,
-$$
+
+```math
 V_T\sim\mathrm{Binomial}(T,f),\quad
 \mathrm{Var}(V_T)=Tf(1-f).
-$$
-Expected informed/uninformed counts are $T\alpha p_I$ and
-$T(1-\alpha)p_U$. Individually each count has a binomial marginal;
+```
+
+Expected informed/uninformed counts are $`T\alpha p_I`$ and
+$`T(1-\alpha)p_U`$. Individually each count has a binomial marginal;
 the informed/uninformed/no-fill counts are jointly multinomial, not
 independent. Varying deterministic probabilities gives a Poisson-binomial
 volume; adaptive probabilities or dependent arrivals can invalidate even
 that description.
 
-For $f>0$, Bayes' theorem gives $\beta=P(I=1\mid F=1)=\alpha p_I/f$.
-At $f=0$, both beta and profit per execution are undefined. Implementations
+For $`f>0`$, Bayes' theorem gives $`\beta=P(I=1\mid F=1)=\alpha p_I/f`$.
+At $`f=0`$, both beta and profit per execution are undefined. Implementations
 must preserve this as `None`/JSON `null`, not zero. Per-arrival markout
 remains zero for a zero-volume policy; that is loss avoidance, not profit.
 
 ## New markout and portfolio moments
 
-Define $Y=F(s-c-XD)$, $a=s-c$. By conditional expectation:
-$$
+Define $`Y=F(s-c-XD)`$, $`a=s-c`$. By conditional expectation:
+
+```math
 g=E[Y]=(1-\alpha)p_Ua+\alpha p_I(a-\Delta),\qquad
 h=E[Y\mid F=1]=a-\beta\Delta,\qquad g=fh.
-$$
-The uninformed conditional second moment is $a^2+\Delta^2$;
-the informed payoff is $a-\Delta$. Therefore
-$$
+```
+
+The uninformed conditional second moment is $`a^2+\Delta^2`$;
+the informed payoff is $`a-\Delta`$. Therefore
+
+```math
 E[Y^2]=(1-\alpha)p_U(a^2+\Delta^2)+\alpha p_I(a-\Delta)^2,
 \quad v=\mathrm{Var}(Y)=E[Y^2]-g^2.
-$$
+```
+
 An equivalent, numerically stable total-variance calculation adds the
 within-uninformed variance and squared deviations of the uninformed,
-informed and no-fill component means from $g$.
+informed and no-fill component means from $`g`$.
 
-Let $Z=FX$. Symmetric type-conditional willingness implies
-$E[Z]=0,\ E[Z^2]=f$. Then $Q_{t+1}=Q_t-Z_t$ gives
-$$
+Let $`Z=FX`$. Symmetric type-conditional willingness implies
+$`E[Z]=0,\ E[Z^2]=f`$. Then $`Q_{t+1}=Q_t-Z_t`$ gives
+
+```math
 E[Q_T]=0,\quad\mathrm{Var}(Q_T)=Tf.
-$$
-Conditional on $V_T=v_0$, terminal inventory is
-$v_0-2B$, where $B\sim\mathrm{Binomial}(v_0,1/2)$.
+```
+
+Conditional on $`V_T=v_0`$, terminal inventory is
+$`v_0-2B`$, where $`B\sim\mathrm{Binomial}(v_0,1/2)`$.
 It is a symmetric lazy random walk, not generally the earlier fixed-T
 binomial inventory law.
 
-For pre-trade inventory $Q_t$, the direct accounting identity is still
-$$
+For pre-trade inventory $`Q_t`$, the direct accounting identity is still
+
+```math
 \Delta W_t=Q_tD_t+Y_t.
-$$
-With fixed spread and parameters, $E[Y_t\mid\mathcal F_t]=g$ and
-$E[Q_tD_t\mid\mathcal F_t]=0$. Within-step covariance is
-$$
+```
+
+With fixed spread and parameters, $`E[Y_t\mid\mathcal F_t]=g`$ and
+$`E[Q_tD_t\mid\mathcal F_t]=0`$. Within-step covariance is
+
+```math
 Q_tE[D_tY_t]=Q_t\{aE[FD]-\Delta^2E[FX]\}=0.
-$$
+```
+
 Both expectations vanish by conditional sign symmetry; dependence between
 the informed sign and movement is **not** ignored. Centered wealth
 increments are martingale differences, so cross-time covariance terms
-vanish by conditioning on past history. Since $E[Q_t^2]=tf$:
-$$
+vanish by conditioning on past history. Since $`E[Q_t^2]=tf`$:
+
+```math
 \boxed{E[W_T-W_0]=Tg,\quad
 \mathrm{Var}(W_T-W_0)=Tv+\Delta^2 f\,T(T-1)/2.}
-$$
-Deterministic initial inventory q adds $Tq^2\Delta^2$ to the variance.
+```
+
+Deterministic initial inventory q adds $`Tq^2\Delta^2`$ to the variance.
 In particular, zero executions imply zero trade markout, not zero portfolio
 risk when initial inventory is nonzero.
 
@@ -187,7 +209,7 @@ This phase does not run final parameter sweeps.
 - Conditional estimands use pooled numerators divided by total fills:
   trade-weighted beta and markout per execution. Undefined replication
   ratios are never averaged. Ratio SEs use replication-level influence
-  values $A_r-\hat r B_r$, divided by mean denominator and sqrt(R).
+  values $`A_r-\hat r B_r`$, divided by mean denominator and sqrt(R).
   No-fill pooled samples return null. If fewer than 100 total fills are
   observed, conditional inference is labelled sparse/inconclusive rather
   than certified by a wide interval.
@@ -245,7 +267,7 @@ Generated artifacts:
 - `results/metadata/phase5-enumeration.json`: **19 cases**, **3,320 paths**;
   rational and 60-digit numerical enumeration separately labelled.
   Moment/composition checks use Decimal tolerance
-  $10^{-45}(1+|\text{expected}|)$, not float truncation.
+  $`10^{-45}(1+|\text{expected}|)`$, not float truncation.
 - `results/metadata/phase5-analysis.json`: theoretical worked examples,
   complete feasible grids and bounded continuous reservation candidates.
 - `results/metadata/phase5-diagnostics.json`: 10 prespecified cells,

@@ -15,56 +15,62 @@ resolved monetary magnitudes remain outside a useful numerical domain.
 
 ## Financial meaning and probability derivations
 
-Nature generates a symmetric next direction $\epsilon$. A hidden
-Bernoulli indicator $I$ selects the informed type with probability
-$\alpha$. An independent symmetric direction $U$ supplies the uninformed
+Nature generates a symmetric next direction $`\epsilon`$. A hidden
+Bernoulli indicator $`I`$ selects the informed type with probability
+$`\alpha`$. An independent symmetric direction $`U`$ supplies the uninformed
 decision. All primitives are independent within and across arrivals.
 
-$$
+```math
 X=I\epsilon+(1-I)U,\qquad
 X\epsilon=I+(1-I)U\epsilon.
-$$
+```
 
 Informed orders match the movement with certainty. Uninformed orders match
 with probability one half. Total probability therefore gives
-$$
+
+```math
 P(X=\epsilon)=\alpha+(1-\alpha)/2=(1+\alpha)/2,
 \quad P(X\ne\epsilon)=(1-\alpha)/2.
-$$
-Since $X\epsilon$ is +1 on a match and −1 otherwise,
-$$
+```
+
+Since $`X\epsilon`$ is +1 on a match and −1 otherwise,
+
+```math
 E[X\epsilon]=P(\text{match})-P(\text{mismatch})=\alpha.
-$$
-Also $P(X=1)=\alpha/2+(1-\alpha)/2=1/2$: symmetric overall order
+```
+
+Also $`P(X=1)=\alpha/2+(1-\alpha)/2=1/2`$: symmetric overall order
 flow can still be adversely selected.
 
 These one-step identities require perfect informed direction matching,
-uninformed matching probability one half, and informed mass $\alpha$.
+uninformed matching probability one half, and informed mass $`\alpha`$.
 The mutually independent symmetric primitives are sufficient assumptions;
 cross-time independence is additionally needed for the IID validation
 bounds and later cumulative formulas. Mandatory execution makes arrival
 and execution composition identical. These identities must not be blindly
 applied conditional on fills after spread-sensitive selection is added.
 
-For $D_t=M_{t+1}-M_t=\Delta\epsilon_t$:
-$$
+For $`D_t=M_{t+1}-M_t=\Delta\epsilon_t`$:
+
+```math
 E[D_t]=0,\quad E[D_t^2]=\Delta^2,\quad
 \mathrm{Var}(D_t)=\Delta^2.
-$$
-Thus $E[M_t]=M_0$ and $\mathrm{Var}(M_t)=t\Delta^2$ under
+```
+
+Thus $`E[M_t]=M_0`$ and $`\mathrm{Var}(M_t)=t\Delta^2`$ under
 independence and fixed initial price. The price *levels* are correlated
 over time even though the increments are independent.
 
-At $\Delta=0$, prices are constant. The latent sign still takes ±1 and
+At $`\Delta=0`$, prices are constant. The latent sign still takes ±1 and
 is used by the same trader rule to preserve random-stream coupling.
 Matching that dummy sign is not economically useful prediction: the
-realized price increment is zero, and $\mathrm{sign}(D_t)=0$.
-Do not substitute that zero for $\epsilon_t$ in the direction identities.
+realized price increment is zero, and $`\mathrm{sign}(D_t)=0`$.
+Do not substitute that zero for $`\epsilon_t`$ in the direction identities.
 
 ## Price representation
 
 `SymmetricRandomWalk` keeps a Python integer displacement
-$Z_t=\sum_{j<t}\epsilon_j$ and reconstructs $M_t=M_0+\Delta Z_t$.
+$`Z_t=\sum_{j<t}\epsilon_j`$ and reconstructs $`M_t=M_0+\Delta Z_t`$.
 This avoids drift from repeated floating-point addition. Currency prices
 remain binary floating-point approximations, not exact decimals; tests use
 tolerance where subtraction is involved. At normal parameters (100, 0.1),
@@ -108,7 +114,7 @@ do not assume version-independent bitwise behavior of every NumPy API.
 Replication addressing is independent of generation order.
 
 Common random numbers mean reusing the same tape for competing parameters
-or strategies, not searching for a favorable seed. Changing $\alpha$
+or strategies, not searching for a favorable seed. Changing $`\alpha`$
 changes which selection uniforms designate informed arrivals without
 changing prices or primitive signs. Later paired comparisons must use
 replication-level paired differences. Exogenous tape generation alone does
@@ -155,31 +161,33 @@ implemented in this phase.
 ## Prespecified stochastic validation
 
 Before running the diagnostic, fix seed 20261220, replication IDs 0 and 1,
-100,000 arrivals per diagnostic run, $\alpha=0.3$, $\Delta=0.1$,
-and $M_0=100$. Unit tests use 20,000 arrivals with the same seed and
+100,000 arrivals per diagnostic run, $`\alpha=0.3`$, $`\Delta=0.1`$,
+and $`M_0=100`$. Unit tests use 20,000 arrivals with the same seed and
 replication IDs for speed; this overlap is intentional implementation
 validation, not independent evaluation data.
 
 Seven Bernoulli averages are checked: up-move, informed arrival, private
 buy, customer buy, direction match, uninformed buy and uninformed match.
-For each sample of size $n$, Hoeffding's inequality bounds the probability
+For each sample of size $`n`$, Hoeffding's inequality bounds the probability
 of absolute error exceeding
-$$
+
+```math
 b_n=\sqrt{\log(2k/\delta)/(2n)},\quad k=7,\quad\delta=10^{-6}.
-$$
-By a union bound the seven checks fail with probability at most $\delta$
+```
+
+By a union bound the seven checks fail with probability at most $`\delta`$
 under the IID model, regardless of dependence between the checked metrics.
 Conditional uninformed checks use their realized sample count; conditioning
 on the type selection leaves the relevant signs independent and symmetric.
-Across the two replications the failure bound is at most $2\cdot10^{-6}$.
+Across the two replications the failure bound is at most $`2\cdot10^{-6}`$.
 Fixed seeds prevent run-to-run flakiness; bounds are conservative bug
 detectors, **not** 95% confidence intervals or a profitability study.
 
-For observed up-move fraction $\hat p$,
-$\bar D=\Delta(2\hat p-1)$ and the population-denominator empirical
-variance is $\Delta^2-\bar D^2$.
-Therefore price mean tolerance is $2\Delta b_n$ and variance tolerance
-is $4\Delta^2b_n^2$, with an additional $10^{-12}$ absolute numerical
+For observed up-move fraction $`\hat p`$,
+$`\bar D=\Delta(2\hat p-1)`$ and the population-denominator empirical
+variance is $`\Delta^2-\bar D^2`$.
+Therefore price mean tolerance is $`2\Delta b_n`$ and variance tolerance
+is $`4\Delta^2b_n^2`$, with an additional $`10^{-12}`$ absolute numerical
 allowance for represented-price subtraction at these fixed parameters.
 The direction-product mean and mismatch fraction are deterministic
 transforms of the checked match fraction, not additional independent tests.

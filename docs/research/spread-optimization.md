@@ -17,14 +17,17 @@ spread. This is a consequence of mandatory execution.
 ## Reservation model: analyze the two regions separately
 
 Below the threshold:
-$$
+
+```math
 g_-=(1-\alpha)e^{-ks}(s-c)+\alpha(s-\Delta-c),
-$$
-$$
+```
+
+```math
 g_-'=(1-\alpha)e^{-ks}[1-k(s-c)]+\alpha,
 \quad
 g_-''=(1-\alpha)k e^{-ks}[k(s-c)-2].
-$$
+```
+
 The derivative's minimum is at c+2/k and equals
 alpha-(1-alpha)*exp(-kc-2). For interior alpha this can permit zero,
 one tangential, or two stationary points of the extended lower expression.
@@ -33,21 +36,25 @@ derivative crossing from positive to negative is a local maximum; the
 second is a local minimum. No unconditional uniqueness claim is justified.
 
 At and above the threshold:
-$$
+
+```math
 g_+=(1-\alpha)e^{-ks}(s-c),\quad
 g_+'=(1-\alpha)e^{-ks}[1-k(s-c)].
-$$
+```
+
 For alpha<1, the unconstrained stationary point is
-$\boxed{s=c+1/k}$, with negative second derivative there.
+$`\boxed{s=c+1/k}`$, with negative second derivative there.
 It is eligible for this region only if it is at least Delta. Otherwise
 the region's maximum is its left boundary Delta. For alpha=1, the entire
 upper region has zero volume and zero g, not positive profit.
 
 At the threshold:
-$$
+
+```math
 f(\Delta^-)-f(\Delta)=\alpha,\qquad
 g(\Delta)-g(\Delta^-)=\alpha c.
-$$
+```
+
 With zero maker cost g is continuous but its slope/composition can still
 change discontinuously. With c>0 the upward profit jump is economically
 real in this model: the marginal informed fills just below the threshold
@@ -63,12 +70,13 @@ region's open endpoint must be treated as a one-sided limit.
 
 ## Smooth model
 
-$$
+```math
 g'=(1-\alpha)e^{-k_Us}[1-k_U(s-c)]
 +\alpha e^{-k_Is}[1-k_I(s-c-\Delta)].
-$$
+```
+
 Each component's second derivative is its weighted exponential times
-$k_j[k_j(s-c_j)-2]$, with cU=c and cI=c+Delta.
+$`k_j[k_j(s-c_j)-2]`$, with cU=c and cI=c+Delta.
 There need not be a unique local extremum. On unrestricted s>=0, positive
 profit exists at sufficiently large s, while g tends to zero; hence a
 finite maximum exists. No unsupported closed-form mixture optimum is claimed.

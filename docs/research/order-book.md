@@ -128,8 +128,8 @@ reported rather than counted as complete research replications.
 
 ## Complexity
 
-Let $L$ be active price levels, $A$ active orders, $N$ retained
-historical orders, $F$ fills for an incoming order, and $K$ emptied levels.
+Let $`L`$ be active price levels, $`A`$ active orders, $`N`$ retained
+historical orders, $`F`$ fills for an incoming order, and $`K`$ emptied levels.
 Dictionary bounds below are expected average-case, not adversarial worst-case.
 
 | Operation | Cost with automatic full checks disabled |
@@ -181,7 +181,7 @@ VWAPs for A–F and their sell-aggressor mirrors into its JSON artifact.
 | F: improvement | Limit 100.10 executes at resting 100.00 | Limit 99.90 executes at resting 100.00 |
 
 For B, VWAP is
-$(3(100.00)+4(100.01)+1(100.02))/8=100.0075$.
+$`(3(100.00)+4(100.01)+1(100.02))/8=100.0075`$.
 The sell mirror gives 99.9925. VWAP may be off-tick even though every
 individual execution price is on-tick.
 

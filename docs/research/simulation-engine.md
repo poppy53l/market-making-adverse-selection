@@ -62,7 +62,7 @@ explicitly documented.
 `run_vectorized` uses the same primitive tape but no order-book, maker or
 ledger operations. It calculates:
 
-$$
+```math
 \begin{aligned}
 D &= \Delta\epsilon,\quad X=\mathrm{where}(I,\epsilon,U),\\
 M_{t+1} &= M_0+\mathrm{cumsum}(D)_t,\\
@@ -71,7 +71,7 @@ Q_{t+1} &= Q_0-\mathrm{cumsum}(X)_t,\\
 C_{t+1} &= C_0+\mathrm{cumsum}(X_tP_t-c)_t,\\
 W_t &= C_t+Q_tM_t.
 \end{aligned}
-$$
+```
 
 It computes markouts, revaluation and drawdown independently with array
 operations. It shares validated configuration, result containers and
@@ -118,7 +118,7 @@ both simulation engines with full trace comparison. Exact enumeration is
 independent of Monte Carlo sampling; it is not external replication.
 
 The diagnostic starting reference is 200 instead of 100, making even the
-all-down $T=1000$ path quote-feasible. Translation leaves P&L predictions
+all-down $`T=1000`$ path quote-feasible. Translation leaves P&L predictions
 unchanged. The pilot and diagnostic seeds were fixed before results.
 Main research experiments, spread selection and adaptive quoting remain
 out of scope.
