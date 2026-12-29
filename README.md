@@ -89,8 +89,8 @@ It is a counterfactual, not an implementable strategy.
 For zero initial inventory, horizon $T$, inventory $Q_T$, marked wealth
 $W_T$, and one-step markout variance $v$,
 
-$$\operatorname{Var}(Q_T)=Tf,\qquad
-\operatorname{Var}(W_T-W_0)=Tv+\Delta^2 f\,T(T-1)/2.$$
+$$\mathrm{Var}(Q_T)=Tf,\qquad
+\mathrm{Var}(W_T-W_0)=Tv+\Delta^2 f T(T-1)/2.$$
 
 These formulas require the specified IID primitives and symmetric execution;
 they do not automatically extend to adaptive quoting or correlated flow.

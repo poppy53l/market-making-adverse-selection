@@ -8,6 +8,7 @@ Information Asymmetry and Inventory Risk**
 - CC BY 4.0 licensing for the original report, LaTeX research text, scientific
   figures and mathematical/scientific exposition, where copyright applies.
 - Updated citation and SPDX package metadata, documentation and report notice.
+- GitHub-compatible rendering of the existing variance formula (notation only).
 - Explicit third-party exclusions and retained embedded-font notices.
 - Versioned publication archives include both licenses and third-party notices.
 

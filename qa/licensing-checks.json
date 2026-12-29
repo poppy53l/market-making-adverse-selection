@@ -5,6 +5,7 @@
     4
   ],
   "PDF_changed_pages_visually_reviewed": true,
+  "README_rendering_correction": "GitHub-compatible variance notation; mathematical formula unchanged",
   "citation_validation": "passed",
   "executed_local_checks": {
     "checks": [
@@ -155,8 +156,8 @@
   "research_license": "CC-BY-4.0",
   "software_SPDX": "MIT",
   "software_distributions": {
-    "market_making_adverse_selection-1.0.1-py3-none-any.whl": "9222846f55654d3414550f5a072fc378f26c3fdbe372800fa202c1b089ad22c8",
-    "market_making_adverse_selection-1.0.1.tar.gz": "1f1371ccfdacbdaa7cca91a8e0889bc1a13db565d0cf4491c98c2eb23905f112"
+    "market_making_adverse_selection-1.0.1-py3-none-any.whl": "f1693995f0e40160f341598fb7a22705857a0db67a3a91a345583b4cbcc40ea8",
+    "market_making_adverse_selection-1.0.1.tar.gz": "644255dd4fb5dc2e28c4e960ed0fe521a0a996004354b87e96e8e9623d17ba7e"
   },
   "test_result": "........................................................................ [ 36%]\n........................................................................ [ 73%]\n.....................................................                    [100%]\n197 passed in 27.24s",
   "version": "1.0.1",
