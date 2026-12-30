@@ -26,6 +26,8 @@ def main():
         ("verify",["tools/reproduce.py","verify"]),
         ("integration",["tools/reproduce.py","integration"]),
         ("claims",["tools/claims.py"]),
+        ("analytical-revision",["tools/revision_analysis.py","--check"]),
+        ("reading-editions",["tools/verify_reading_editions.py"]),
         ("claims-optimized",["-O","tools/claims.py"]),
         ("verify-optimized",["-O","tools/reproduce.py","verify"]),
         ("verify-repeated",["tools/reproduce.py","verify"]),
@@ -43,7 +45,7 @@ def main():
                        "status":"passed" if p.returncode==0 else "failed",
                        "returncode":p.returncode,"elapsed_seconds":round(time.perf_counter()-start,3)})
         print(label,checks[-1]["status"],flush=True)
-    source_files = list((ROOT/"research/src").rglob("*.py"))+list((ROOT/"tools").glob("*.py"))
+    source_files = list((ROOT/"research/src").rglob("*.py"))+list((ROOT/"src").rglob("*.py"))+list((ROOT/"tools").glob("*.py"))
     imports = set()
     for p in source_files:
         tree = ast.parse(p.read_text(encoding="utf-8"),filename=p.relative_to(ROOT).as_posix())
@@ -57,7 +59,7 @@ def main():
     require(workflow["permissions"]=={"contents":"read"}, "Workflow permissions")
     require(set(workflow["jobs"]["tests"]["strategy"]["matrix"]["os"])=={"ubuntu-latest","windows-latest","macos-latest"}, "Workflow matrix")
     broken = []
-    for p in [ROOT/"README.md",*list((ROOT/"docs").glob("*.md"))]:
+    for p in [ROOT/"README.md",*list((ROOT/"docs").rglob("*.md"))]:
         for link in re.findall(r"\]\(([^)]+)\)",p.read_text(encoding="utf-8")):
             if "://" not in link and not link.startswith("#"):
                 if not (p.parent/link.split("#")[0]).exists():

@@ -18,3 +18,23 @@ https://www.econometricsociety.org/publications/econometrica/1985/11/01/continuo
 The paper uses these works for conceptual context; it does not claim
 implementation or replication of their complete models. No unverified DOI,
 venue, ORCID or publication status is attached to this project.
+
+## Version 1.1.0 additions
+
+Verified against original institutional/publisher pages on 30 December 2026:
+
+- Lloyd S. Shapley, *A Value for N-Person Games*, RAND P-295, **1952**,
+  DOI **10.7249/P0295**.
+  https://www.rand.org/pubs/papers/P295.html
+  This cites the original RAND paper, not the later 1953 book chapter.
+- Anthony F. Shorrocks, *Decomposition procedures for distributional analysis:
+  a unified framework based on the Shapley value*, **The Journal of Economic
+  Inequality**, **11(1), 99–126 (2013)**,
+  DOI **10.1007/s10888-011-9214-z**.
+  https://link.springer.com/article/10.1007/s10888-011-9214-z
+  The publisher distinguishes online publication on 7 January 2012 from
+  the March 2013 issue date; the bibliography uses the issue year.
+
+The four original microstructure references and their verification above
+remain applicable. The added references support attribution methodology,
+not claims of novelty for this model-specific analysis.

@@ -7,6 +7,8 @@ original scientific text, assumptions, numerical values and historical context.
 
 ## Model and derivations
 
+- [Post-study mathematical revision: attribution and optimization](analytical-revision.md)
+
 - [Mathematical model](research/mathematical-model.md)
 - [Stochastic process and information structure](research/stochastic-process.md)
 - [Execution models](research/execution-models.md)

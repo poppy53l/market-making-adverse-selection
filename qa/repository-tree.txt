@@ -8,6 +8,7 @@ LICENSE-RESEARCH.md
 README.md
 THIRD-PARTY-NOTICES.md
 docs/README.md
+docs/analytical-revision.md
 docs/github-preparation.md
 docs/licensing.md
 docs/publication-verification.md
@@ -28,6 +29,7 @@ docs/research/stochastic-process.md
 docs/results.md
 docs/statistical-diagnostics.md
 pyproject.toml
+qa/analytical-v1.1.0.json
 qa/bibliography-verification.md
 qa/checks.json
 qa/citation.txt
@@ -56,6 +58,10 @@ qa/reproduction-comparison.json
 qa/tests.txt
 qa/verify.txt
 qa/visual-review.md
+report/attribution-table.tex
+report/figures/attribution-paths.pdf
+report/figures/attribution-paths.png
+report/figures/attribution-paths.svg
 report/figures/inventory-risk.pdf
 report/figures/inventory-risk.png
 report/figures/inventory-risk.svg
@@ -65,6 +71,9 @@ report/figures/profitability-independent-scales.svg
 report/figures/profitability-waterfall.pdf
 report/figures/profitability-waterfall.png
 report/figures/profitability-waterfall.svg
+report/figures/selection-break-even.pdf
+report/figures/selection-break-even.png
+report/figures/selection-break-even.svg
 report/figures/sources.json
 report/figures/spread-objective.pdf
 report/figures/spread-objective.png
@@ -74,6 +83,7 @@ report/figures/spread-sensitivity.png
 report/figures/spread-sensitivity.svg
 report/main.tex
 report/market-making-adverse-selection.pdf
+report/post-study.tex
 report/references.bib
 requirements.txt
 research/.gitignore
@@ -784,6 +794,9 @@ research/tests/test_research_protocol.py
 research/tests/test_risk_metrics.py
 research/tests/test_stochastic_validation.py
 setup.cfg
+src/market_making_revision/__init__.py
+src/market_making_revision/attribution.py
+tests/test_analytical_revision.py
 tests/test_publication.py
 third-party/AMS-OFL.txt
 third-party/DEJAVU-LICENSE.txt
@@ -799,3 +812,5 @@ tools/publication_figures.py
 tools/publication_io.py
 tools/render_report.py
 tools/reproduce.py
+tools/revision_analysis.py
+tools/verify_reading_editions.py

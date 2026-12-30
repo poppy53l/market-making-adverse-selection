@@ -23,6 +23,8 @@ jobs:
       - run: python tools/reproduce.py demo
       - run: python tools/reproduce.py verify
       - run: python tools/claims.py
+      - run: python tools/revision_analysis.py --check
+      - run: python tools/verify_reading_editions.py
       - run: python -O tools/claims.py
       - run: python -O tools/reproduce.py verify
       - run: python tools/reproduce.py verify

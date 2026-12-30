@@ -1,0 +1,158 @@
+{
+  "central": {
+    "beta": "0.538101526224448893287084225115637853129125209126416744885678",
+    "fill": "0.557515608820009625116866639113022607212067791722237484155486",
+    "interaction": "0.0105356208870451780822144216849544635292745546643087990132324",
+    "mandatory": "0.015",
+    "matched": "0.00836273413230014437675299958669533910818101687583356226233229",
+    "reverse_state": "-0.0088101526224448893287084225115637853129125209126416744885678",
+    "selection_first": "-0.0238101526224448893287084225115637853129125209126416744885678",
+    "selection_first_ratio": "1.19578116938766420730463161136808411806472268694759276641262",
+    "selection_second": "-0.0132745317353997112464940008266093217836379662483328754753354",
+    "selective": "-0.0049117976030995668697410012399139826754569493724993132130031",
+    "shapley_ratio": "0.931223918027165436985649139017375392365694676807129716539643",
+    "shapley_selection": "-0.0185423421789223002876012116690865535482752435804872749819516",
+    "shapley_volume": "-0.00136945542417726658213978957082742912718170579201203823105152",
+    "total": "-0.0199117976030995668697410012399139826754569493724993132130031",
+    "volume_first": "-0.00663726586769985562324700041330466089181898312416643773766771",
+    "volume_first_ratio": "0.666666666666666666666666666666666666666666666666666666666667",
+    "volume_second": "0.00389835501934532245896742127164980263745557154014236127556468"
+  },
+  "central_parameters": {
+    "alpha": ".30",
+    "cost": ".005",
+    "k_U": 20,
+    "movement": ".10",
+    "spread": ".05"
+  },
+  "classification": "post-study analytical extensions; no new Monte Carlo observations",
+  "coverage": {
+    "composition_exclusions": 9,
+    "composition_intervals": 233,
+    "mean_exclusions": 8,
+    "mean_intervals": 233,
+    "nominal_233_expectation": "11.65",
+    "nominal_54_expectation": "2.70",
+    "original_mean_composition_boundary_tolerance": 1e-14,
+    "raw_float_composition_exclusions": 11,
+    "raw_float_mean_exclusions": 9,
+    "variance_exclusions": 9,
+    "variance_intervals": 54
+  },
+  "mandatory_break_even": "0.45",
+  "optimization": {
+    "central": {
+      "candidates": [
+        {
+          "g": "-0.0350",
+          "spread": 0.0
+        },
+        {
+          "g": "0.00899979633523474401095096641567021282660749780298679611763257",
+          "spread": 0.1
+        }
+      ],
+      "domain": "continuous half-spreads s >= 0",
+      "flat_maximum_intervals": [],
+      "jump": "0.0015",
+      "maximizers": [
+        0.1
+      ],
+      "maximizers_note": "listed candidate points; flat intervals reported separately",
+      "maximum": "0.00899979633523474401095096641567021282660749780298679611763257",
+      "method": "piecewise analytical candidates; 80-step bracketed derivative bisection; analytical decreasing-tail bound",
+      "search_bound": "0.1",
+      "threshold_left_limit": "0.00749979633523474401095096641567021282660749780298679611763257",
+      "threshold_value": "0.00899979633523474401095096641567021282660749780298679611763257",
+      "zero_volume_maximum": false
+    },
+    "low_informed_mass": {
+      "candidates": [
+        {
+          "g": "-0.00800",
+          "spread": 0.0
+        },
+        {
+          "g": "0.0139848638690059683098766515844925732283342446614202237236392",
+          "spread": 0.05656551275675466
+        },
+        {
+          "g": "0.000723919573195409977450341148170007857714467362955188652109100",
+          "spread": 0.3
+        }
+      ],
+      "domain": "continuous half-spreads s >= 0",
+      "flat_maximum_intervals": [],
+      "jump": "0.00005",
+      "maximizers": [
+        0.05656551275675466
+      ],
+      "maximizers_note": "listed candidate points; flat intervals reported separately",
+      "maximum": "0.0139848638690059683098766515844925732283342446614202237236392",
+      "method": "piecewise analytical candidates; 80-step bracketed derivative bisection; analytical decreasing-tail bound",
+      "search_bound": "0.3",
+      "threshold_left_limit": "0.000673919573195409977450341148170007857714467362955188652109100",
+      "threshold_value": "0.000723919573195409977450341148170007857714467362955188652109100",
+      "zero_volume_maximum": false
+    },
+    "slow_uninformed_decay": {
+      "candidates": [
+        {
+          "g": "-0.0350",
+          "spread": 0.0
+        },
+        {
+          "g": "0.0403342888708901226696526690769135001538875560098979325529123",
+          "spread": 0.1
+        },
+        {
+          "g": "0.0502315051568332231445716373248667726501289191117684170662046",
+          "spread": 0.205
+        }
+      ],
+      "domain": "continuous half-spreads s >= 0",
+      "flat_maximum_intervals": [],
+      "jump": "0.0015",
+      "maximizers": [
+        0.205
+      ],
+      "maximizers_note": "listed candidate points; flat intervals reported separately",
+      "maximum": "0.0502315051568332231445716373248667726501289191117684170662046",
+      "method": "piecewise analytical candidates; 80-step bracketed derivative bisection; analytical decreasing-tail bound",
+      "search_bound": "0.205",
+      "threshold_left_limit": "0.0388342888708901226696526690769135001538875560098979325529123",
+      "threshold_value": "0.0403342888708901226696526690769135001538875560098979325529123",
+      "zero_volume_maximum": false
+    },
+    "uninformed_only": {
+      "candidates": [
+        {
+          "g": "-0.0050",
+          "spread": 0.0
+        },
+        {
+          "g": "0.0166435541849039776644423453215654432095402779988629529316004",
+          "spread": 0.05499999999999999
+        },
+        {
+          "g": "0.0128568519074782057299299520223860183237249968614097087394751",
+          "spread": 0.1
+        }
+      ],
+      "domain": "continuous half-spreads s >= 0",
+      "flat_maximum_intervals": [],
+      "jump": "0.000",
+      "maximizers": [
+        0.05499999999999999
+      ],
+      "maximizers_note": "listed candidate points; flat intervals reported separately",
+      "maximum": "0.0166435541849039776644423453215654432095402779988629529316004",
+      "method": "piecewise analytical candidates; 80-step bracketed derivative bisection; analytical decreasing-tail bound",
+      "search_bound": "0.1",
+      "threshold_left_limit": "0.0128568519074782057299299520223860183237249968614097087394751",
+      "threshold_value": "0.0128568519074782057299299520223860183237249968614097087394751",
+      "zero_volume_maximum": false
+    }
+  },
+  "original_empirical_selection_ratio": "0.666233551406235597023500606740182615536336855078118587715942"
+}

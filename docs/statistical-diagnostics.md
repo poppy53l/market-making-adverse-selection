@@ -55,3 +55,25 @@ The two inconclusive conditional-profit cells, `full/E5-0071` and
 `full/E5-0074`, contain 513 and 587 fills. All zero-fill replications remain in
 unconditional estimates. Conditional estimates use pooled sums, not the mean
 of ratios after dropping empty paths.
+
+## Version 1.1.0 clarification: precision and coverage
+
+The original counts remain 8/233 mean exclusions, 9/233 composition exclusions
+and 9/54 variance exclusions. Mean/composition counts use the original `1e-14`
+numerical boundary tolerance; endpoints are unmodified. Raw floating-point
+comparisons give 9 and 11 respectively. Both conventions are recorded in
+[`qa/analytical-v1.1.0.json`](../qa/analytical-v1.1.0.json).
+
+If every marginal interval had exactly 95% coverage, expected exclusion totals
+would be **11.65** for 233 intervals and **2.70** for 54, by linearity of
+expectation. Dependence affects clustering and the distribution of totals,
+not this expectation under the stated marginal assumption. These nominal
+references do not establish calibration of the actual finite-sample procedures.
+
+No independent-binomial significance test is appropriate for the coupled
+intervals. Dependence also does not dismiss the 9/54 variance exclusions.
+Finite samples, higher moments, tail representation and asymptotic variance
+estimation can contribute; the present evidence does not isolate their causes.
+Precision targets, marginal coverage and simultaneous coverage are different
+properties. All exclusions and unsuccessful precision targets remain visible.
+No experiments were selectively rerun.

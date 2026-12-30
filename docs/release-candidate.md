@@ -1,26 +1,19 @@
-# v1.0.1 — Software and Research Licensing
+# v1.1.0 — Mathematical Research Revision
 
-**Market Making Under Adverse Selection: Disentangling Execution Volume,
-Information Asymmetry and Inventory Risk**
+Post-study analytical extensions to the original synthetic market-making study:
 
-- MIT licensing for original software, simulation engines, tests, scripts,
-  software configuration and software-specific documentation.
-- CC BY 4.0 licensing for the original report, LaTeX research text, scientific
-  figures and mathematical/scientific exposition, where copyright applies.
-- Updated citation and SPDX package metadata, documentation and report notice.
-- GitHub-compatible rendering of the existing variance formula (notation only).
-- GitHub-compatible reading editions of 12 research documents, with corrected
-  math delimiters and notation; frozen originals and scientific evidence retained.
-- Explicit third-party exclusions and retained embedded-font notices.
-- Versioned publication archives include both licenses and third-party notices.
+- Formal closed-form selection attribution and its relationship to mandatory break-even.
+- Reverse-order attribution, exact interaction and two-factor Shapley allocation,
+  with counterfactual feasibility and undefined cases made explicit.
+- Piecewise reservation optimization, sufficient threshold conditions and counterexamples.
+- Two reproducible analytical figures and a revised report emphasizing mechanisms.
+- Clearer distinction between marginal coverage, dependence, precision and calibration.
+- Deterministic analytical tests and a separate package preserving frozen research code.
 
-This patch introduces **no changes to the underlying scientific methodology
-or experimental results**. All 707 frozen research files remain byte-identical.
-The seven experiments, 233 cells, 178,480,000 arm-arrivals, 197 existing tests,
-94 numerical evidence entries and approved 2,305-check audit are preserved.
-The full Monte Carlo study and approved numerical audit were not rerun.
+The original protocol, hypotheses, results, seeds, all 707 research files,
+historical checks, attribution, licenses and previous releases are preserved.
+No new Monte Carlo experiment, empirical financial-market validation or
+preregistration is claimed. Full simulations were not rerun.
 
-The original v1.0.0 tag, assets and history remain unchanged. Current checks,
-CI and release checksums accompany v1.0.1. No DOI, peer review or institutional
-endorsement is claimed. Numerical datasets are not given an additional
-dataset/database-rights license by this update; see `LICENSE-RESEARCH.md`.
+The release includes source and review archives, the revised PDF and checksums.
+See the report and `qa/analytical-v1.1.0.json` for reproducible numerical claims.

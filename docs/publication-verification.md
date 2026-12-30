@@ -58,3 +58,14 @@ https://github.com/poppy53l/market-making-adverse-selection/releases/tag/v1.0.0
 Final run IDs, public-clone checks, commit identifier and asset checksums are
 recorded in the release's `publication-verification.json` asset, avoiding a
 self-referential commit identifier inside the commit itself.
+
+## Version 1.1.0 verification
+
+The mathematical revision retains the original research and adds a separate
+post-study analytical package. Run `python tools/check_publication.py` for
+tests, original evidence, analytical outputs, reading-edition consistency and
+citation checks. The unchanged nine-platform/Python combinations run in
+[GitHub Actions](https://github.com/poppy53l/market-making-adverse-selection/actions/workflows/tests.yml).
+Release-specific verification and checksums accompany the
+[published release](https://github.com/poppy53l/market-making-adverse-selection/releases/latest).
+Historical records above describe their original versions.

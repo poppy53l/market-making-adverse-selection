@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 — Mathematical research revision
+
+- Adds post-study closed-form attribution, path dependence, interaction and
+  Shapley analysis, with explicit domain and feasibility qualifications.
+- Adds reservation optimization candidate analysis and deterministic verification.
+- Adds two analytical figures, a revised report and revised reader-facing overview.
+- Clarifies nominal exclusion expectations and original numerical boundary conventions.
+- Preserves all frozen research, original tests, licensing and release history.
+
 ## 1.0.1 — Software and Research Licensing
 
 - Adds the author-authorized MIT license for original software and

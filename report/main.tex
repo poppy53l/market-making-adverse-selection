@@ -1,7 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=23mm]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx,array}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,graphicx,array}
 \usepackage[round,authoryear]{natbib}
 \usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
 \usepackage{xcolor}
@@ -14,7 +14,8 @@
 \setlength{\parskip}{4pt}
 \setlength{\parindent}{0pt}
 \setlength{\emergencystretch}{2em}
-\hypersetup{pdftitle={Market Making Under Adverse Selection: Disentangling Execution Volume, Information Asymmetry and Inventory Risk},pdfauthor={Hamza Berrahou El Badmoussi},pdfsubject={Independent undergraduate research; version 1.0.1; original research CC BY 4.0}}
+\hypersetup{pdftitle={Market Making Under Adverse Selection: Disentangling Execution Volume, Information Asymmetry and Inventory Risk},pdfauthor={Hamza Berrahou El Badmoussi},pdfsubject={Independent undergraduate research; version 1.1.0; original research CC BY 4.0}}
+\newtheorem{proposition}{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\Var}{\operatorname{Var}}
 \newcommand{\Cov}{\operatorname{Cov}}
@@ -24,7 +25,7 @@ Disentangling Execution Volume,\\ Information Asymmetry and Inventory Risk}
 \small Telematics Engineering Student\\
 \small Universidad Polit\'ecnica de Cartagena (UPCT), Spain\\
 \small Independent undergraduate research project}
-\date{\small 29 December 2026 \quad|\quad Report version 1.0.1}
+\date{\small 30 December 2026 \quad|\quad Report version 1.1.0}
 \begin{document}
 \maketitle
 \begingroup
@@ -36,28 +37,24 @@ Project and licensing scope: \url{https://github.com/poppy53l/market-making-adve
 \endgroup
 \vspace{-7mm}
 \begin{abstract}
-\noindent Market maker profitability depends on both the number and information
-content of executions. This study examines those effects in a synthetic,
-fixed-spread market with informed and uninformed customers. Analytical
-expectations and finite-horizon risk identities are compared with seven
-Monte Carlo experiments using exact integer accounting and independently
-implemented event-driven and vectorized engines. A researcher-only random
-thinning control matches expected volume while retaining the arrival
-composition, producing an additive volume/selection decomposition. In the
-central reservation-value configuration, empirical net markout per arrival
-falls from \(0.014958\) under mandatory execution to \(-0.004840425\) under
-selective execution. The paired volume and selection effects are
-\(-0.00660805\) and \(-0.013190375\); selection represents approximately
-66.62\% of the deterioration in this particular comparison. Independent
-held-out evaluation preserves development-selected spreads, including a
-smooth-model choice adjacent to the analytical optimum. Unrestricted
-inventory generates quadratic leading-order terminal wealth variance.
-The study comprises 233 partitioned cells and 93,000 independent random
-addresses, with deliberate coupling across arms. Precision targets and
-retained marginal interval exclusions are reported separately. These
-results explain mechanisms within an explicit IID model; they do not
-establish real-market profitability, empirical causal effects or a
-production trading strategy.
+\noindent Selective execution can turn a positive market-making expectation
+into a loss by changing both trade volume and the informed share of executions.
+In a synthetic fixed-spread model, type-independent thinning isolates an
+experimentally implementable volume-first counterfactual. A post-study derivation
+shows that, while all informed arrivals execute, its signed selection allocation
+equals the informed arrival fraction divided by the mandatory break-even fraction.
+The central two-thirds result is therefore analytical, not a discovery from
+Monte Carlo sampling. Reversing the attribution order changes the components
+but preserves the total; a two-factor Shapley allocation divides their interaction
+symmetrically. The reversed intermediate state is generally infeasible under
+the original arrival population, so these alternatives are analytical sensitivities
+rather than additional experimental arms. Piecewise optimization explains when
+the reservation threshold is globally optimal. Matching volume also matches
+the marginal inventory law, but not portfolio wealth risk. The original paired
+simulations assess implementation, finite-sample uncertainty and held-out spread
+selection within the model. Retained interval exclusions distinguish precision
+from calibration. These results establish neither real-market profitability
+nor a unique causal percentage attributable to adverse selection.
 \end{abstract}
 
 \section{Introduction}
@@ -75,17 +72,25 @@ revenue conditional on a given trade but may reduce participation and change
 the information mix. Profit per execution therefore need not identify the
 spread maximizing profit per potential arrival.
 
-The contribution is a transparent synthesis: explicit conditioning on
-execution, a controlled additive attribution, finite-horizon inventory
-accounting, and reproducible comparisons under a frozen experimental design.
-The underlying mechanisms are established microstructure ideas. No claim
-of new financial theory, institutional sponsorship or peer review is made.
+The analytical contribution is a model-specific account of break-even proximity,
+attribution order, interaction and reservation boundaries. The experimental
+contribution is complementary: exact accounting, event/vector consistency,
+paired uncertainty, finite-sample spread selection and independent held-out
+evaluation. Recovering a known expectation by simulation is implementation
+evidence, not a separate discovery about financial markets.
+
+Version 1.1.0 distinguishes original analytical predictions, prospectively
+specified experiments and their empirical findings from the explicitly
+post-study propositions and deterministic sensitivities below. The frozen
+protocol, seeds and original evidence are unchanged. Established economic
+mechanisms and attribution methods are applied without a claim of academic
+novelty, institutional sponsorship or peer review.
 
 \section{Background and relationship to the literature}
 \citet{glosten1985} analyze bid, ask and transaction prices with
 heterogeneously informed traders. Their informational spread mechanism
 motivates distinguishing arriving from executed order flow.
-\citet{kyle1985} study strategic insider trading and price formation in
+\citet{kyle1985} studies strategic insider trading and price formation in
 sequential auctions. Here information is deliberately simpler: an informed
 customer knows the next price sign, and the reference process is exogenous.
 There is no Kyle equilibrium, strategic insider optimization or endogenous
@@ -216,6 +221,8 @@ integer accounting units. It is conditional on the chosen counterfactual;
 matching expected volume does not force equal realized fills or identify
 a universal percentage attribution.
 
+\input{post-study.tex}
+
 \section{Inventory and portfolio risk}
 Under IID sign-symmetric execution, inventory increments have probabilities
 \(f/2,1-f,f/2\) at \(-1,0,+1\). With \(Q_0=0\),
@@ -282,7 +289,7 @@ positive quotes even on the all-down path. With zero initial inventory
 this translation changes neither P\&L nor its variance. No unfavorable
 price path is discarded.
 
-\subsection{Frozen design and workload}
+\subsection{Original prospective design}
 Earlier analytical work and exploratory diagnostics preceded the prospective
 design freeze. The final protocol fixed parameter grids, random namespaces,
 replication budgets, sparse policies and development/evaluation separation.
@@ -305,12 +312,9 @@ E7 & Fourteen one-at-a-time sensitivity scenarios & 14 & 2,000; 100\\
 \end{tabular}
 \end{table}
 
-The total is 233 partitioned cells, 748,000 arm replications and
-178,480,000 final arm-arrivals. Pairing reduces the independent random
-units to 93,000 seed/address pairs across 34 groups. These counts exclude
-the planning pilot and separate integration check. Neither the full
-arm-replication count nor the arm-arrival count is an independent sample
-size for inference across cells.
+Cells share random inputs within paired groups; they are not independent
+replications of a coverage experiment. Workload and addressing details are
+retained in Appendix~\ref{app:implementation}.
 
 \subsection{Estimators and uncertainty}
 The primary observation is each replication's total markout divided by its
@@ -343,7 +347,6 @@ breaking exact sample ties toward the smaller spread. The choice and
 development hashes are frozen before independently seeded evaluation.
 The observed evaluation maximum is not adopted as a new strategy.
 
-\clearpage
 \section{Results}
 \subsection{Baseline validation and execution composition: E1--E2}
 The empirical mandatory break-even estimate is \(0.450242915\), compared
@@ -477,36 +480,26 @@ They retain their estimates and all zero-fill replications.
 
 There are eight theoretical-value exclusions among 233 primary mean
 intervals, nine among 233 composition intervals, and nine among 54
-inventory/markout/wealth variance intervals. Adequate interval width is
-not nominal coverage. Intervals were not widened, seeds replaced or
-replication budgets increased after observing exclusions.
+inventory/markout/wealth variance intervals. These reproduce the original
+counting convention, including its \(10^{-14}\) numerical boundary tolerance
+for means and composition. Endpoints are unchanged. Adequate width is not
+nominal coverage. Intervals were not widened, seeds replaced or replication
+budgets increased after observing exclusions.
 
 \subsection{Shared E6 randomness and variance intervals}
-The actual E6 configuration uses seed 620001 and group 40 for all arms
-and horizons. The runner maps replication \(r\) to address \(4000000+r\).
-\texttt{SeedSequence} uses that address as its spawn key and spawns the
-four PCG64 children in a fixed order. Regenerating a tape at a common
-address shares arms and horizon prefixes. Thus the 54 marginal variance
-intervals are dependent and their exclusion count is not a binomial
-coverage experiment with 54 independent trials.
+If each marginal interval had exactly 95\% coverage, linearity of expectation
+would give \(233(0.05)=11.65\) expected exclusions for either 233-interval
+family and \(54(0.05)=2.70\) for variances, irrespective of dependence.
+These are nominal references, not calibrated expectations established
+by this experiment. Simultaneous coverage is a different property.
 
-That dependence can cluster errors, but it does not explain away an
-individual exclusion. A separately labelled exploratory diagnostic of the
-saved squared-centered influence vectors confirms heterogeneous dependence;
-it adds no primary samples and is not a coverage experiment.
-The asymptotic variance SE uses the dispersion of
-\((Z_r-\bar Z)^2\); finite-sample behavior depends on higher moments and
-tail representation. A small relative SE estimates precision conditional
-on the sample and does not demonstrate correct tail approximation.
-Conversely, this single dependent collection does not establish that the
-interval method is invalid. No new coverage simulation was conducted.
-Exact enumeration and agreement of independently implemented engines
-provide complementary correctness checks, not a proof of coverage.
-
-The nine exclusions are preserved with signed standardized discrepancies
-in the original results table. An independent, prospectively designed
-coverage study could resolve more of this uncertainty. It would be
-exploratory follow-up, not a replacement for the frozen primary evidence.
+Shared arms and horizon prefixes affect the clustering and distribution of
+exclusions, not their expected sum under exact marginal coverage. An independent
+binomial test is inappropriate, but dependence does not dismiss the observed
+9/54 variance exclusions. Finite-sample fourth-moment estimation and tail
+representation can affect asymptotic variance intervals; narrow intervals do
+not establish calibration. Saved exploratory dependence diagnostics and stream
+details are documented separately. No coverage rerun replaced these outcomes.
 
 \subsection{Economic interpretation}
 The central loss is generated by differential execution probabilities:
@@ -523,7 +516,7 @@ variance to make horizon extension fundamentally different from averaging
 IID trade profits. These are conditional model comparisons, not empirical
 causal claims about financial markets.
 
-\section{Limitations, reproducibility and conclusion}
+\section{Discussion and limitations}
 \subsection{Scope and remaining uncertainty}
 Order flow and primitive innovations are IID. Informed customers have
 perfect one-step foresight, movement size is fixed, the reference walk is
@@ -540,26 +533,28 @@ estimates and differences of large variances. Tail risk and nominal
 interval coverage remain imperfectly characterized. Tests validate defined
 behavior and numerical identities, not economic realism.
 
-Potential extensions include imperfect information, correlated arrivals,
-stochastic volatility, inventory-dependent reservation prices, competing
-makers, empirical calibration, and queue/latency effects. Adaptive spread
-strategies are explicitly deferred.
+\subsection{Future research: proposed, not implemented}
+Imperfect signals would relax perfect foresight; random movement magnitudes
+would soften the deterministic informed-participation threshold.
+Time-varying informed participation and persistent regimes could introduce
+predictability absent from IID arrivals. Inventory-sensitive quotes and
+adaptive spreads could then address exposure ignored by the fixed-spread maker.
 
-\subsection{Reproducibility and research provenance}
+Reinforcement-learning market making is a possible later research direction,
+not a completed feature. Its evaluation would require observable information,
+meaningful temporal dependence, inventory exposure, risk-adjusted objectives
+and realistic execution responses. Strong analytical and rule-based baselines
+and independent out-of-sample evaluation would be necessary to distinguish
+learning from exploiting simulation assumptions. None of these extensions
+is implemented in this revision.
+
+\subsection{Research provenance}
 The original computational source, frozen design, seven-experiment tables,
 replication summaries and ten figures are retained with checksum provenance.
 The original project had no Git history; no historical commits have been
-manufactured. The publication layer adds figures and documentation without
-changing the scientific implementation. Exact integer accounting and
-183 existing tests support reproducibility.
-
-The successful original run took 5,197.90 elapsed seconds (86.6 minutes).
-Its 5,140.19 seconds inside timed simulation sections are elapsed, not CPU
-measurements. A long-horizon outlier exceeded the planning allowance;
-an in-run worker observation supports a non-CPU pause component without
-identifying its exact cause. Simulation peak resident memory was about
-44.7 MiB. Checkpoint-write and rendering corrections remain documented;
-no scientific protocol amendment was made.
+manufactured. The original implementation and its tests are preserved.
+A separate analytical package adds the post-study calculations, deterministic
+checks and two figures.
 
 Source installation, lightweight validation, isolated full execution,
 saved-result analysis and LaTeX rebuilding are documented in the repository.
@@ -567,22 +562,54 @@ Release verification is recorded separately in the public repository. The study 
 independent undergraduate research, not independent replication or
 institutionally endorsed work.
 
-\subsection{Conclusion}
-Under the central synthetic reservation model, selective execution changes
-a positive mandatory markout into a loss. The matched-volume control
-attributes approximately two-thirds of the empirical deterioration to
-execution composition, with the remainder associated with volume under
-this counterfactual. Wider spreads can improve the selected objective,
-but their effect depends on participation behavior and the feasible grid.
-Unrestricted inventory introduces a distinct quadratic leading risk term.
-The defensible conclusion is a mechanism-level account under explicit
-assumptions, with uncertainty and unfavorable diagnostics retained.
+\section{Conclusion}
+Selective execution can turn a profitable arrival mix into unprofitable
+trades. Under the reservation restriction, volume-first selection attribution
+equals proximity to mandatory break-even, \(\alpha/\alpha^\star\), when
+defined. This explains the central exact two-thirds result. Total change
+is invariant, but allocation depends on order; the interaction and its
+Shapley split quantify that sensitivity without identifying a unique causal
+share. The reservation threshold optimum follows from explicit participation
+assumptions and is not universal. Matching volume fixes marginal inventory
+risk, not the distribution of wealth. Original simulations contribute
+implementation checks, paired uncertainty and held-out selection evidence
+within this synthetic model, with adverse diagnostics retained.
 
 \clearpage
 \bibliographystyle{plainnat}
 \bibliography{references}
 
 \appendix
+\section{Implementation, workload and diagnostic provenance}\label{app:implementation}
+The original experiment contains 233 partitioned cells, 748,000 arm replications,
+178,480,000 arm-arrivals and 93,000 independent addresses across 34 paired
+groups, excluding the pilot and integration check. Arm-arrivals are not
+independent sample sizes across cells. E6 uses seed 620001, group 40 and
+replication address \(4000000+r\); the four fixed-order PCG64 child streams
+share arms and horizon prefixes. The saved exploratory squared-centered
+influence-vector diagnostic characterizes dependence, not repeated coverage.
+
+The original successful run took 5,197.90 elapsed seconds (86.6 minutes),
+including 5,140.19 seconds in timed simulation sections; these are not CPU
+measurements. The scheduling outlier and checkpoint/rendering corrections
+remain documented. Peak simulation resident memory was about 44.7 MiB.
+No full experiment was rerun for this revision.
+
+The original mean/composition exclusion convention uses a \(10^{-14}\)
+boundary tolerance. Strict floating-point comparisons instead count 9 and 11,
+respectively, because of numerical boundary differences; this revision retains
+the original 8 and 9 and preserves every endpoint. Variance exclusions remain
+9/54 without this tolerance. The post-study calculation records both counts.
+Detailed diagnostics remain in \texttt{docs/statistical-diagnostics.md}.
+
+New analytical claims and the comparison table are reproduced by running
+\texttt{python} on \path{tools/revision_analysis.py}; \texttt{--figures} exports both
+figures and \texttt{--check} verifies committed numerical outputs.
+Continuous candidate locations reuse the frozen 80-step bracket solver
+on an analytically bounded domain; locations have binary floating-point
+precision and values use 60-digit decimal arithmetic. The numerical domain
+requires \(k\) times the search bound not to exceed 700.
+
 \section{Conditional covariance and inventory-law details}
 For fixed \(Q_t\), write \(a=s-c\) and use sign symmetry to obtain
 \[

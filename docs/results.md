@@ -3,6 +3,8 @@
 **Market Making Under Adverse Selection: Disentangling Execution Volume,
 Information Asymmetry and Inventory Risk**
 
+Version 1.1.0 adds [post-study analytical extensions](analytical-revision.md).
+The empirical findings below remain the original study results.
 The [documentation index](README.md) links to the GitHub-compatible model and derivations.
 The [report](../report/market-making-adverse-selection.pdf) is the current
 scientific synthesis. The [complete findings record](../research/docs/phase7-results.md)

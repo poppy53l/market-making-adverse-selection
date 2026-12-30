@@ -1,0 +1,253 @@
+\subsection{Post-study closed-form attribution}
+The following propositions are analytical extensions developed after the
+original experiments. They do not amend the frozen hypotheses or claim
+academic novelty. Write \(a=s-c\) and \(L=g_C-g_A\) for the signed total change.
+
+\begin{proposition}[Reservation attribution]\label{prop:reservation}
+Let \(0\leq\alpha,p_U\leq1\), \(s,c,\Delta\geq0\), and impose \(p_I=1\).
+With \(K=(1-p_U)(1-\alpha)\), the volume-first allocation satisfies
+\begin{equation}
+ V_1=-K(a-\alpha\Delta),\qquad S_1=-K\alpha\Delta,\qquad L=-Ka.
+ \label{eq:closed}
+\end{equation}
+If \(K>0\) and \(a\neq0\), its signed selection ratio is
+\begin{equation}
+ R_1=S_1/L=\alpha\Delta/a.
+ \quad\text{If also }\Delta>0,\quad
+ R_1=\alpha/\alpha^\star,\qquad \alpha^\star=a/\Delta. \label{eq:share}
+\end{equation}
+For the actual reservation model, \(p_I=1\) requires \(s<\Delta\).
+\end{proposition}
+\begin{proof}
+Here \(f=1-K\). Substitution in Equation~\eqref{eq:decomposition} gives
+the two effects and their sum. Division is permitted only under the
+stated nonzero-denominator conditions.
+\end{proof}
+
+When \(a>0,K>0,\Delta>0\), a profitable mandatory benchmark
+(\(\alpha<\alpha^\star\)) gives two nonpositive effects and \(0\leq R_1<1\).
+At feasible break-even, \(V_1=0\) and \(R_1=1\). Above break-even,
+thinning prevents expected losses: \(V_1>0,S_1<0,R_1>1\).
+The ratio is not a conventional share constrained to \([0,100\%]\).
+If \(a<0\) and \(\alpha\Delta>0\), then \(L>0,S_1<0\): selection offsets
+a larger beneficial volume effect. This is a signed allocation of an
+improvement, not a fraction of a deterioration.
+
+Cancellation of \(K\) explains independence from \(p_U\), and hence \(k_U\),
+within this regime. Absolute effects still scale with \(K\).
+Centrally, \(a=0.045,\alpha^\star=0.45\), so \(R_1=0.30/0.45=2/3\)
+exactly. The original empirical 66.62\% is a finite-sample ratio of
+paired estimates, not the source of the analytical relationship.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/selection-break-even.pdf}
+\caption{Post-study analytical reservation attribution at
+\(s=0.05,c=0.005,\Delta=0.10,k_U=20\). Left: signed contributions relative
+to total change; open endpoints at \(\alpha=1\) denote undefined ratios.
+Right: absolute effects, which vanish there. Mandatory break-even is 0.45.
+No simulation estimates or confidence intervals are plotted.}\label{fig:ratio}
+\end{figure}
+
+For general \(p_I\), without dividing by \(f\),
+\begin{equation}
+ L=(f-1)a+\alpha(1-p_I)\Delta,\qquad
+ R_1=\frac{-\alpha(1-\alpha)\Delta(p_I-p_U)}
+ {(f-1)a+\alpha(1-p_I)\Delta},\quad L\neq0. \label{eq:general-ratio}
+\end{equation}
+For \(aL\neq0\), the exact residual identity is
+\[
+ aS_1-\alpha\Delta L=\alpha\Delta(1-p_I)(a-\alpha\Delta).
+\]
+Thus, if \(\alpha\Delta>0\), the simplified ratio holds precisely if
+\(p_I=1\) or the mandatory mean is zero. If \(\alpha\Delta=0\), equality
+is trivial wherever the ratios exist. These exceptions do not turn an
+infeasible break-even fraction into an economic crossing.
+
+\subsection{Boundaries and undefined quantities}
+In Equation~\eqref{eq:closed}, \(\alpha=1\) or \(p_U=1\) gives \(K=L=0\);
+all shares are undefined. At \(\alpha=0\), selection is zero, but its
+ratio is zero only if \(L\neq0\). At \(p_U=0,\alpha>0\), \(f=\alpha\)
+and \(\beta=1\); the identities remain valid unless \(L=0\).
+At \(p_U=\alpha=0\), \(\beta,h\) are undefined, although unconditional
+A/B/C expectations remain meaningful. At \(s=c\), nonzero volume and
+selection effects may exactly offset, leaving no defined share.
+
+At \(\Delta=0\), selection effects vanish and \(\alpha^\star\) is
+undefined. The mathematical \(p_I=1\) restriction then cannot describe
+the strict reservation rule at a nonnegative spread. In the general
+model, zero execution also leaves reverse-order attribution undefined;
+one cannot assign an arbitrary composition to no trades. Any zero \(L\),
+including cancellation, makes all ratios undefined.
+If \(\alpha^\star<0\), the mandatory benchmark loses throughout the
+feasible domain; if \(\alpha^\star>1\), it is profitable throughout.
+Equality at 0 or 1 is a boundary crossing, not an interior threshold.
+
+\section{Path dependence, interaction and symmetric allocation}
+\subsection{Two orders of the same analytical change}
+For \(f>0\), define \(g(f,\beta)=f(a-\beta\Delta)\) and four expectations:
+\[
+ A=g(1,\alpha),\quad B=g(f,\alpha),\quad C=g(f,\beta),\quad D=g(1,\beta).
+\]
+These letters denote expectations, not new simulated arms.
+\begin{proposition}[Order, interaction and Shapley allocation]\label{prop:paths}
+Under the probability restrictions and \(f>0\), the two orders give
+\begin{align}
+ V_1&=(f-1)(a-\alpha\Delta),& S_1&=-f\Delta(\beta-\alpha),\\
+ S_2&=-\Delta(\beta-\alpha),& V_2&=(f-1)(a-\beta\Delta). \label{eq:paths}
+\end{align}
+Both sums equal \(L=C-A\). The exact interaction is
+\begin{equation}
+ I=C-B-D+A=-\Delta(f-1)(\beta-\alpha). \label{eq:interaction}
+\end{equation}
+The two-factor Shapley allocation is
+\begin{align}
+ V_{\rm Sh}&=(V_1+V_2)/2
+ =(f-1)\left[a-\Delta(\alpha+\beta)/2\right]=V_1+I/2,\\
+ S_{\rm Sh}&=(S_1+S_2)/2
+ =-(1+f)\Delta(\beta-\alpha)/2=S_2+I/2. \label{eq:shapley}
+\end{align}
+It is efficient: \(V_{\rm Sh}+S_{\rm Sh}=L\).
+\end{proposition}
+\begin{proof}
+Subtract the four state values. The derivatives are
+\(\partial g/\partial f=a-\beta\Delta\),
+\(\partial g/\partial\beta=-f\Delta\), and
+\(\partial^2g/(\partial f\,\partial\beta)=-\Delta\).
+The rectangular finite difference is exactly the cross derivative times
+\((f-1)(\beta-\alpha)\), without higher-order remainder.
+Thus \(V_2=V_1+I,S_1=S_2+I\); averaging assigns half the interaction
+to each factor and preserves their total.
+\end{proof}
+
+For adverse selection (\(\beta>\alpha\)), reduced volume (\(f<1\)) and
+\(\Delta>0\), \(I>0\): fewer executions attenuate the cost of the more
+informed mix. Favorable selection makes \(I<0\). It vanishes when either
+factor does not change or \(\Delta=0\).
+For \(f<1\), volume effects have strictly opposite signs exactly when
+\[
+ (a-\alpha\Delta)(a-\beta\Delta)<0.
+\]
+Under adverse selection this means \(\alpha\Delta<a<\beta\Delta\).
+Reducing volume hurts the profitable arrival mix but helps once the
+execution mix loses conditionally. Equality gives a zero component,
+not strict sign reversal.
+
+\subsection{Counterfactual feasibility and interpretation}
+Fixed arrival mass \(\alpha\) imposes \(f\beta\leq\alpha\) and
+\(f(1-\beta)\leq1-\alpha\). At \(f=1\), these require \(\beta=\alpha\).
+Hence D generally cannot be attained by changing execution probabilities
+alone: it requires changing the population or relaxing participation
+constraints. It is neither an observed arm nor an executable strategy.
+
+The original A/B/C comparison remains the primary experimentally grounded
+counterfactual; B is realizable by type-independent random thinning.
+The reversed path is an analytical sensitivity exercise.
+Shapley allocation averages orders, following the permutation interpretation
+of the value \citep{shapley1952} and its application to order-dependent
+decompositions \citep{shorrocks2013}. Symmetry does not identify a uniquely
+correct economic or causal allocation. Changing states or factors changes
+the allocation problem.
+
+\begin{table}[ht]
+\centering\small
+\caption{Central post-study analytical allocations, currency per arrival.
+The last column is a signed selection/total ratio. Calculations use 60-digit
+arithmetic; values shown are rounded, not Monte Carlo estimates.}\label{tab:paths}
+\input{attribution-table.tex}
+\end{table}
+The same decline admits 66.67\%, 119.58\% and 93.12\% signed selection
+allocations. A greater-than-100\% value is offset by positive volume,
+not extra loss. For \(L\neq0\), exact additional relations are
+\[
+ R_2=R_1/f,\qquad R_{\rm Sh}=\tfrac12(1+1/f)R_1.
+\]
+Thus the reservation volume-first ratio is independent of \(p_U\),
+but the reverse-order and Shapley ratios generally are not.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.94\linewidth]{figures/attribution-paths.pdf}
+\caption{Central analytical path comparison. Bars are signed additive
+changes, not stacked percentage shares. Diamonds mark the invariant total.
+Reversed and Shapley allocations use the hypothetical, generally
+infeasible state D.}\label{fig:paths}
+\end{figure}
+
+\section{Reservation thresholds and spread optimization}
+For \(k=k_U>0\), \(0\leq\alpha\leq1\), and \(s,c,\Delta\geq0\),
+\begin{equation}
+ g(s)=\begin{cases}
+ (1-\alpha)e^{-ks}(s-c)+\alpha(s-c-\Delta),&0\leq s<\Delta,\\
+ (1-\alpha)e^{-ks}(s-c),&s\geq\Delta .
+ \end{cases} \label{eq:piecewise}
+\end{equation}
+The lower branch derivatives are
+\[
+ g_-'=(1-\alpha)e^{-ks}[1-k(s-c)]+\alpha,\qquad
+ g_-''=(1-\alpha)ke^{-ks}[k(s-c)-2].
+\]
+For \(\alpha<1\), the derivative decreases to \(s=c+2/k\), then increases;
+its extended-branch minimum is \(\alpha-(1-\alpha)e^{-(kc+2)}\).
+Restriction to \(s<\Delta\) can remove either stationary point.
+A positive-to-negative crossing gives a local maximum; the reverse gives
+a minimum. A tangent zero at the derivative minimum is not a strict
+extremum. Lower-branch uniqueness is not guaranteed.
+
+On the upper branch, \(g_+'=(1-\alpha)e^{-ks}[1-k(s-c)]\).
+For \(\alpha<1\), its unrestricted optimum is \(s_0=c+1/k\), with negative
+second derivative; restricted to \(s\geq\Delta\), it is
+\(\max(\Delta,s_0)\). For \(\Delta>0\), the upward jump is
+\begin{equation}
+ g(\Delta)-g(\Delta^-)=\alpha c. \label{eq:jump}
+\end{equation}
+Informed customers just below the threshold impose a loss approaching
+\(c\); at equality they abstain. If \(c=0\), profit is continuous although
+participation and slopes can jump. At \(\Delta=0\), no left branch exists
+in the nonnegative-spread domain.
+
+\begin{proposition}[Global candidates and a sufficient threshold condition]
+For \(\alpha<1\), a global maximum on \(s\geq0\) occurs among \(0,\Delta\),
+eligible lower-branch stationary points, and \(s_0\) if \(s_0\geq\Delta\).
+If
+\begin{equation}
+ \Delta\geq c+1/k,\qquad
+ \alpha\geq(1-\alpha)e^{-(kc+2)}, \label{eq:sufficient}
+\end{equation}
+then \(\Delta\) is a global maximizer. The first inequality is necessary
+for threshold optimality when \(\alpha<1\); the second is sufficient,
+not necessary.
+\end{proposition}
+\begin{proof}
+For \(s\geq\max(\Delta,s_0)\), profit is positive and decreasing to zero.
+On the bounded remaining domain, extrema occur at endpoints or stationary
+points. The excluded left limit at \(\Delta\) is no larger than the
+attained threshold value by Equation~\eqref{eq:jump}.
+Under Equation~\eqref{eq:sufficient}, the lower branch is nondecreasing
+and the upper branch nonincreasing from \(\Delta\).
+If \(\Delta<s_0\), the upper branch increases strictly immediately to
+the right, excluding threshold optimality.
+\end{proof}
+
+Centrally \(s_0=0.055<0.10\) and \(0.30>0.70e^{-2.1}\), satisfying both
+conditions. The optimum 0.10 largely reflects pricing perfectly informed
+traders out of this specified market, not discovery of a universal spread.
+Changing only \(k\) to 5 makes the upper optimum 0.205.
+For \((\alpha,\Delta,c,k)=(0.01,0.30,0.005,20)\), a lower-branch local
+maximum instead beats the threshold; the reproducible candidate comparison
+is in the analytical output. At \(\alpha=0\), the global optimum is
+\(c+1/k\), regardless of the nominal threshold. At \(\alpha=1\), every
+\(s\geq\Delta\) maximizes profit at zero volume, not profitable trading.
+
+Increasing \(\alpha\) raises the extended lower derivative's minimum,
+while reducing upper profit by its \(1-\alpha\) factor. Increasing \(k\)
+lowers \(s_0\) and changes the lower candidates. Increasing \(c\) raises
+\(s_0\) and enlarges the jump. Increasing \(\Delta\) moves the threshold
+and subtracts \(\alpha\Delta\) below it. Global optimizer responses are
+therefore branch-dependent, not a single monotone comparative-static rule.
+
+Continuous half-spreads must be distinguished from positive executable
+quotes on a tick lattice and from bounded search grids. For the central
+uninformed-only case, 0.055 is the continuous optimum; on a 0.01 grid
+about reference 100, the better neighbor is 0.06, not an arbitrary rounding
+rule. Original E4 grid choices and held-out comparisons remain unchanged.

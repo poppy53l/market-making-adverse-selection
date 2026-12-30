@@ -4,8 +4,9 @@
 
 The top level is the publication layer. `research/` preserves the scientific
 tree's relative paths, including its original README and packaging metadata,
-because these belong to the frozen checksum manifest. It contains the only
-active copy of the computational source. Install from this repository's root:
+because these belong to the frozen checksum manifest. Original computational
+source remains there; post-study extensions are in `src/market_making_revision/`.
+Install from this repository's root:
 
 ```text
 python -m venv .venv
@@ -63,7 +64,7 @@ python tools/claims.py
 
 Analysis uses an isolated copy under `scratch/analysis`, leaving canonical tables
 unchanged. Publication figures read only saved JSON tables. The ten original
-figures remain at `research/results/phase7/figures`; five publication figures
+figures remain at `research/results/phase7/figures`; seven publication figures
 are exported in PDF/SVG/PNG under `report/figures`.
 
 ## Report and inspection
@@ -119,3 +120,25 @@ and its serialization are preserved for provenance; current verification does
 not rewrite their output. Fresh research runs are isolated under `scratch/`.
 The four historical egg-info files must remain tracked; do not remove them
 with a generic generated-file cleanup. CI verifies their Git membership.
+
+## Version 1.1.0 analytical extensions
+
+These deterministic calculations do not rerun the original experiments:
+
+```bash
+python -m pip install -e ".[research,dev,publication]"
+python -m pytest -q
+python tools/reproduce.py verify
+python tools/claims.py
+python tools/revision_analysis.py --check
+python tools/revision_analysis.py --figures
+python tools/verify_reading_editions.py
+python tools/build_report.py
+```
+
+The report build requires Tectonic (or `--tectonic /path/to/tectonic`).
+`revision_analysis.py` computes the new numerical record and report table;
+`--figures` also exports PDF, SVG and 300-dpi PNG. `--check` compares committed
+outputs without writing them. The original package is frozen under `research/`;
+post-study code is in `src/market_making_revision/`. No random sampling is used
+by the new analysis. The original reproduction instructions above remain applicable.
