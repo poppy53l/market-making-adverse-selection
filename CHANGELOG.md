@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.1 — Report editorial correction
+
+- Shortens the report's main text from 14 to 12 pages by moving detailed
+  boundary, optimization and statistical discussion to technical appendices.
+- Clarifies attribution-order dependence and empirical versus analytical percentages.
+- Rewrites the abstract and preserves exact ASCII command-line syntax in the PDF.
+- Preserves all scientific results, proofs, figures, tests and CI requirements.
+
 ## 1.1.0 — Mathematical research revision
 
 - Adds post-study closed-form attribution, path dependence, interaction and

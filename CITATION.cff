@@ -6,7 +6,7 @@ authors:
   - given-names: Hamza
     family-names: Berrahou El Badmoussi
     affiliation: "Telematics Engineering Student, Universidad Politécnica de Cartagena (UPCT), Spain"
-version: 1.1.0
+version: 1.1.1
 license: MIT
 repository-code: "https://github.com/poppy53l/market-making-adverse-selection"
 url: "https://github.com/poppy53l/market-making-adverse-selection"

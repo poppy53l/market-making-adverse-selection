@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "market-making-adverse-selection"
-version = "1.1.0"
+version = "1.1.1"
 description = "Analytical and Monte Carlo study of execution selection and inventory risk."
 readme = "README.md"
 requires-python = ">=3.11"

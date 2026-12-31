@@ -85,6 +85,7 @@ report/main.tex
 report/market-making-adverse-selection.pdf
 report/post-study.tex
 report/references.bib
+report/technical-appendices.tex
 requirements.txt
 research/.gitignore
 research/README.md

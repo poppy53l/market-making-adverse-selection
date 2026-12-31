@@ -1,0 +1,129 @@
+\section{General attribution and boundary cases}\label{app:boundaries}
+\subsection{General execution probabilities}
+For general \(p_I\), without dividing by \(f\),
+\begin{equation}
+ L=(f-1)a+\alpha(1-p_I)\Delta,\qquad
+ R_1=\frac{-\alpha(1-\alpha)\Delta(p_I-p_U)}
+ {(f-1)a+\alpha(1-p_I)\Delta},\quad L\neq0. \label{eq:general-ratio}
+\end{equation}
+For \(aL\neq0\), the exact residual identity is
+\[
+ aS_1-\alpha\Delta L=\alpha\Delta(1-p_I)(a-\alpha\Delta).
+\]
+Thus, if \(\alpha\Delta>0\), the simplified ratio holds precisely if
+\(p_I=1\) or the mandatory mean is zero. If \(\alpha\Delta=0\), equality
+is trivial wherever the ratios exist. These exceptions do not turn an
+infeasible break-even fraction into an economic crossing.
+
+\subsection{Boundaries and undefined quantities}
+In Equation~\eqref{eq:closed}, \(\alpha=1\) or \(p_U=1\) gives \(K=L=0\);
+all shares are undefined. At \(\alpha=0\), selection is zero, but its
+ratio is zero only if \(L\neq0\). At \(p_U=0,\alpha>0\), \(f=\alpha\)
+and \(\beta=1\); the identities remain valid unless \(L=0\).
+At \(p_U=\alpha=0\), \(\beta,h\) are undefined, although unconditional
+A/B/C expectations remain meaningful. At \(s=c\), nonzero volume and
+selection effects may exactly offset, leaving no defined share.
+
+At \(\Delta=0\), selection effects vanish and \(\alpha^\star\) is
+undefined. The mathematical \(p_I=1\) restriction then cannot describe
+the strict reservation rule at a nonnegative spread. In the general
+model, zero execution also leaves reverse-order attribution undefined;
+one cannot assign an arbitrary composition to no trades. Any zero \(L\),
+including cancellation, makes all ratios undefined.
+If \(\alpha^\star<0\), the mandatory benchmark loses throughout the
+feasible domain; if \(\alpha^\star>1\), it is profitable throughout.
+Equality at 0 or 1 is a boundary crossing, not an interior threshold.
+
+\section{Reservation optimization: branches and proof}\label{app:optimization}
+Under the assumptions of Equation~\eqref{eq:piecewise}, the lower branch
+derivatives are
+\[
+ g_-'=(1-\alpha)e^{-ks}[1-k(s-c)]+\alpha,\qquad
+ g_-''=(1-\alpha)ke^{-ks}[k(s-c)-2].
+\]
+For \(\alpha<1\), the derivative decreases to \(s=c+2/k\), then increases;
+its extended-branch minimum is \(\alpha-(1-\alpha)e^{-(kc+2)}\).
+Restriction to \(s<\Delta\) can remove either stationary point.
+A positive-to-negative crossing gives a local maximum; the reverse gives
+a minimum. A tangent zero at the derivative minimum is not a strict
+extremum. Lower-branch uniqueness is not guaranteed.
+
+On the upper branch, \(g_+'=(1-\alpha)e^{-ks}[1-k(s-c)]\).
+For \(\alpha<1\), its unrestricted optimum is \(s_0=c+1/k\), with negative
+second derivative; restricted to \(s\geq\Delta\), it is
+\(\max(\Delta,s_0)\).
+Informed customers just below the threshold impose a loss approaching
+\(c\); at equality they abstain, giving Equation~\eqref{eq:jump}.
+If \(c=0\), profit is continuous although participation and slopes can jump.
+At \(\Delta=0\), no left branch exists in the nonnegative-spread domain.
+
+\begin{proof}[Proof of Proposition~\ref{prop:optimization}]
+For \(s\geq\max(\Delta,s_0)\), profit is positive and decreasing to zero.
+On the bounded remaining domain, extrema occur at endpoints or stationary
+points. The excluded left limit at \(\Delta\) is no larger than the
+attained threshold value by Equation~\eqref{eq:jump}.
+Under Equation~\eqref{eq:sufficient}, the lower branch is nondecreasing
+and the upper branch nonincreasing from \(\Delta\).
+If \(\Delta<s_0\), the upper branch increases strictly immediately to
+the right, excluding threshold optimality.
+\end{proof}
+
+For \((\alpha,\Delta,c,k)=(0.01,0.30,0.005,20)\), a lower-branch local
+maximum beats the threshold; the reproducible candidate comparison
+is in the analytical output. At \(\alpha=0\), the global optimum is
+\(c+1/k\), regardless of the nominal threshold. At \(\alpha=1\), every
+\(s\geq\Delta\) maximizes profit at zero volume, not profitable trading.
+
+Increasing \(\alpha\) raises the extended lower derivative's minimum,
+while reducing upper profit by its \(1-\alpha\) factor. Increasing \(k\)
+lowers \(s_0\) and changes the lower candidates. Increasing \(c\) raises
+\(s_0\) and enlarges the jump. Increasing \(\Delta\) moves the threshold
+and subtracts \(\alpha\Delta\) below it. Global optimizer responses are
+therefore branch-dependent, not a single monotone comparative-static rule.
+
+\section{Shared E6 randomness and variance intervals}\label{app:coverage}
+\subsection{Interval construction and precision targets}
+Conditional profit uses pooled markout divided by pooled executions,
+retaining zero-fill paths in unconditional outcomes. Given \(N\) fills,
+the bounded markout range yields a conservative Hoeffding half-width
+\(\Delta\sqrt{2\log(40)/N}\), clipped to feasible bounds.
+Empty conditional samples are undefined, not zero. Variance intervals use
+replication-level squared-centered outcomes and asymptotic fourth-moment
+standard errors. Terminal RMS intervals transform second-moment intervals.
+
+The primary mean half-width target is 0.001 currency/arrival. Fill-rate
+half-width targets are 0.0025 probability points. Wealth-variance relative
+SE must be at most 5\%. Conditional-profit half-widths at most 0.002 are
+adequate, those up to 0.01 are low precision, and larger widths are
+inconclusive. These fixed study conventions are not universal economic
+materiality thresholds.
+
+\subsection{Dependence and coverage}
+If each marginal interval had exactly 95\% coverage, linearity of expectation
+would give \(233(0.05)=11.65\) expected exclusions for either 233-interval
+family and \(54(0.05)=2.70\) for variances, irrespective of dependence.
+These are nominal references, not calibrated expectations established
+by this experiment. Simultaneous coverage is a different property.
+
+Shared arms and horizon prefixes affect the clustering and distribution of
+exclusions, not their expected sum under exact marginal coverage. An independent
+binomial test is inappropriate, but dependence does not dismiss the observed
+9/54 variance exclusions. Finite-sample fourth-moment estimation and tail
+representation can affect asymptotic variance intervals; narrow intervals do
+not establish calibration. Saved exploratory dependence diagnostics and stream
+details are documented separately. No coverage rerun replaced these outcomes.
+
+\section{Future research: proposed, not implemented}\label{app:future}
+Imperfect signals would relax perfect foresight; random movement magnitudes
+would soften the deterministic informed-participation threshold.
+Time-varying informed participation and persistent regimes could introduce
+predictability absent from IID arrivals. Inventory-sensitive quotes and
+adaptive spreads could then address exposure ignored by the fixed-spread maker.
+
+Reinforcement-learning market making is a possible later research direction,
+not a completed feature. Its evaluation would require observable information,
+meaningful temporal dependence, inventory exposure, risk-adjusted objectives
+and realistic execution responses. Strong analytical and rule-based baselines
+and independent out-of-sample evaluation would be necessary to distinguish
+learning from exploiting simulation assumptions. None of these extensions
+is implemented in this revision.
